@@ -1,0 +1,1022 @@
+/* 屏幕阅读器专用样式 */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* 焦点可见性 */
+*:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* 跳过导航链接 */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--primary-color);
+    color: white;
+    padding: 8px 16px;
+    z-index: 1001;
+    transition: top 0.3s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #4a90e2;
+    --primary-hover: #357abd;
+    --primary-light: rgba(74, 144, 226, 0.1);
+    --secondary-color: #f5f7fa;
+    --text-primary: #2c3e50;
+    --text-secondary: #7f8c8d;
+    --border-color: #e1e8ed;
+    --success-color: #52c41a;
+    --warning-color: #faad14;
+    --error-color: #f5222d;
+    --white: #ffffff;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --navbar-height: 64px;
+    --blue: #4a90e2;
+    --orange: #faad14;
+    --red: #f5222d;
+    --green: #52c41a;
+}
+
+.reminder-settings-page {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: var(--text-primary);
+    min-height: 100vh;
+}
+
+/* ========== 导航栏 ========== */
+.reminder-settings-page .navbar {
+    background: var(--white);
+    height: var(--navbar-height);
+    border-bottom: 1px solid var(--border-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.reminder-settings-page .nav-container {
+    max-width: 800px;
+    margin: 0 auto;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+}
+
+.reminder-settings-page .nav-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.reminder-settings-page .back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: var(--secondary-color);
+    border: none;
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reminder-settings-page .back-btn:hover {
+    background: var(--border-color);
+}
+
+.reminder-settings-page .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.reminder-settings-page .logo-icon {
+    font-size: 24px;
+}
+
+.reminder-settings-page .logo-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.reminder-settings-page .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.reminder-settings-page .nav-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reminder-settings-page .nav-btn:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+/* ========== 主内容区 ========== */
+.reminder-settings-page .main-content {
+    padding-top: calc(var(--navbar-height) + 32px);
+    padding-bottom: 100px;
+}
+
+.reminder-settings-page .content-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ========== 概览卡片 ========== */
+.reminder-settings-page .overview-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    animation: fadeInUp 0.6s ease;
+}
+
+.reminder-settings-page .overview-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.reminder-settings-page .overview-icon .material-icons {
+    font-size: 28px;
+    color: var(--white);
+}
+
+.reminder-settings-page .overview-info {
+    flex: 1;
+}
+
+.reminder-settings-page .overview-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.reminder-settings-page .overview-desc {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.reminder-settings-page .overview-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(82, 196, 26, 0.1);
+    padding: 8px 14px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+.reminder-settings-page .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--border-color);
+}
+
+.reminder-settings-page .status-dot.active {
+    background: var(--success-color);
+    animation: pulse 2s infinite;
+}
+
+.reminder-settings-page .status-text {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--success-color);
+}
+
+/* ========== 设置卡片 ========== */
+.reminder-settings-page .settings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.reminder-settings-page .setting-card {
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    animation: fadeInUp 0.6s ease;
+    transition: box-shadow 0.3s ease;
+}
+
+.reminder-settings-page .setting-card:nth-child(2) {
+    animation-delay: 0.1s;
+    animation-fill-mode: both;
+}
+
+.reminder-settings-page .setting-card:nth-child(3) {
+    animation-delay: 0.2s;
+    animation-fill-mode: both;
+}
+
+.reminder-settings-page .setting-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.reminder-settings-page .setting-header {
+    display: flex;
+    align-items: center;
+    padding: 24px;
+    gap: 16px;
+}
+
+.reminder-settings-page .setting-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.reminder-settings-page .setting-icon-wrapper.blue {
+    background: rgba(74, 144, 226, 0.1);
+    color: var(--blue);
+}
+
+.reminder-settings-page .setting-icon-wrapper.orange {
+    background: rgba(250, 173, 20, 0.1);
+    color: var(--orange);
+}
+
+.reminder-settings-page .setting-icon-wrapper.red {
+    background: rgba(245, 34, 45, 0.1);
+    color: var(--red);
+}
+
+.reminder-settings-page .setting-icon-wrapper .material-icons {
+    font-size: 24px;
+}
+
+.reminder-settings-page .setting-info {
+    flex: 1;
+}
+
+.reminder-settings-page .setting-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.reminder-settings-page .setting-desc {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* ========== 开关按钮 ========== */
+.reminder-settings-page .toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 52px;
+    height: 28px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.reminder-settings-page .toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.reminder-settings-page .toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-color);
+    transition: all 0.3s ease;
+    border-radius: 28px;
+}
+
+.reminder-settings-page .toggle-slider::before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background-color: var(--white);
+    transition: all 0.3s ease;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reminder-settings-page .toggle-switch input:checked + .toggle-slider {
+    background-color: var(--primary-color);
+}
+
+.reminder-settings-page .toggle-switch input:checked + .toggle-slider::before {
+    transform: translateX(24px);
+}
+
+.reminder-settings-page .toggle-switch input:focus-visible + .toggle-slider {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* ========== 设置详情展开区 ========== */
+.reminder-settings-page .setting-detail {
+    padding: 0 24px 24px;
+    animation: slideDown 0.3s ease;
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+    margin-top: 0;
+}
+
+/* ========== 时间选择器 ========== */
+.reminder-settings-page .time-picker {
+    margin-bottom: 8px;
+}
+
+.reminder-settings-page .time-picker-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.reminder-settings-page .time-picker-header .material-icons {
+    font-size: 20px;
+    color: var(--primary-color);
+}
+
+.reminder-settings-page .time-selector {
+    background: var(--secondary-color);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.reminder-settings-page .time-display {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.reminder-settings-page .time-input-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 12px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.reminder-settings-page .time-input {
+    width: 56px;
+    height: 48px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text-primary);
+    border: none;
+    background: transparent;
+    font-family: 'Courier New', monospace;
+}
+
+.reminder-settings-page .time-input:focus {
+    outline: none;
+}
+
+.reminder-settings-page .time-separator {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 0 4px;
+}
+
+/* 快捷时间按钮 */
+.reminder-settings-page .quick-times {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.reminder-settings-page .quick-time-btn {
+    padding: 6px 14px;
+    border: 1.5px solid var(--border-color);
+    border-radius: 20px;
+    background: var(--white);
+    color: var(--text-secondary);
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.reminder-settings-page .quick-time-btn:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.reminder-settings-page .quick-time-btn.active {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white);
+}
+
+.reminder-settings-page .time-hint {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    padding: 8px 12px;
+    background: rgba(74, 144, 226, 0.06);
+    border-radius: 8px;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.reminder-settings-page .time-hint .material-icons {
+    font-size: 16px;
+    color: var(--primary-color);
+}
+
+/* ========== 阈值设置 ========== */
+.reminder-settings-page .threshold-setting,
+.reminder-settings-page .streak-setting {
+    margin-bottom: 8px;
+}
+
+.reminder-settings-page .threshold-header,
+.reminder-settings-page .streak-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.reminder-settings-page .threshold-header .material-icons,
+.reminder-settings-page .streak-header .material-icons {
+    font-size: 20px;
+    color: var(--primary-color);
+}
+
+.reminder-settings-page .threshold-label,
+.reminder-settings-page .streak-label {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+
+.reminder-settings-page .threshold-options,
+.reminder-settings-page .streak-options {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.reminder-settings-page .threshold-option,
+.reminder-settings-page .streak-option {
+    flex: 1;
+    position: relative;
+    cursor: pointer;
+}
+
+.reminder-settings-page .threshold-option input,
+.reminder-settings-page .streak-option input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.reminder-settings-page .threshold-value,
+.reminder-settings-page .streak-time {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-primary);
+    transition: all 0.2s ease;
+    background: var(--white);
+}
+
+.reminder-settings-page .threshold-unit,
+.reminder-settings-page .streak-unit {
+    display: block;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-top: 4px;
+}
+
+.reminder-settings-page .threshold-option input:checked ~ .threshold-value,
+.reminder-settings-page .streak-option input:checked ~ .streak-time {
+    border-color: var(--primary-color);
+    background: var(--primary-light);
+    color: var(--primary-color);
+}
+
+.reminder-settings-page .threshold-option:hover .threshold-value,
+.reminder-settings-page .streak-option:hover .streak-time {
+    border-color: var(--primary-color);
+}
+
+/* 复习状态条 */
+.reminder-settings-page .review-status-bar {
+    background: var(--secondary-color);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.reminder-settings-page .review-status-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.reminder-settings-page .review-status-info .material-icons {
+    font-size: 20px;
+    color: var(--warning-color);
+}
+
+.reminder-settings-page .review-status-info strong {
+    color: var(--warning-color);
+    font-size: 18px;
+}
+
+.reminder-settings-page .review-progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reminder-settings-page .review-progress-bar {
+    flex: 1;
+    height: 6px;
+    background: var(--border-color);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.reminder-settings-page .review-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--warning-color), #ff7a00);
+    border-radius: 3px;
+    transition: width 0.5s ease;
+}
+
+.reminder-settings-page .review-progress-text {
+    font-size: 12px;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+/* ========== 连续打卡设置 ========== */
+.reminder-settings-page .streak-status {
+    background: linear-gradient(135deg, rgba(255, 107, 53, 0.08), rgba(255, 159, 67, 0.08));
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 12px;
+    border: 1px solid rgba(250, 173, 20, 0.2);
+}
+
+.reminder-settings-page .streak-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reminder-settings-page .streak-flame {
+    font-size: 32px;
+    animation: flameGlow 1.5s ease-in-out infinite alternate;
+}
+
+.reminder-settings-page .streak-data {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.reminder-settings-page .streak-count {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.reminder-settings-page .streak-tip {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+/* ========== 提醒预览卡片 ========== */
+.reminder-settings-page .preview-card {
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    margin-bottom: 24px;
+    animation: fadeInUp 0.6s ease 0.3s;
+    animation-fill-mode: both;
+}
+
+.reminder-settings-page .preview-header {
+    padding: 20px 24px 12px;
+}
+
+.reminder-settings-page .preview-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.reminder-settings-page .preview-header h3 .material-icons {
+    font-size: 20px;
+    color: var(--primary-color);
+}
+
+.reminder-settings-page .preview-subtitle {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.reminder-settings-page .notification-mockup {
+    margin: 0 20px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.3);
+}
+
+.reminder-settings-page .mockup-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.15);
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.reminder-settings-page .mockup-header .material-icons {
+    font-size: 16px;
+}
+
+.reminder-settings-page .mockup-time {
+    margin-left: auto;
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.reminder-settings-page .mockup-body {
+    padding: 16px;
+}
+
+.reminder-settings-page .mockup-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 6px;
+}
+
+.reminder-settings-page .mockup-message {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+}
+
+.reminder-settings-page .mockup-actions {
+    display: flex;
+    gap: 10px;
+    padding: 0 16px 16px;
+}
+
+.reminder-settings-page .mockup-btn {
+    flex: 1;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.reminder-settings-page .mockup-btn.primary {
+    background: var(--white);
+    color: #667eea;
+}
+
+.reminder-settings-page .mockup-btn.primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.reminder-settings-page .mockup-btn.secondary {
+    background: rgba(255, 255, 255, 0.2);
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.reminder-settings-page .mockup-btn.secondary:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* ========== 底部操作栏 ========== */
+.reminder-settings-page .action-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-top: 1px solid var(--border-color);
+    padding: 16px 24px;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.reminder-settings-page .btn-reset {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    background: none;
+    border: 1.5px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reminder-settings-page .btn-reset:hover {
+    border-color: var(--error-color);
+    color: var(--error-color);
+}
+
+.reminder-settings-page .action-right {
+    display: flex;
+    gap: 12px;
+}
+
+.reminder-settings-page .btn-cancel {
+    padding: 10px 20px;
+    background: var(--secondary-color);
+    border: none;
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reminder-settings-page .btn-cancel:hover {
+    background: var(--border-color);
+}
+
+.reminder-settings-page .btn-save {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 24px;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reminder-settings-page .btn-save:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+/* ========== Toast 提示 ========== */
+.reminder-settings-page .toast {
+    position: fixed;
+    top: calc(var(--navbar-height) + 16px);
+    left: 50%;
+    transform: translateX(-50%) translateY(-20px);
+    background: var(--success-color);
+    color: var(--white);
+    padding: 12px 24px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 8px 24px rgba(82, 196, 26, 0.3);
+    z-index: 3000;
+    opacity: 0;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.reminder-settings-page .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.reminder-settings-page .toast .material-icons {
+    font-size: 20px;
+}
+
+/* ========== 动画 ========== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        max-height: 0;
+    }
+    to {
+        opacity: 1;
+        max-height: 500px;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes flameGlow {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.1);
+    }
+}
+
+/* ========== 响应式设计 ========== */
+@media (max-width: 768px) {
+    .reminder-settings-page .overview-card {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 20px;
+    }
+
+    .reminder-settings-page .overview-status {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .reminder-settings-page .setting-header {
+        padding: 20px;
+    }
+
+    .reminder-settings-page .setting-detail {
+        padding: 0 20px 20px;
+        padding-top: 16px;
+    }
+
+    .reminder-settings-page .threshold-options,
+    .reminder-settings-page .streak-options {
+        gap: 8px;
+    }
+
+    /* 放大开关触摸区域 */
+    .reminder-settings-page .toggle-switch {
+        min-width: 50px;
+        min-height: 30px;
+    }
+
+    .reminder-settings-page .toggle-slider {
+        min-width: 44px;
+        min-height: 26px;
+    }
+
+    .reminder-settings-page .threshold-value,
+    .reminder-settings-page .streak-time {
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .reminder-settings-page .time-input {
+        font-size: 28px;
+        height: 42px;
+    }
+
+    .reminder-settings-page .quick-times {
+        gap: 6px;
+    }
+
+    .reminder-settings-page .quick-time-btn {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+
+    .reminder-settings-page .action-bar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 16px;
+    }
+
+    .reminder-settings-page .action-right {
+        width: 100%;
+    }
+
+    .reminder-settings-page .action-right .btn-cancel,
+    .reminder-settings-page .action-right .btn-save {
+        flex: 1;
+        text-align: center;
+        justify-content: center;
+    }
+}

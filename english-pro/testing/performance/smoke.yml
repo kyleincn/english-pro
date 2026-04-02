@@ -1,0 +1,27 @@
+config:
+  target: "{{ $processEnvironment.TARGET_URL || 'http://localhost:3001' }}"
+  phases:
+    - duration: 30
+      arrivalRate: 3
+      name: smoke
+  defaults:
+    headers:
+      Content-Type: application/json
+
+scenarios:
+  - name: smoke-login-review
+    flow:
+      - get:
+          url: "/api/health"
+      - post:
+          url: "/api/auth/login"
+          json:
+            email: "{{ $processEnvironment.PERF_EMAIL || 'perf@example.com' }}"
+            password: "{{ $processEnvironment.PERF_PASSWORD || 'Abc12345' }}"
+          capture:
+            - json: "$.token"
+              as: token
+      - get:
+          url: "/api/review/overview"
+          headers:
+            Authorization: "Bearer {{ token }}"

@@ -1,0 +1,24 @@
+{
+  "name": "english-pro",
+  "version": "1.0.0",
+  "description": "EnglishPro testing and performance workspace",
+  "main": "mock-server.js",
+  "scripts": {
+    "test:performance": "artillery run testing/performance/critical-path.yml",
+    "test:performance:smoke": "artillery run testing/performance/smoke.yml"
+  },
+  "keywords": [
+    "english-learning",
+    "testing",
+    "performance"
+  ],
+  "author": "englishpro-core",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "artillery": "^2.0.22"
+  }
+}

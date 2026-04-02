@@ -1,0 +1,469 @@
+/* 测验页面样式 */
+.quiz-page {
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+/* 顶部导航 */
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-brand .logo {
+  font-size: 28px;
+}
+
+.nav-brand .brand-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #7f8c8d;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #4a90e2;
+  background: rgba(74, 144, 226, 0.1);
+}
+
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-user .username {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.nav-user .avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+}
+
+/* 主内容区 */
+.quiz-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+/* 测验开始页 */
+.quiz-start {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.quiz-start h1 {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 12px;
+}
+
+.quiz-intro {
+  font-size: 16px;
+  color: #7f8c8d;
+  margin-bottom: 40px;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 20px;
+  background: #fff2f0;
+  border: 1px solid #ffccc7;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  color: #cf1322;
+}
+
+.error-message button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #cf1322;
+}
+
+.quiz-modes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.mode-card {
+  padding: 40px 32px;
+  background: white;
+  border: 2px solid #e1e8ed;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.mode-card:hover:not(:disabled) {
+  border-color: #4a90e2;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(74, 144, 226, 0.15);
+}
+
+.mode-card:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mode-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.mode-card h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.mode-card p {
+  font-size: 14px;
+  color: #7f8c8d;
+  margin-bottom: 16px;
+}
+
+.mode-tag {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #f0f7ff;
+  color: #4a90e2;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e1e8ed;
+  border-top-color: #4a90e2;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* 测验进行页 */
+.quiz-session {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.quiz-progress {
+  margin-bottom: 32px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #7f8c8d;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e1e8ed;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4a90e2 0%, #52c41a 100%);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.question-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 选择题样式 */
+.choice-question .word-display {
+  text-align: center;
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.choice-question .word {
+  font-size: 36px;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.choice-question .phonetic {
+  font-size: 18px;
+  color: #7f8c8d;
+}
+
+.question-text {
+  font-size: 16px;
+  color: #7f8c8d;
+  margin-bottom: 24px;
+}
+
+.options-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: #f8f9fa;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+}
+
+.option-btn:hover:not(:disabled) {
+  background: #f0f7ff;
+  border-color: #4a90e2;
+}
+
+.option-btn:disabled {
+  cursor: default;
+}
+
+.option-btn.selected {
+  background: #f0f7ff;
+  border-color: #4a90e2;
+}
+
+.option-btn.correct {
+  background: #f6ffed;
+  border-color: #52c41a;
+}
+
+.option-btn.wrong {
+  background: #fff2f0;
+  border-color: #ff4d4f;
+}
+
+.option-label {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 50%;
+  font-weight: 600;
+  color: #7f8c8d;
+  flex-shrink: 0;
+}
+
+.option-btn.correct .option-label {
+  background: #52c41a;
+  color: white;
+}
+
+.option-btn.wrong .option-label {
+  background: #ff4d4f;
+  color: white;
+}
+
+.option-text {
+  flex: 1;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.result-icon {
+  font-size: 20px;
+}
+
+/* 拼写题样式 */
+.spelling-question .definition-display {
+  text-align: center;
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.spelling-question .part-of-speech {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #f0f7ff;
+  color: #4a90e2;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.spelling-question .definition {
+  font-size: 24px;
+  color: #2c3e50;
+  line-height: 1.5;
+}
+
+.spelling-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.spelling-input {
+  flex: 1;
+  padding: 16px 20px;
+  font-size: 18px;
+  border: 2px solid #e1e8ed;
+  border-radius: 12px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.spelling-input:focus {
+  border-color: #4a90e2;
+}
+
+.spelling-input.correct {
+  border-color: #52c41a;
+  background: #f6ffed;
+}
+
+.spelling-input.wrong {
+  border-color: #ff4d4f;
+  background: #fff2f0;
+}
+
+.submit-btn {
+  padding: 16px 32px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover {
+  background: #357abd;
+}
+
+.answer-feedback {
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.answer-feedback.correct {
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+.answer-feedback.wrong {
+  background: #fff2f0;
+  color: #ff4d4f;
+}
+
+.correct-answer {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* 提示信息 */
+.next-hint,
+.submit-hint {
+  text-align: center;
+  padding: 16px;
+  color: #7f8c8d;
+  font-size: 14px;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .quiz-content {
+    padding: 20px;
+  }
+
+  .quiz-modes {
+    grid-template-columns: 1fr;
+  }
+
+  .mode-card {
+    padding: 32px 24px;
+  }
+
+  .question-card {
+    padding: 24px;
+  }
+
+  .choice-question .word {
+    font-size: 28px;
+  }
+
+  .spelling-form {
+    flex-direction: column;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+}

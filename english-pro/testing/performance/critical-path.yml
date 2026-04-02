@@ -1,0 +1,56 @@
+config:
+  target: "{{ $processEnvironment.TARGET_URL || 'http://localhost:3001' }}"
+  phases:
+    - duration: 60
+      arrivalRate: 5
+      name: warm-up
+    - duration: 120
+      arrivalRate: 20
+      name: sustained-load
+    - duration: 60
+      arrivalRate: 35
+      name: spike
+  defaults:
+    headers:
+      Content-Type: application/json
+
+scenarios:
+  - name: health-check-and-login
+    flow:
+      - get:
+          url: "/api/health"
+      - post:
+          url: "/api/auth/login"
+          json:
+            email: "{{ $processEnvironment.PERF_EMAIL || 'perf@example.com' }}"
+            password: "{{ $processEnvironment.PERF_PASSWORD || 'Abc12345' }}"
+          capture:
+            - json: "$.token"
+              as: token
+      - get:
+          url: "/api/users/stats"
+          headers:
+            Authorization: "Bearer {{ token }}"
+
+  - name: review-and-leaderboard
+    flow:
+      - post:
+          url: "/api/auth/login"
+          json:
+            email: "{{ $processEnvironment.PERF_EMAIL || 'perf@example.com' }}"
+            password: "{{ $processEnvironment.PERF_PASSWORD || 'Abc12345' }}"
+          capture:
+            - json: "$.token"
+              as: token
+      - get:
+          url: "/api/review/overview"
+          headers:
+            Authorization: "Bearer {{ token }}"
+      - get:
+          url: "/api/leaderboard"
+          qs:
+            type: xp
+            page: 1
+            limit: 10
+          headers:
+            Authorization: "Bearer {{ token }}"

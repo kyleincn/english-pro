@@ -1,0 +1,6578 @@
+[
+  {
+    "word": "abandon",
+    "pos": "v.",
+    "meaning": "①抛弃, 遗弃(人/物/责); ②中止, 放弃(计划/做)",
+    "category": "ielts"
+  },
+  {
+    "word": "accuracy",
+    "pos": "n.",
+    "meaning": "准确性, 精确度",
+    "category": "ielts"
+  },
+  {
+    "word": "abandonment",
+    "pos": "n.",
+    "meaning": "①抛弃, 遗弃(人/物/责); ②中止, 放弃",
+    "category": "ielts"
+  },
+  {
+    "word": "accurate",
+    "pos": "adj.",
+    "meaning": "准确的, 精确的",
+    "category": "ielts"
+  },
+  {
+    "word": "abbreviation",
+    "pos": "n.",
+    "meaning": "缩写词, 缩略语",
+    "category": "ielts"
+  },
+  {
+    "word": "accusation",
+    "pos": "n.",
+    "meaning": "指控, 控告, 谴责",
+    "category": "ielts"
+  },
+  {
+    "word": "abeyance",
+    "pos": "n.",
+    "meaning": "搁置, 暂时中止",
+    "category": "ielts"
+  },
+  {
+    "word": "accuse",
+    "pos": "v.",
+    "meaning": "①指责, 责备; ②(向法庭)控告, 指控",
+    "category": "ielts"
+  },
+  {
+    "word": "abide",
+    "pos": "v.",
+    "meaning": "①遵守, 遵循(by); ②忍受, 容忍; adj. 持久的 (abiding)",
+    "category": "ielts"
+  },
+  {
+    "word": "achieve",
+    "pos": "v.",
+    "meaning": "①完成, 实现 (任务/目标); ②取得, 获得 (成绩/成功)",
+    "category": "ielts"
+  },
+  {
+    "word": "ability",
+    "pos": "n.",
+    "meaning": "能力, 本领, 才能",
+    "category": "ielts"
+  },
+  {
+    "word": "achievement",
+    "pos": "n.",
+    "meaning": "成就, 成绩, 完成",
+    "category": "ielts"
+  },
+  {
+    "word": "abnormal",
+    "pos": "adj.",
+    "meaning": "不正常的, 反常的",
+    "category": "ielts"
+  },
+  {
+    "word": "acid",
+    "pos": "n.",
+    "meaning": "酸; adj. ①(味道)酸的; ②(言辞)尖酸的",
+    "category": "ielts"
+  },
+  {
+    "word": "aboard",
+    "pos": "prep.",
+    "meaning": "在(车/船/飞机)上; adv. 上车/船, 登机",
+    "category": "ielts"
+  },
+  {
+    "word": "acknowledge",
+    "pos": "v.",
+    "meaning": "①承认, 认识到; ②致谢, 感谢",
+    "category": "ielts"
+  },
+  {
+    "word": "abolish",
+    "pos": "v.",
+    "meaning": "废除, 取消(法律/习俗)",
+    "category": "ielts"
+  },
+  {
+    "word": "acquaint",
+    "pos": "v.",
+    "meaning": "使熟悉, 使认识 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "abolition",
+    "pos": "n.",
+    "meaning": "(法律、习俗等)废除, 废止",
+    "category": "ielts"
+  },
+  {
+    "word": "acquaintance",
+    "pos": "n.",
+    "meaning": "①熟知, 了解的事; ②熟人, 相识的人",
+    "category": "ielts"
+  },
+  {
+    "word": "abortion",
+    "pos": "n.",
+    "meaning": "流产, 堕胎",
+    "category": "ielts"
+  },
+  {
+    "word": "acquainted",
+    "pos": "adj.",
+    "meaning": "(人/事物)了解的, 熟悉的",
+    "category": "ielts"
+  },
+  {
+    "word": "abortive",
+    "pos": "adj.",
+    "meaning": "失败的, 无结果的, 流产的",
+    "category": "ielts"
+  },
+  {
+    "word": "acquire",
+    "pos": "v.",
+    "meaning": "①获得, 习得(知识/技能); ②购得, 收购",
+    "category": "ielts"
+  },
+  {
+    "word": "abridge",
+    "pos": "v.",
+    "meaning": "缩短, 删节(文章等)",
+    "category": "ielts"
+  },
+  {
+    "word": "acquisition",
+    "pos": "n.",
+    "meaning": "①获得, 取得; ②收购, 购置物",
+    "category": "ielts"
+  },
+  {
+    "word": "abrogate",
+    "pos": "v.",
+    "meaning": "废除, 撤销(法律/协议)",
+    "category": "ielts"
+  },
+  {
+    "word": "activate",
+    "pos": "v.",
+    "meaning": "激活, 启动",
+    "category": "ielts"
+  },
+  {
+    "word": "abrupt",
+    "pos": "adj.",
+    "meaning": "①突然的, 意外的; ②唐突的, 生硬的",
+    "category": "ielts"
+  },
+  {
+    "word": "actual",
+    "pos": "adj.",
+    "meaning": "实际的, 真实的",
+    "category": "ielts"
+  },
+  {
+    "word": "absence",
+    "pos": "n.",
+    "meaning": "①缺席, 不在场; ②缺乏, 不存在",
+    "category": "ielts"
+  },
+  {
+    "word": "actually",
+    "pos": "adv.",
+    "meaning": "实际上, 事实上",
+    "category": "ielts"
+  },
+  {
+    "word": "absent",
+    "pos": "adj.",
+    "meaning": "①缺席的, 不在场的; ②缺乏的, 不存在的",
+    "category": "ielts"
+  },
+  {
+    "word": "acute",
+    "pos": "adj.",
+    "meaning": "①剧烈的, 急性的; ②敏锐的; ③锐角的, 尖的",
+    "category": "ielts"
+  },
+  {
+    "word": "absolute",
+    "pos": "adj.",
+    "meaning": "①绝对的, 完全的; ②确实的, 无疑的",
+    "category": "ielts"
+  },
+  {
+    "word": "adapt",
+    "pos": "v.",
+    "meaning": "①使适合, 适应(环境); ②改编, 改写, 改造",
+    "category": "ielts"
+  },
+  {
+    "word": "absolutely",
+    "pos": "adv.",
+    "meaning": "绝对地, 完全地",
+    "category": "ielts"
+  },
+  {
+    "word": "adaptation",
+    "pos": "n.",
+    "meaning": "①适应性; ②改编, 改写本",
+    "category": "ielts"
+  },
+  {
+    "word": "absorb",
+    "pos": "v.",
+    "meaning": "①吸收, 摄取; ②理解, 吸取(知识); ③吸引, 全神贯注",
+    "category": "ielts"
+  },
+  {
+    "word": "additional",
+    "pos": "adj.",
+    "meaning": "附加的, 额外的",
+    "category": "ielts"
+  },
+  {
+    "word": "absorption",
+    "pos": "n.",
+    "meaning": "①吸收, 同化; ②专注, 全神贯注",
+    "category": "ielts"
+  },
+  {
+    "word": "additive",
+    "pos": "n.",
+    "meaning": "(pl.) 添加剂, 添加物",
+    "category": "ielts"
+  },
+  {
+    "word": "abstract",
+    "pos": "adj.",
+    "meaning": "抽象的; n. 摘要, 梗概; v. 提取, 摘录",
+    "category": "ielts"
+  },
+  {
+    "word": "address",
+    "pos": "n.",
+    "meaning": "①地址; ②演讲; v. ①演讲, 致辞; ②处理, 解决",
+    "category": "ielts"
+  },
+  {
+    "word": "absurd",
+    "pos": "adj.",
+    "meaning": "荒谬的, 可笑的",
+    "category": "ielts"
+  },
+  {
+    "word": "adequate",
+    "pos": "adj.",
+    "meaning": "足够的, 充分的",
+    "category": "ielts"
+  },
+  {
+    "word": "absurdity",
+    "pos": "n.",
+    "meaning": "荒谬, 荒唐的言行",
+    "category": "ielts"
+  },
+  {
+    "word": "adhere",
+    "pos": "v.",
+    "meaning": "①黏附, 附着; ②遵守, 坚持 (规定/观点) (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "abundance",
+    "pos": "n.",
+    "meaning": "大量, 充裕",
+    "category": "ielts"
+  },
+  {
+    "word": "adhesive",
+    "pos": "n.",
+    "meaning": "黏合剂, 胶黏剂; adj. 黏合的, 黏附的",
+    "category": "ielts"
+  },
+  {
+    "word": "abundant",
+    "pos": "adj.",
+    "meaning": "大量的, 充裕的 (~ in)",
+    "category": "ielts"
+  },
+  {
+    "word": "adjacent",
+    "pos": "adj.",
+    "meaning": "邻近的, 毗邻的",
+    "category": "ielts"
+  },
+  {
+    "word": "abuse",
+    "pos": "v.",
+    "meaning": "n. ①滥用; ②虐待, 伤害; ③辱骂, 诋毁",
+    "category": "ielts"
+  },
+  {
+    "word": "adjoin",
+    "pos": "v.",
+    "meaning": "邻接, 毗连",
+    "category": "ielts"
+  },
+  {
+    "word": "academic",
+    "pos": "adj.",
+    "meaning": "①学术的, 教学的, 学院的; ②纯理论的; n. 学者",
+    "category": "ielts"
+  },
+  {
+    "word": "adjust",
+    "pos": "v.",
+    "meaning": "①调整, 调节; ②适应, 习惯 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "academy",
+    "pos": "n.",
+    "meaning": "①研究院, 专科院校; ②学会, 学术团体",
+    "category": "ielts"
+  },
+  {
+    "word": "adjustment",
+    "pos": "n.",
+    "meaning": "①调整, 调节; ②适应, 适应过程",
+    "category": "ielts"
+  },
+  {
+    "word": "accede",
+    "pos": "v.",
+    "meaning": "同意(请求、建议等)",
+    "category": "ielts"
+  },
+  {
+    "word": "administer",
+    "pos": "v.",
+    "meaning": "①管理, 治理(公司等); ②实施, 执行, 分发",
+    "category": "ielts"
+  },
+  {
+    "word": "accelerate",
+    "pos": "v.",
+    "meaning": "加速, 加快 (车辆/进程)",
+    "category": "ielts"
+  },
+  {
+    "word": "administration",
+    "pos": "n.",
+    "meaning": "①管理, 行政; ②管理部门, 行政机构",
+    "category": "ielts"
+  },
+  {
+    "word": "acceleration",
+    "pos": "n.",
+    "meaning": "加速度, 加快, 促进",
+    "category": "ielts"
+  },
+  {
+    "word": "administrative",
+    "pos": "adj.",
+    "meaning": "行政的, 管理的",
+    "category": "ielts"
+  },
+  {
+    "word": "access",
+    "pos": "n.",
+    "meaning": "①入口, 通道; ②进入权, 接近机会; v. 获取, 使用",
+    "category": "ielts"
+  },
+  {
+    "word": "admiration",
+    "pos": "n.",
+    "meaning": "钦佩, 羡慕, 赞赏",
+    "category": "ielts"
+  },
+  {
+    "word": "accessible",
+    "pos": "adj.",
+    "meaning": "①可到达的, 可接近的; ②易懂的, 平易近人的",
+    "category": "ielts"
+  },
+  {
+    "word": "admire",
+    "pos": "v.",
+    "meaning": "①钦佩, 仰慕; ②欣赏, 观赏",
+    "category": "ielts"
+  },
+  {
+    "word": "accessory",
+    "pos": "n.",
+    "meaning": "配件, 附件",
+    "category": "ielts"
+  },
+  {
+    "word": "admission",
+    "pos": "n.",
+    "meaning": "①准许进入, 录取; ②入场费, 门票; ③承认, 坦白",
+    "category": "ielts"
+  },
+  {
+    "word": "accident",
+    "pos": "n.",
+    "meaning": "①交通事故, 车祸; ②意外, 偶然",
+    "category": "ielts"
+  },
+  {
+    "word": "admit",
+    "pos": "v.",
+    "meaning": "①承认, 供认; ②准许(入场, 入学等), 接纳",
+    "category": "ielts"
+  },
+  {
+    "word": "accidental",
+    "pos": "adj.",
+    "meaning": "意外的, 偶然的",
+    "category": "ielts"
+  },
+  {
+    "word": "admittedly",
+    "pos": "adv.",
+    "meaning": "公认地, 无可否认",
+    "category": "ielts"
+  },
+  {
+    "word": "accidentally",
+    "pos": "adv.",
+    "meaning": "意外地, 偶然地",
+    "category": "ielts"
+  },
+  {
+    "word": "adolescence",
+    "pos": "n.",
+    "meaning": "青春, 青春期",
+    "category": "ielts"
+  },
+  {
+    "word": "accommodate",
+    "pos": "v.",
+    "meaning": "①容纳, 提供住宿; ②适应, 迁就(新情况)",
+    "category": "ielts"
+  },
+  {
+    "word": "adolescent",
+    "pos": "adj.",
+    "meaning": "青春期的, 青少年的; n. 青少年",
+    "category": "ielts"
+  },
+  {
+    "word": "accommodation",
+    "pos": "n.",
+    "meaning": "(pl.) 住宿, 膳宿",
+    "category": "ielts"
+  },
+  {
+    "word": "adopt",
+    "pos": "v.",
+    "meaning": "①采用, 采纳(建议等); ②收养, 领养(小孩)",
+    "category": "ielts"
+  },
+  {
+    "word": "accompaniment",
+    "pos": "n.",
+    "meaning": "①(音乐)伴奏; ②伴随物",
+    "category": "ielts"
+  },
+  {
+    "word": "adoption",
+    "pos": "n.",
+    "meaning": "①采用, 接纳(意见等); ②收养, 领养",
+    "category": "ielts"
+  },
+  {
+    "word": "accompany",
+    "pos": "v.",
+    "meaning": "①陪伴, 陪同; ②伴随, 附加, 一起发生",
+    "category": "ielts"
+  },
+  {
+    "word": "adore",
+    "pos": "v.",
+    "meaning": "①热爱, 爱慕(某人); ②喜爱, 极喜欢(某事物)",
+    "category": "ielts"
+  },
+  {
+    "word": "accomplish",
+    "pos": "v.",
+    "meaning": "完成, 实现, 达到 (任务/目的)",
+    "category": "ielts"
+  },
+  {
+    "word": "adorn",
+    "pos": "v.",
+    "meaning": "装饰, 装扮",
+    "category": "ielts"
+  },
+  {
+    "word": "accomplishment",
+    "pos": "n.",
+    "meaning": "成就, 成绩, 完成",
+    "category": "ielts"
+  },
+  {
+    "word": "adornment",
+    "pos": "n.",
+    "meaning": "装饰, 装饰品",
+    "category": "ielts"
+  },
+  {
+    "word": "adult",
+    "pos": "n.",
+    "meaning": "成年人; adj. 成年的, 成熟的",
+    "category": "ielts"
+  },
+  {
+    "word": "accountant",
+    "pos": "n.",
+    "meaning": "会计员, 会计师",
+    "category": "ielts"
+  },
+  {
+    "word": "accounting",
+    "pos": "n.",
+    "meaning": "会计, 会计学",
+    "category": "ielts"
+  },
+  {
+    "word": "advanced",
+    "pos": "adj.",
+    "meaning": "①先进的, 发达的; ②(课程等)高级的, 高等的",
+    "category": "ielts"
+  },
+  {
+    "word": "accrue",
+    "pos": "v.",
+    "meaning": "(利息等)逐渐增长, 增加",
+    "category": "ielts"
+  },
+  {
+    "word": "adventure",
+    "pos": "n.",
+    "meaning": "冒险, 奇遇; v. 冒险",
+    "category": "ielts"
+  },
+  {
+    "word": "accumulate",
+    "pos": "v.",
+    "meaning": "积累, 积聚",
+    "category": "ielts"
+  },
+  {
+    "word": "adventurous",
+    "pos": "adj.",
+    "meaning": "冒险的, 大胆的",
+    "category": "ielts"
+  },
+  {
+    "word": "accumulation",
+    "pos": "n.",
+    "meaning": "累积, 积累物",
+    "category": "ielts"
+  },
+  {
+    "word": "adversary",
+    "pos": "n.",
+    "meaning": "(辩论/战斗)对手, 敌手",
+    "category": "ielts"
+  },
+  {
+    "word": "adverse",
+    "pos": "adj.",
+    "meaning": "不利的, 有害的, 反面的, 逆的",
+    "category": "ielts"
+  },
+  {
+    "word": "alongside",
+    "pos": "prep.",
+    "meaning": "adv. ①在…旁边, 沿着; ②一起, 同时",
+    "category": "ielts"
+  },
+  {
+    "word": "adversity",
+    "pos": "n.",
+    "meaning": "逆境, 厄运, 苦难",
+    "category": "ielts"
+  },
+  {
+    "word": "alter",
+    "pos": "v.",
+    "meaning": "改变, 更改",
+    "category": "ielts"
+  },
+  {
+    "word": "advertise",
+    "pos": "v.",
+    "meaning": "做广告, 宣传, 公告",
+    "category": "ielts"
+  },
+  {
+    "word": "alternate",
+    "pos": "adj.",
+    "meaning": "交替的, 轮流的; v. 交替, 轮流",
+    "category": "ielts"
+  },
+  {
+    "word": "advisable",
+    "pos": "adj.",
+    "meaning": "明智的, 可取的",
+    "category": "ielts"
+  },
+  {
+    "word": "alternation",
+    "pos": "n.",
+    "meaning": "交替, 轮流, 间隔",
+    "category": "ielts"
+  },
+  {
+    "word": "advocate",
+    "pos": "v.",
+    "meaning": "提倡, 拥护; n. 提倡者, 拥护者",
+    "category": "ielts"
+  },
+  {
+    "word": "alternative",
+    "pos": "n.",
+    "meaning": "可供选择, 替换物; adj. 备选的, 替代的",
+    "category": "ielts"
+  },
+  {
+    "word": "aerial",
+    "pos": "adj.",
+    "meaning": "①空中的, 空气中的; ②航空的, 航拍的",
+    "category": "ielts"
+  },
+  {
+    "word": "altitude",
+    "pos": "n.",
+    "meaning": "①高度, 海拔; ②(pl.) 高处, 高地",
+    "category": "ielts"
+  },
+  {
+    "word": "affect",
+    "pos": "v.",
+    "meaning": "①影响, 作用于, (疾病)侵袭; ②感动, 打动",
+    "category": "ielts"
+  },
+  {
+    "word": "aluminum",
+    "pos": "n.",
+    "meaning": "铝 (= aluminium)",
+    "category": "ielts"
+  },
+  {
+    "word": "affection",
+    "pos": "n.",
+    "meaning": "喜爱, 爱慕, 感情",
+    "category": "ielts"
+  },
+  {
+    "word": "amateur",
+    "pos": "adj.",
+    "meaning": "业余的; n. 业余爱好者",
+    "category": "ielts"
+  },
+  {
+    "word": "affectionate",
+    "pos": "adj.",
+    "meaning": "深情的, 充满爱的",
+    "category": "ielts"
+  },
+  {
+    "word": "amaze",
+    "pos": "v.",
+    "meaning": "使惊奇, 使惊叹",
+    "category": "ielts"
+  },
+  {
+    "word": "affiliate",
+    "pos": "v.",
+    "meaning": "使隶属, 加入; n. 附属机构",
+    "category": "ielts"
+  },
+  {
+    "word": "amazement",
+    "pos": "n.",
+    "meaning": "惊奇, 惊愕",
+    "category": "ielts"
+  },
+  {
+    "word": "affirm",
+    "pos": "v.",
+    "meaning": "断言, 肯定, 确认",
+    "category": "ielts"
+  },
+  {
+    "word": "ambassador",
+    "pos": "n.",
+    "meaning": "大使, 使节, 形象大使",
+    "category": "ielts"
+  },
+  {
+    "word": "affirmation",
+    "pos": "n.",
+    "meaning": "断言, 肯定",
+    "category": "ielts"
+  },
+  {
+    "word": "ambiguity",
+    "pos": "n.",
+    "meaning": "模棱两可, 歧义",
+    "category": "ielts"
+  },
+  {
+    "word": "affirmative",
+    "pos": "adj.",
+    "meaning": "肯定的, 同意的; n. 肯定, 同意",
+    "category": "ielts"
+  },
+  {
+    "word": "ambiguous",
+    "pos": "adj.",
+    "meaning": "模棱两可的, 不明确的",
+    "category": "ielts"
+  },
+  {
+    "word": "afford",
+    "pos": "v.",
+    "meaning": "①买得起, 负担得起; ②提供 (机会/好处)",
+    "category": "ielts"
+  },
+  {
+    "word": "ambition",
+    "pos": "n.",
+    "meaning": "①雄心, 野心; ②目标, 目的",
+    "category": "ielts"
+  },
+  {
+    "word": "affordable",
+    "pos": "adj.",
+    "meaning": "价格实惠的, 负担得起的",
+    "category": "ielts"
+  },
+  {
+    "word": "ambitious",
+    "pos": "adj.",
+    "meaning": "①有雄心的, 有野心的; ②宏大的, 艰巨的",
+    "category": "ielts"
+  },
+  {
+    "word": "agency",
+    "pos": "n.",
+    "meaning": "①中介, 代理机构; ②政府部门 (局/处/署)",
+    "category": "ielts"
+  },
+  {
+    "word": "ambulance",
+    "pos": "n.",
+    "meaning": "救护车",
+    "category": "ielts"
+  },
+  {
+    "word": "agent",
+    "pos": "n.",
+    "meaning": "代理人, 经纪人, [计] 代理程序",
+    "category": "ielts"
+  },
+  {
+    "word": "amend",
+    "pos": "v.",
+    "meaning": "修改, 修订(法律/文本)",
+    "category": "ielts"
+  },
+  {
+    "word": "aggravate",
+    "pos": "v.",
+    "meaning": "加重, 恶化, 加剧",
+    "category": "ielts"
+  },
+  {
+    "word": "amendment",
+    "pos": "n.",
+    "meaning": "①修改, 修订; ②[法] 修正案",
+    "category": "ielts"
+  },
+  {
+    "word": "aggregate",
+    "pos": "n.",
+    "meaning": "合计, 总数; adj. 总计的, 总数的; v. 合计, 汇总",
+    "category": "ielts"
+  },
+  {
+    "word": "amends",
+    "pos": "n.",
+    "meaning": "赔偿, 补偿 (赔罪)",
+    "category": "ielts"
+  },
+  {
+    "word": "aggregation",
+    "pos": "n.",
+    "meaning": "汇总, 集合, 聚合",
+    "category": "ielts"
+  },
+  {
+    "word": "amiable",
+    "pos": "adj.",
+    "meaning": "和蔼可亲的, 亲切友好的",
+    "category": "ielts"
+  },
+  {
+    "word": "aggressive",
+    "pos": "adj.",
+    "meaning": "①挑衅的, 好斗的; ②进取的, 有闯劲的",
+    "category": "ielts"
+  },
+  {
+    "word": "amicable",
+    "pos": "adj.",
+    "meaning": "(关系)友好的, 和睦的",
+    "category": "ielts"
+  },
+  {
+    "word": "aggressor",
+    "pos": "n.",
+    "meaning": "侵略者, 挑衅者",
+    "category": "ielts"
+  },
+  {
+    "word": "amid",
+    "pos": "prep.",
+    "meaning": "在...之间, 在...之中",
+    "category": "ielts"
+  },
+  {
+    "word": "agitate",
+    "pos": "v.",
+    "meaning": "①搅动, 鼓动; ②使不安, 使焦虑",
+    "category": "ielts"
+  },
+  {
+    "word": "ammunition",
+    "pos": "n.",
+    "meaning": "①弹药, 军火; ②(辩论中) 把柄, 论据",
+    "category": "ielts"
+  },
+  {
+    "word": "agitation",
+    "pos": "n.",
+    "meaning": "①鼓动, 煽动; ②焦虑不安, 烦乱",
+    "category": "ielts"
+  },
+  {
+    "word": "amount",
+    "pos": "n.",
+    "meaning": "数额, 总额; v. 总计, 达到 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "agony",
+    "pos": "n.",
+    "meaning": "(精神/肉体)极度痛苦, 创痛",
+    "category": "ielts"
+  },
+  {
+    "word": "ample",
+    "pos": "adj.",
+    "meaning": "①充足的, 充裕的; ②宽大的, 宽敞的",
+    "category": "ielts"
+  },
+  {
+    "word": "agreeable",
+    "pos": "adj.",
+    "meaning": "①宜人的, 令人愉快的; ②随和的, 欣然同意的",
+    "category": "ielts"
+  },
+  {
+    "word": "amplification",
+    "pos": "n.",
+    "meaning": "①放大, 增强(声音等); ②详述, 提供详情",
+    "category": "ielts"
+  },
+  {
+    "word": "agreement",
+    "pos": "n.",
+    "meaning": "①协议, 协定; ②同意, 意见一致",
+    "category": "ielts"
+  },
+  {
+    "word": "amplify",
+    "pos": "v.",
+    "meaning": "①放大, 增强; ②详述, 阐发",
+    "category": "ielts"
+  },
+  {
+    "word": "agriculture",
+    "pos": "n.",
+    "meaning": "农业, 农学",
+    "category": "ielts"
+  },
+  {
+    "word": "amuse",
+    "pos": "v.",
+    "meaning": "①逗乐, 逗笑; ②娱乐, 消遣",
+    "category": "ielts"
+  },
+  {
+    "word": "aid",
+    "pos": "n.",
+    "meaning": "援助, 救援物资; v. 帮助, 援助",
+    "category": "ielts"
+  },
+  {
+    "word": "analogy",
+    "pos": "n.",
+    "meaning": "类比, 比拟, 比喻",
+    "category": "ielts"
+  },
+  {
+    "word": "ailment",
+    "pos": "n.",
+    "meaning": "小恙, 轻病",
+    "category": "ielts"
+  },
+  {
+    "word": "analysis",
+    "pos": "n.",
+    "meaning": "分析, 分解",
+    "category": "ielts"
+  },
+  {
+    "word": "aim",
+    "pos": "n.",
+    "meaning": "目的, 目标; v. ①打算, 旨在(~ to); ②对准, 针对(at)",
+    "category": "ielts"
+  },
+  {
+    "word": "analytical",
+    "pos": "adj.",
+    "meaning": "分析的, 善于分析的 (= analytic)",
+    "category": "ielts"
+  },
+  {
+    "word": "air",
+    "pos": "n.",
+    "meaning": "①空气, 大气, 天空; ②(pl.) 气派, 神气",
+    "category": "ielts"
+  },
+  {
+    "word": "analyze",
+    "pos": "v.",
+    "meaning": "分析, 分解(= analyse)",
+    "category": "ielts"
+  },
+  {
+    "word": "aircraft",
+    "pos": "n.",
+    "meaning": "飞机, 飞行器",
+    "category": "ielts"
+  },
+  {
+    "word": "ancestor",
+    "pos": "n.",
+    "meaning": "祖宗, 祖先, (物种)前身",
+    "category": "ielts"
+  },
+  {
+    "word": "aisle",
+    "pos": "n.",
+    "meaning": "(教室等的)走道, 过道, 走廊",
+    "category": "ielts"
+  },
+  {
+    "word": "anchor",
+    "pos": "n.",
+    "meaning": "①锚; ②(节目)主持人; v. 锚定, 使固定",
+    "category": "ielts"
+  },
+  {
+    "word": "ajar",
+    "pos": "adj.",
+    "meaning": "(门)微开着, 半开着",
+    "category": "ielts"
+  },
+  {
+    "word": "anecdote",
+    "pos": "n.",
+    "meaning": "轶事, 趣闻",
+    "category": "ielts"
+  },
+  {
+    "word": "alarm",
+    "pos": "n.",
+    "meaning": "闹钟, 警报(器); v. 使惊恐, 使警觉",
+    "category": "ielts"
+  },
+  {
+    "word": "angular",
+    "pos": "adj.",
+    "meaning": "①尖的, 有尖角的; ②骨瘦如柴的",
+    "category": "ielts"
+  },
+  {
+    "word": "album",
+    "pos": "n.",
+    "meaning": "①相册, 邮票册; ②音乐专辑",
+    "category": "ielts"
+  },
+  {
+    "word": "animate",
+    "pos": "v.",
+    "meaning": "使具活力, 使有生气; adj. 有活力的, 有生气的",
+    "category": "ielts"
+  },
+  {
+    "word": "alert",
+    "pos": "n.",
+    "meaning": "警报, 提示信息; v. 报警, 使注意; adj. 警觉的, 机警的",
+    "category": "ielts"
+  },
+  {
+    "word": "animation",
+    "pos": "n.",
+    "meaning": "①动画制作, 动画片; ②生气, 活力",
+    "category": "ielts"
+  },
+  {
+    "word": "alien",
+    "pos": "adj.",
+    "meaning": "①外星的, 外国的; ②陌生, 异样的; n. 外星/外国人",
+    "category": "ielts"
+  },
+  {
+    "word": "ankle",
+    "pos": "n.",
+    "meaning": "踝, 踝关节",
+    "category": "ielts"
+  },
+  {
+    "word": "alienate",
+    "pos": "v.",
+    "meaning": "使疏远, 离间",
+    "category": "ielts"
+  },
+  {
+    "word": "annex",
+    "pos": "v.",
+    "meaning": "占领, 并吞(土地等); n. 附属物 (附件/配楼)",
+    "category": "ielts"
+  },
+  {
+    "word": "alignment",
+    "pos": "n.",
+    "meaning": "对齐, 对准",
+    "category": "ielts"
+  },
+  {
+    "word": "anniversary",
+    "pos": "n.",
+    "meaning": "周年纪念日",
+    "category": "ielts"
+  },
+  {
+    "word": "alike",
+    "pos": "adj.",
+    "meaning": "相似的, 相像的; adv. 相似地, 相像地",
+    "category": "ielts"
+  },
+  {
+    "word": "announce",
+    "pos": "v.",
+    "meaning": "①(正式) 宣布, 通告; ②广播, 通知 (机场/电台)",
+    "category": "ielts"
+  },
+  {
+    "word": "allergic",
+    "pos": "adj.",
+    "meaning": "①对…过敏的; ②对…极讨厌的, 反感的",
+    "category": "ielts"
+  },
+  {
+    "word": "announcement",
+    "pos": "n.",
+    "meaning": "宣布, 公告",
+    "category": "ielts"
+  },
+  {
+    "word": "allergy",
+    "pos": "n.",
+    "meaning": "①(食物/药物)过敏症; ②厌恶, 反感",
+    "category": "ielts"
+  },
+  {
+    "word": "announcer",
+    "pos": "n.",
+    "meaning": "广播员, 播音员, 节目主持人",
+    "category": "ielts"
+  },
+  {
+    "word": "alliance",
+    "pos": "n.",
+    "meaning": "联盟, 同盟",
+    "category": "ielts"
+  },
+  {
+    "word": "annoy",
+    "pos": "v.",
+    "meaning": "①使恼怒, 使生气; ②打扰, 骚扰",
+    "category": "ielts"
+  },
+  {
+    "word": "allocate",
+    "pos": "v.",
+    "meaning": "分配, 分派 (资金/任务)",
+    "category": "ielts"
+  },
+  {
+    "word": "annual",
+    "pos": "adj.",
+    "meaning": "每年的, 年度的; n. 年刊, 年鉴",
+    "category": "ielts"
+  },
+  {
+    "word": "allot",
+    "pos": "v.",
+    "meaning": "分配, 摊派(时间/资金)",
+    "category": "ielts"
+  },
+  {
+    "word": "annually",
+    "pos": "adv.",
+    "meaning": "一年一次, 每年",
+    "category": "ielts"
+  },
+  {
+    "word": "allowance",
+    "pos": "n.",
+    "meaning": "①津贴, 零用钱; ②限额, 定量",
+    "category": "ielts"
+  },
+  {
+    "word": "antagonism",
+    "pos": "n.",
+    "meaning": "敌对, 对抗, 敌意",
+    "category": "ielts"
+  },
+  {
+    "word": "alloy",
+    "pos": "n.",
+    "meaning": "合金",
+    "category": "ielts"
+  },
+  {
+    "word": "antagonist",
+    "pos": "n.",
+    "meaning": "敌手, 对手",
+    "category": "ielts"
+  },
+  {
+    "word": "ally",
+    "pos": "n.",
+    "meaning": "盟友, 支持者; v. 结盟",
+    "category": "ielts"
+  },
+  {
+    "word": "antarctic",
+    "pos": "adj.",
+    "meaning": "南极的; n. 南极",
+    "category": "ielts"
+  },
+  {
+    "word": "antibiotic",
+    "pos": "n.",
+    "meaning": "抗生素, 抗菌素; adj. 抗生的, 抗菌的",
+    "category": "ielts"
+  },
+  {
+    "word": "arise",
+    "pos": "v.",
+    "meaning": "①(问题)出现, 发生; ②引起, 起源于; ③起立, 起床",
+    "category": "ielts"
+  },
+  {
+    "word": "anticipate",
+    "pos": "v.",
+    "meaning": "预料, 预期, 期望",
+    "category": "ielts"
+  },
+  {
+    "word": "aristocracy",
+    "pos": "n.",
+    "meaning": "贵族(阶层), 贵族统治",
+    "category": "ielts"
+  },
+  {
+    "word": "anticipation",
+    "pos": "n.",
+    "meaning": "预料, 预期, 期望",
+    "category": "ielts"
+  },
+  {
+    "word": "aristocrat",
+    "pos": "n.",
+    "meaning": "贵族",
+    "category": "ielts"
+  },
+  {
+    "word": "antique",
+    "pos": "adj.",
+    "meaning": "古老的, 古董的; n. 古董, 文物",
+    "category": "ielts"
+  },
+  {
+    "word": "arithmetic",
+    "pos": "n.",
+    "meaning": "算术, 算法",
+    "category": "ielts"
+  },
+  {
+    "word": "antonym",
+    "pos": "n.",
+    "meaning": "[语] 反义词",
+    "category": "ielts"
+  },
+  {
+    "word": "armour",
+    "pos": "n.",
+    "meaning": "盔甲, 装甲 (= armor)",
+    "category": "ielts"
+  },
+  {
+    "word": "anxiety",
+    "pos": "n.",
+    "meaning": "忧虑, 不安, 焦虑(症)",
+    "category": "ielts"
+  },
+  {
+    "word": "arms",
+    "pos": "n.",
+    "meaning": "武器, 军火",
+    "category": "ielts"
+  },
+  {
+    "word": "anxious",
+    "pos": "adj.",
+    "meaning": "①焦虑的, 忧虑的(about); ②急切的, 渴望的 (to)",
+    "category": "ielts"
+  },
+  {
+    "word": "arouse",
+    "pos": "v.",
+    "meaning": "①激起, 引起(情感等); ②唤醒, 睡醒",
+    "category": "ielts"
+  },
+  {
+    "word": "apart",
+    "pos": "adv.",
+    "meaning": "①相距, 分开; ②分离, 破碎 (fall ~); ③除了(~ from)",
+    "category": "ielts"
+  },
+  {
+    "word": "arrange",
+    "pos": "v.",
+    "meaning": "①整理, 布置; ②安排, 筹备; ③商定, 约定",
+    "category": "ielts"
+  },
+  {
+    "word": "ape",
+    "pos": "n.",
+    "meaning": "类人猿; v. 模仿 (笨拙地)",
+    "category": "ielts"
+  },
+  {
+    "word": "arrangement",
+    "pos": "n.",
+    "meaning": "①整理, 排列; ②安排, 筹备; ③商定, 约定",
+    "category": "ielts"
+  },
+  {
+    "word": "apologize",
+    "pos": "v.",
+    "meaning": "道歉, 认错 (= apologise)",
+    "category": "ielts"
+  },
+  {
+    "word": "array",
+    "pos": "n.",
+    "meaning": "①大量, 一系列; ②排列, 陈列",
+    "category": "ielts"
+  },
+  {
+    "word": "apology",
+    "pos": "n.",
+    "meaning": "道歉, 歉意",
+    "category": "ielts"
+  },
+  {
+    "word": "arrest",
+    "pos": "v.",
+    "meaning": "n. 逮捕, 拘留",
+    "category": "ielts"
+  },
+  {
+    "word": "apparatus",
+    "pos": "n.",
+    "meaning": "①仪器, 装置; ②机构, 国家机器",
+    "category": "ielts"
+  },
+  {
+    "word": "arrogance",
+    "pos": "n.",
+    "meaning": "傲慢, 自大",
+    "category": "ielts"
+  },
+  {
+    "word": "apparent",
+    "pos": "adj.",
+    "meaning": "①明显的, 显而易见的; ②貌似的, 表面上的",
+    "category": "ielts"
+  },
+  {
+    "word": "arrogant",
+    "pos": "adj.",
+    "meaning": "傲慢的, 自大的",
+    "category": "ielts"
+  },
+  {
+    "word": "appeal",
+    "pos": "n.",
+    "meaning": "v. ①上诉, 申诉; ②呼吁, 恳求; ③吸引(力), 感染(力)",
+    "category": "ielts"
+  },
+  {
+    "word": "article",
+    "pos": "n.",
+    "meaning": "①文章, 论文; ②(法律/合同)条款; ③物件, 物品",
+    "category": "ielts"
+  },
+  {
+    "word": "appealing",
+    "pos": "adj.",
+    "meaning": "吸引人的, 有感染力的",
+    "category": "ielts"
+  },
+  {
+    "word": "artificial",
+    "pos": "adj.",
+    "meaning": "①人造的, 人工的; ②不自然的, 虚假的",
+    "category": "ielts"
+  },
+  {
+    "word": "appendix",
+    "pos": "n.",
+    "meaning": "①(书末的)附录; ②阑尾",
+    "category": "ielts"
+  },
+  {
+    "word": "ascend",
+    "pos": "v.",
+    "meaning": "①上升, 升高; ②攀登, 登上",
+    "category": "ielts"
+  },
+  {
+    "word": "appetite",
+    "pos": "n.",
+    "meaning": "①食欲, 胃口; ②欲望, 渴望 (~ for)",
+    "category": "ielts"
+  },
+  {
+    "word": "ascertain",
+    "pos": "v.",
+    "meaning": "查明, 确定",
+    "category": "ielts"
+  },
+  {
+    "word": "applaud",
+    "pos": "v.",
+    "meaning": "①鼓掌, 喝彩; ②称赞, 赞许",
+    "category": "ielts"
+  },
+  {
+    "word": "ascribe",
+    "pos": "v.",
+    "meaning": "①归因于, 归功于 (~ to); ②认为...具有",
+    "category": "ielts"
+  },
+  {
+    "word": "appliance",
+    "pos": "n.",
+    "meaning": "家用电器, 器具",
+    "category": "ielts"
+  },
+  {
+    "word": "ashamed",
+    "pos": "adj.",
+    "meaning": "惭愧的, 羞耻的",
+    "category": "ielts"
+  },
+  {
+    "word": "applicable",
+    "pos": "adj.",
+    "meaning": "适用的, 合适的",
+    "category": "ielts"
+  },
+  {
+    "word": "aside",
+    "pos": "adv.",
+    "meaning": "①向旁边, 在旁边; ②存, 留(set ~); ③撇开(~ from)",
+    "category": "ielts"
+  },
+  {
+    "word": "applicant",
+    "pos": "n.",
+    "meaning": "申请人, 求职者",
+    "category": "ielts"
+  },
+  {
+    "word": "aspect",
+    "pos": "n.",
+    "meaning": "①(问题等的)方面, 层面; ②外观, 面貌",
+    "category": "ielts"
+  },
+  {
+    "word": "application",
+    "pos": "n.",
+    "meaning": "①申请(表); ②应用, 实施; ③应用程序 (= app)",
+    "category": "ielts"
+  },
+  {
+    "word": "aspirin",
+    "pos": "n.",
+    "meaning": "阿司匹林",
+    "category": "ielts"
+  },
+  {
+    "word": "apply",
+    "pos": "v.",
+    "meaning": "①申请, 请求 (~ for); ②应用, 实施 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "assassination",
+    "pos": "n.",
+    "meaning": "暗杀, 行刺",
+    "category": "ielts"
+  },
+  {
+    "word": "appoint",
+    "pos": "v.",
+    "meaning": "①任命, 委派; ②约定(时间/地点)",
+    "category": "ielts"
+  },
+  {
+    "word": "assault",
+    "pos": "v.",
+    "meaning": "袭击, 殴打; n. ①袭击, 殴打; ②冲击, 抨击",
+    "category": "ielts"
+  },
+  {
+    "word": "appointment",
+    "pos": "n.",
+    "meaning": "①任命, 委派; ②约会, 预约",
+    "category": "ielts"
+  },
+  {
+    "word": "assemble",
+    "pos": "v.",
+    "meaning": "①集合, 聚集, 收集; ②组装, 装配(机器等)",
+    "category": "ielts"
+  },
+  {
+    "word": "appreciable",
+    "pos": "adj.",
+    "meaning": "可觉察的, 可观的, 明显的",
+    "category": "ielts"
+  },
+  {
+    "word": "assembly",
+    "pos": "n.",
+    "meaning": "①装配, 组装 (装配线); ②集合, 集会, (美)议会",
+    "category": "ielts"
+  },
+  {
+    "word": "appreciate",
+    "pos": "v.",
+    "meaning": "①欣赏, 重视; ②领会, 理解; ③感激",
+    "category": "ielts"
+  },
+  {
+    "word": "assert",
+    "pos": "v.",
+    "meaning": "①断言, 坚称; ②主张, 维护(权利/权威)",
+    "category": "ielts"
+  },
+  {
+    "word": "appreciation",
+    "pos": "n.",
+    "meaning": "①欣赏, 鉴赏, 理解; ②感激; ③增值, 升值",
+    "category": "ielts"
+  },
+  {
+    "word": "assess",
+    "pos": "v.",
+    "meaning": "①评估, 评定(质量); ②估算, 核定(数量/价值)",
+    "category": "ielts"
+  },
+  {
+    "word": "appreciative",
+    "pos": "adj.",
+    "meaning": "①有鉴赏力的, 欣赏的; ②感激的",
+    "category": "ielts"
+  },
+  {
+    "word": "assessment",
+    "pos": "n.",
+    "meaning": "①评估, 评定(结果); ②估价, 核定(款额)",
+    "category": "ielts"
+  },
+  {
+    "word": "apprentice",
+    "pos": "n.",
+    "meaning": "学徒, 徒弟; v. 当学徒",
+    "category": "ielts"
+  },
+  {
+    "word": "assign",
+    "pos": "v.",
+    "meaning": "①分配, 分派(任务/资源); ②指派, 委派; ③指定, 确定",
+    "category": "ielts"
+  },
+  {
+    "word": "approach",
+    "pos": "v.",
+    "meaning": "①接近, 靠近; ②处理; n. ①接近; ②方式, 方法",
+    "category": "ielts"
+  },
+  {
+    "word": "assignment",
+    "pos": "n.",
+    "meaning": "①任务, 作业; ②分配, 委派",
+    "category": "ielts"
+  },
+  {
+    "word": "appropriate",
+    "pos": "adj.",
+    "meaning": "适合的, 恰当的; v. 占用, 挪用",
+    "category": "ielts"
+  },
+  {
+    "word": "assist",
+    "pos": "v.",
+    "meaning": "帮助, 协助",
+    "category": "ielts"
+  },
+  {
+    "word": "approval",
+    "pos": "n.",
+    "meaning": "①(官方)批准, 认可; ②赞成, 同意",
+    "category": "ielts"
+  },
+  {
+    "word": "assistance",
+    "pos": "n.",
+    "meaning": "帮助, 援助, 补助",
+    "category": "ielts"
+  },
+  {
+    "word": "approve",
+    "pos": "v.",
+    "meaning": "①(官方)批准, 认可; ②赞成, 同意 (~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "assistant",
+    "pos": "n.",
+    "meaning": "助手, 助教, 店员; adj. 助理的, 副的",
+    "category": "ielts"
+  },
+  {
+    "word": "approximate",
+    "pos": "adj.",
+    "meaning": "大概的, 大约的; v. 近似, 接近",
+    "category": "ielts"
+  },
+  {
+    "word": "associate",
+    "pos": "v.",
+    "meaning": "①联想, 关联; ②交往, 结交; n. 同事; adj. 副的",
+    "category": "ielts"
+  },
+  {
+    "word": "approximately",
+    "pos": "adv.",
+    "meaning": "大约, 近乎",
+    "category": "ielts"
+  },
+  {
+    "word": "association",
+    "pos": "n.",
+    "meaning": "①协会, 社团; ②关联, 联系, 联合",
+    "category": "ielts"
+  },
+  {
+    "word": "apt",
+    "pos": "adj.",
+    "meaning": "①恰当的, 适宜的; ②易于, 有…倾向的 (be ~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "assorted",
+    "pos": "adj.",
+    "meaning": "各种各样的, 混杂的",
+    "category": "ielts"
+  },
+  {
+    "word": "aptitude",
+    "pos": "n.",
+    "meaning": "天资, 天赋",
+    "category": "ielts"
+  },
+  {
+    "word": "assortment",
+    "pos": "n.",
+    "meaning": "各种各样, 混合物",
+    "category": "ielts"
+  },
+  {
+    "word": "arbitrary",
+    "pos": "adj.",
+    "meaning": "①任意的, 随心所欲; ②专横的, 专制的",
+    "category": "ielts"
+  },
+  {
+    "word": "assume",
+    "pos": "v.",
+    "meaning": "①假定, 臆断; ②承担(责任), 就职; ③呈现, 装出",
+    "category": "ielts"
+  },
+  {
+    "word": "arbitrator",
+    "pos": "n.",
+    "meaning": "仲裁人, 公断人(或机构)",
+    "category": "ielts"
+  },
+  {
+    "word": "assumption",
+    "pos": "n.",
+    "meaning": "①假定, 设想; ②承担, 就职, 获得",
+    "category": "ielts"
+  },
+  {
+    "word": "arc",
+    "pos": "n.",
+    "meaning": "弧, 弓形物",
+    "category": "ielts"
+  },
+  {
+    "word": "assurance",
+    "pos": "n.",
+    "meaning": "①保证, 担保; ②自信, 有把握",
+    "category": "ielts"
+  },
+  {
+    "word": "arch",
+    "pos": "n.",
+    "meaning": "①拱门, 弓形; ②主要的 (arch-)",
+    "category": "ielts"
+  },
+  {
+    "word": "assure",
+    "pos": "v.",
+    "meaning": "向...保证, 使确信, 使放心 (~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "archaeology",
+    "pos": "n.",
+    "meaning": "考古学",
+    "category": "ielts"
+  },
+  {
+    "word": "assured",
+    "pos": "adj.",
+    "meaning": "自信的, 有把握的",
+    "category": "ielts"
+  },
+  {
+    "word": "architect",
+    "pos": "n.",
+    "meaning": "①建筑师; ②设计师, 缔造者",
+    "category": "ielts"
+  },
+  {
+    "word": "astonish",
+    "pos": "v.",
+    "meaning": "使惊讶, 使吃惊; adj. 惊人的 (astonishing)",
+    "category": "ielts"
+  },
+  {
+    "word": "architecture",
+    "pos": "n.",
+    "meaning": "①建筑学; ②建筑式样, 结构",
+    "category": "ielts"
+  },
+  {
+    "word": "astound",
+    "pos": "v.",
+    "meaning": "使震惊, 使大吃一惊",
+    "category": "ielts"
+  },
+  {
+    "word": "ardent",
+    "pos": "adj.",
+    "meaning": "热情的, 热心的",
+    "category": "ielts"
+  },
+  {
+    "word": "astray",
+    "pos": "adv.",
+    "meaning": "误入歧途地, 迷路",
+    "category": "ielts"
+  },
+  {
+    "word": "arduous",
+    "pos": "adj.",
+    "meaning": "艰巨的, 费力的",
+    "category": "ielts"
+  },
+  {
+    "word": "astronomer",
+    "pos": "n.",
+    "meaning": "天文学家",
+    "category": "ielts"
+  },
+  {
+    "word": "area",
+    "pos": "n.",
+    "meaning": "①面积; ②地区, 地域; ③(知识等)领域, 范围",
+    "category": "ielts"
+  },
+  {
+    "word": "astronomical",
+    "pos": "adj.",
+    "meaning": "天文的",
+    "category": "ielts"
+  },
+  {
+    "word": "arena",
+    "pos": "n.",
+    "meaning": "竞技场, 运动场",
+    "category": "ielts"
+  },
+  {
+    "word": "astronomy",
+    "pos": "n.",
+    "meaning": "天文学",
+    "category": "ielts"
+  },
+  {
+    "word": "argue",
+    "pos": "v.",
+    "meaning": "①争吵, 争论, 争辩; ②主张, 认为, 论证",
+    "category": "ielts"
+  },
+  {
+    "word": "athlete",
+    "pos": "n.",
+    "meaning": "运动员, 田径运动员",
+    "category": "ielts"
+  },
+  {
+    "word": "atlas",
+    "pos": "n.",
+    "meaning": "地图集",
+    "category": "ielts"
+  },
+  {
+    "word": "backbone",
+    "pos": "n.",
+    "meaning": "脊梁骨, 脊柱",
+    "category": "ielts"
+  },
+  {
+    "word": "atmosphere",
+    "pos": "n.",
+    "meaning": "①大气层, 空气; ②气氛, 氛围",
+    "category": "ielts"
+  },
+  {
+    "word": "backward",
+    "pos": "adj.",
+    "meaning": "向后的, 倒退的; adv. 向后, 反向",
+    "category": "ielts"
+  },
+  {
+    "word": "atom",
+    "pos": "n.",
+    "meaning": "①原子, 微粒; ②微量, 一点点",
+    "category": "ielts"
+  },
+  {
+    "word": "bacon",
+    "pos": "n.",
+    "meaning": "咸猪肉, 熏肉",
+    "category": "ielts"
+  },
+  {
+    "word": "atomic",
+    "pos": "adj.",
+    "meaning": "原子的, 原子能的",
+    "category": "ielts"
+  },
+  {
+    "word": "bacterium",
+    "pos": "n.",
+    "meaning": "细菌 (pl. bacteria)",
+    "category": "ielts"
+  },
+  {
+    "word": "attach",
+    "pos": "v.",
+    "meaning": "①附上, 贴上; ②赋予(重要性); ③与…有关联, 使依附",
+    "category": "ielts"
+  },
+  {
+    "word": "badge",
+    "pos": "n.",
+    "meaning": "徽章, 证章(校徽/警徽)",
+    "category": "ielts"
+  },
+  {
+    "word": "attachment",
+    "pos": "n.",
+    "meaning": "①(邮件/机器)附件, 配件; ②依恋, 情感纽带",
+    "category": "ielts"
+  },
+  {
+    "word": "badminton",
+    "pos": "n.",
+    "meaning": "羽毛球",
+    "category": "ielts"
+  },
+  {
+    "word": "attack",
+    "pos": "v.",
+    "meaning": "n. ①攻击, 袭击; ②抨击, 非难; ③(病)发作",
+    "category": "ielts"
+  },
+  {
+    "word": "baffle",
+    "pos": "v.",
+    "meaning": "使困惑, 难住",
+    "category": "ielts"
+  },
+  {
+    "word": "attain",
+    "pos": "v.",
+    "meaning": "①实现, 获得; ②达到(水平等)",
+    "category": "ielts"
+  },
+  {
+    "word": "baggage",
+    "pos": "n.",
+    "meaning": "行李 (= luggage)",
+    "category": "ielts"
+  },
+  {
+    "word": "attempt",
+    "pos": "v.",
+    "meaning": "试图, 尝试; n. 尝试, 努力",
+    "category": "ielts"
+  },
+  {
+    "word": "bait",
+    "pos": "n.",
+    "meaning": "诱饵, 诱惑物; v. 引诱",
+    "category": "ielts"
+  },
+  {
+    "word": "attend",
+    "pos": "v.",
+    "meaning": "①出席, 参加; ②处理, 照料, 注意 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "bake",
+    "pos": "v.",
+    "meaning": "烘, 烤(面包等)",
+    "category": "ielts"
+  },
+  {
+    "word": "attendance",
+    "pos": "n.",
+    "meaning": "出席, 出席人数, 出勤率",
+    "category": "ielts"
+  },
+  {
+    "word": "balance",
+    "pos": "n.",
+    "meaning": "①平衡; ②余款, 差额; ③天平, 秤; v. (使)平衡, 权衡",
+    "category": "ielts"
+  },
+  {
+    "word": "attendant",
+    "pos": "n.",
+    "meaning": "乘务员, 服务员, 随从; adj. 随之而来的",
+    "category": "ielts"
+  },
+  {
+    "word": "balcony",
+    "pos": "n.",
+    "meaning": "①阳台, 露台; ②(影剧院)楼厅, 楼座",
+    "category": "ielts"
+  },
+  {
+    "word": "attention",
+    "pos": "n.",
+    "meaning": "①关注, 注意力; ②关心, 照料",
+    "category": "ielts"
+  },
+  {
+    "word": "bald",
+    "pos": "adj.",
+    "meaning": "秃头的, 光秃的",
+    "category": "ielts"
+  },
+  {
+    "word": "attentive",
+    "pos": "adj.",
+    "meaning": "①专心的, 注意的; ②关切的, 殷勤的",
+    "category": "ielts"
+  },
+  {
+    "word": "ballet",
+    "pos": "n.",
+    "meaning": "芭蕾舞",
+    "category": "ielts"
+  },
+  {
+    "word": "attic",
+    "pos": "n.",
+    "meaning": "顶楼, 阁楼",
+    "category": "ielts"
+  },
+  {
+    "word": "balloon",
+    "pos": "n.",
+    "meaning": "气球; v. 膨胀, 激增",
+    "category": "ielts"
+  },
+  {
+    "word": "attitude",
+    "pos": "n.",
+    "meaning": "态度, 看法 (~ to/toward)",
+    "category": "ielts"
+  },
+  {
+    "word": "ballroom",
+    "pos": "n.",
+    "meaning": "舞厅, 宴会厅",
+    "category": "ielts"
+  },
+  {
+    "word": "attorney",
+    "pos": "n.",
+    "meaning": "律师, 代理人",
+    "category": "ielts"
+  },
+  {
+    "word": "bamboo",
+    "pos": "n.",
+    "meaning": "竹子",
+    "category": "ielts"
+  },
+  {
+    "word": "attract",
+    "pos": "v.",
+    "meaning": "吸引, 引起(注意/兴趣)",
+    "category": "ielts"
+  },
+  {
+    "word": "band",
+    "pos": "n.",
+    "meaning": "①带子; ②波段; ③乐队; ④一群, 一伙; v. 联合",
+    "category": "ielts"
+  },
+  {
+    "word": "attraction",
+    "pos": "n.",
+    "meaning": "①吸引, 吸引力; ②名胜, 景点, 吸引人的事物",
+    "category": "ielts"
+  },
+  {
+    "word": "bandage",
+    "pos": "n.",
+    "meaning": "绷带; v. 用绷带包扎",
+    "category": "ielts"
+  },
+  {
+    "word": "attribute",
+    "pos": "n.",
+    "meaning": "属性, 特质; v. 导致, 归因于 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "bang",
+    "pos": "n.",
+    "meaning": "砰的一响; v. 猛撞, 猛敲",
+    "category": "ielts"
+  },
+  {
+    "word": "auction",
+    "pos": "v.",
+    "meaning": "拍卖; n. 拍卖会",
+    "category": "ielts"
+  },
+  {
+    "word": "banker",
+    "pos": "n.",
+    "meaning": "银行家, 银行高级职员",
+    "category": "ielts"
+  },
+  {
+    "word": "audience",
+    "pos": "n.",
+    "meaning": "听众, 观众",
+    "category": "ielts"
+  },
+  {
+    "word": "bankrupt",
+    "pos": "adj.",
+    "meaning": "破产的, 倒闭的; v. 使破产; n. 破产者",
+    "category": "ielts"
+  },
+  {
+    "word": "auditorium",
+    "pos": "n.",
+    "meaning": "①礼堂, 会堂; ②听众席, 观众席",
+    "category": "ielts"
+  },
+  {
+    "word": "banner",
+    "pos": "n.",
+    "meaning": "横幅, 标语",
+    "category": "ielts"
+  },
+  {
+    "word": "author",
+    "pos": "n.",
+    "meaning": "①作者, 作家; ②发起人, 创造者",
+    "category": "ielts"
+  },
+  {
+    "word": "banquet",
+    "pos": "n.",
+    "meaning": "宴会, 盛宴; v. 宴情, 参加宴会",
+    "category": "ielts"
+  },
+  {
+    "word": "authority",
+    "pos": "n.",
+    "meaning": "①权威, 权力; ②(pl.) 当局, 官方",
+    "category": "ielts"
+  },
+  {
+    "word": "bar",
+    "pos": "n.",
+    "meaning": "①条, 棒; ②栅, 障碍; ③酒吧; ④律师界; v. 禁止, 阻止",
+    "category": "ielts"
+  },
+  {
+    "word": "authorization",
+    "pos": "n.",
+    "meaning": "授权, 批准, 授权书",
+    "category": "ielts"
+  },
+  {
+    "word": "barber",
+    "pos": "n.",
+    "meaning": "理发师",
+    "category": "ielts"
+  },
+  {
+    "word": "authorize",
+    "pos": "v.",
+    "meaning": "授权, 批准",
+    "category": "ielts"
+  },
+  {
+    "word": "bare",
+    "pos": "adj.",
+    "meaning": "①裸露的, 光秃的; ②仅够的, 勉强的; v. 赤裸, 暴露",
+    "category": "ielts"
+  },
+  {
+    "word": "autobiography",
+    "pos": "n.",
+    "meaning": "自传",
+    "category": "ielts"
+  },
+  {
+    "word": "barely",
+    "pos": "adv.",
+    "meaning": "仅仅, 勉强, 几乎不",
+    "category": "ielts"
+  },
+  {
+    "word": "automate",
+    "pos": "v.",
+    "meaning": "使自动化",
+    "category": "ielts"
+  },
+  {
+    "word": "bargain",
+    "pos": "n.",
+    "meaning": "①减价品, 便宜货; ②协议, 交易; v. 商谈, 讨价还价",
+    "category": "ielts"
+  },
+  {
+    "word": "automatic",
+    "pos": "adj.",
+    "meaning": "①自动的; ②无意识的, 不假思索的",
+    "category": "ielts"
+  },
+  {
+    "word": "barge",
+    "pos": "n.",
+    "meaning": "驳船, 平底货船",
+    "category": "ielts"
+  },
+  {
+    "word": "automation",
+    "pos": "n.",
+    "meaning": "自动化, 自动装置",
+    "category": "ielts"
+  },
+  {
+    "word": "bark",
+    "pos": "v.",
+    "meaning": "狗叫; n. ①吠声, 嗥叫声; ②树皮",
+    "category": "ielts"
+  },
+  {
+    "word": "automobile",
+    "pos": "n.",
+    "meaning": "汽车",
+    "category": "ielts"
+  },
+  {
+    "word": "barn",
+    "pos": "n.",
+    "meaning": "谷仓, 畜棚",
+    "category": "ielts"
+  },
+  {
+    "word": "autonomous",
+    "pos": "adj.",
+    "meaning": "自主的, 自动的, 自治的",
+    "category": "ielts"
+  },
+  {
+    "word": "barometer",
+    "pos": "n.",
+    "meaning": "气压计, 晴雨表",
+    "category": "ielts"
+  },
+  {
+    "word": "autonomy",
+    "pos": "n.",
+    "meaning": "自主(权), 自治(权), 自动",
+    "category": "ielts"
+  },
+  {
+    "word": "baron",
+    "pos": "n.",
+    "meaning": "①(贵族)男爵; ②(商业)巨头, 大亨",
+    "category": "ielts"
+  },
+  {
+    "word": "auxiliary",
+    "pos": "adj.",
+    "meaning": "辅助的, 备用的; n. 辅助者",
+    "category": "ielts"
+  },
+  {
+    "word": "barrel",
+    "pos": "n.",
+    "meaning": "①桶; ②枪管, 管状物",
+    "category": "ielts"
+  },
+  {
+    "word": "avail",
+    "pos": "n.",
+    "meaning": "效用, 利益; v. 有用, 有益, 有助于",
+    "category": "ielts"
+  },
+  {
+    "word": "barren",
+    "pos": "adj.",
+    "meaning": "①贫瘠的, 荒芜的; ②不孕的, 不结果的",
+    "category": "ielts"
+  },
+  {
+    "word": "available",
+    "pos": "adj.",
+    "meaning": "①可用的, 可获得的; ②(人)有空的",
+    "category": "ielts"
+  },
+  {
+    "word": "barrier",
+    "pos": "n.",
+    "meaning": "①栅栏, 屏障; ②障碍, 壁垒",
+    "category": "ielts"
+  },
+  {
+    "word": "avenge",
+    "pos": "v.",
+    "meaning": "报仇, 报复",
+    "category": "ielts"
+  },
+  {
+    "word": "barter",
+    "pos": "v.",
+    "meaning": "物物交换, 交换(货物)",
+    "category": "ielts"
+  },
+  {
+    "word": "avenue",
+    "pos": "n.",
+    "meaning": "①大街, 林荫道; ②途径, 手段",
+    "category": "ielts"
+  },
+  {
+    "word": "basement",
+    "pos": "n.",
+    "meaning": "地下室, 地下层",
+    "category": "ielts"
+  },
+  {
+    "word": "average",
+    "pos": "n.",
+    "meaning": "平均值; adj. ①平均的; ②普通的, 一般的; v. 平均",
+    "category": "ielts"
+  },
+  {
+    "word": "basin",
+    "pos": "n.",
+    "meaning": "①盆, 水盆; ②盆地, 流域",
+    "category": "ielts"
+  },
+  {
+    "word": "aviation",
+    "pos": "n.",
+    "meaning": "航空, 飞机制造业",
+    "category": "ielts"
+  },
+  {
+    "word": "bathe",
+    "pos": "v.",
+    "meaning": "①洗澡, 冲洗; ②(在海/湖中) 游泳",
+    "category": "ielts"
+  },
+  {
+    "word": "avoid",
+    "pos": "v.",
+    "meaning": "①避免, 回避, 避开; ②防止, 预防",
+    "category": "ielts"
+  },
+  {
+    "word": "batter",
+    "pos": "v.",
+    "meaning": "连续猛击, 殴打; n. ①(做糕饼的)面糊; ②击球手",
+    "category": "ielts"
+  },
+  {
+    "word": "aware",
+    "pos": "adj.",
+    "meaning": "意识到的, 知道的 (~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "battery",
+    "pos": "n.",
+    "meaning": "①电池; ②一组, 一套",
+    "category": "ielts"
+  },
+  {
+    "word": "awe",
+    "pos": "n.",
+    "meaning": "敬畏, 惊叹; v. 使敬畏, 使惊叹",
+    "category": "ielts"
+  },
+  {
+    "word": "bay",
+    "pos": "n.",
+    "meaning": "①海湾, 湾; ②遏制, 克制 (at ~)",
+    "category": "ielts"
+  },
+  {
+    "word": "awful",
+    "pos": "adj.",
+    "meaning": "①讨厌的, 糟糕的; ②令人震惊, 可怕的",
+    "category": "ielts"
+  },
+  {
+    "word": "bazaar",
+    "pos": "n.",
+    "meaning": "集市, 市场",
+    "category": "ielts"
+  },
+  {
+    "word": "awkward",
+    "pos": "adj.",
+    "meaning": "①尴尬的, 棘手的; ②笨拙的; ③使用不便的",
+    "category": "ielts"
+  },
+  {
+    "word": "bead",
+    "pos": "n.",
+    "meaning": "念珠, 珠子 (水珠/汗珠)",
+    "category": "ielts"
+  },
+  {
+    "word": "axis",
+    "pos": "n.",
+    "meaning": "轴, 坐标轴",
+    "category": "ielts"
+  },
+  {
+    "word": "beak",
+    "pos": "n.",
+    "meaning": "鸟喙, 鸟嘴",
+    "category": "ielts"
+  },
+  {
+    "word": "axle",
+    "pos": "n.",
+    "meaning": "车轴, 轮轴",
+    "category": "ielts"
+  },
+  {
+    "word": "beam",
+    "pos": "n.",
+    "meaning": "①横梁, 梁; ②光束, 光线; v. 微笑, 发光",
+    "category": "ielts"
+  },
+  {
+    "word": "baby-sitter",
+    "pos": "n.",
+    "meaning": "保姆, 看护小孩的人",
+    "category": "ielts"
+  },
+  {
+    "word": "bean",
+    "pos": "n.",
+    "meaning": "豆, 豆科植物",
+    "category": "ielts"
+  },
+  {
+    "word": "bachelor",
+    "pos": "n.",
+    "meaning": "①未婚男子, 单身汉; ②学士学位 (Bachelor)",
+    "category": "ielts"
+  },
+  {
+    "word": "bear",
+    "pos": "v.",
+    "meaning": "①负担, 承担; ②忍受, 容忍; ③生育, 结果; n. 熊",
+    "category": "ielts"
+  },
+  {
+    "word": "bearing",
+    "pos": "n.",
+    "meaning": "①风度, 举止; ②关联, 影响 (have ~ on); ③方向",
+    "category": "ielts"
+  },
+  {
+    "word": "board",
+    "pos": "n.",
+    "meaning": "①木板, 布告牌, 甲板; ②董事会; v. 上(船/车/飞机)",
+    "category": "ielts"
+  },
+  {
+    "word": "beat",
+    "pos": "v.",
+    "meaning": "①敲打, 捶打; ②打败, 胜过; ③(心脏)跳动; n. 节拍",
+    "category": "ielts"
+  },
+  {
+    "word": "boarding",
+    "pos": "n.",
+    "meaning": "①登机, 上船; ②(学生的)寄宿 (~ school)",
+    "category": "ielts"
+  },
+  {
+    "word": "beforehand",
+    "pos": "adv.",
+    "meaning": "预先, 事先",
+    "category": "ielts"
+  },
+  {
+    "word": "boast",
+    "pos": "v.",
+    "meaning": "n. 自夸, 夸耀",
+    "category": "ielts"
+  },
+  {
+    "word": "behalf",
+    "pos": "n.",
+    "meaning": "代表, 为了...的利益 (on ~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "bodyguard",
+    "pos": "n.",
+    "meaning": "保镖, 警卫(队)",
+    "category": "ielts"
+  },
+  {
+    "word": "behave",
+    "pos": "v.",
+    "meaning": "①举止, 表现; ②守规矩",
+    "category": "ielts"
+  },
+  {
+    "word": "boil",
+    "pos": "v.",
+    "meaning": "煮沸, 烧开",
+    "category": "ielts"
+  },
+  {
+    "word": "behavior",
+    "pos": "n.",
+    "meaning": "行为, 举止",
+    "category": "ielts"
+  },
+  {
+    "word": "bold",
+    "pos": "adj.",
+    "meaning": "①大胆的, 勇敢的; ②粗体的, 醒目的",
+    "category": "ielts"
+  },
+  {
+    "word": "belly",
+    "pos": "n.",
+    "meaning": "腹部, 肚子",
+    "category": "ielts"
+  },
+  {
+    "word": "bolt",
+    "pos": "n.",
+    "meaning": "①螺栓, 门闩, 插销; ②闪电, 雷电; v. 闩门, 关窗",
+    "category": "ielts"
+  },
+  {
+    "word": "beloved",
+    "pos": "adj.",
+    "meaning": "心爱的, 亲爱的; n. 心爱的人",
+    "category": "ielts"
+  },
+  {
+    "word": "bond",
+    "pos": "n.",
+    "meaning": "①纽带, 联系; ②债券, 公债; v. 粘合, 联结",
+    "category": "ielts"
+  },
+  {
+    "word": "bend",
+    "pos": "v.",
+    "meaning": "①弯曲, 弯腰; ②屈服, 屈从; n. (路/河流)弯道",
+    "category": "ielts"
+  },
+  {
+    "word": "bonus",
+    "pos": "n.",
+    "meaning": "红利, 奖金, 津贴",
+    "category": "ielts"
+  },
+  {
+    "word": "beneath",
+    "pos": "prep.",
+    "meaning": "在...下面; adv. 在下方",
+    "category": "ielts"
+  },
+  {
+    "word": "bookcase",
+    "pos": "n.",
+    "meaning": "书架, 书橱",
+    "category": "ielts"
+  },
+  {
+    "word": "beneficial",
+    "pos": "adj.",
+    "meaning": "有益的, 有利的",
+    "category": "ielts"
+  },
+  {
+    "word": "boom",
+    "pos": "n.",
+    "meaning": "①轰鸣声; ②(人口/经济)激增, 繁荣; v. 激增, 繁荣",
+    "category": "ielts"
+  },
+  {
+    "word": "beneficiary",
+    "pos": "n.",
+    "meaning": "受益人, 受惠者",
+    "category": "ielts"
+  },
+  {
+    "word": "booming",
+    "pos": "adj.",
+    "meaning": "飞速发展的, 繁荣的",
+    "category": "ielts"
+  },
+  {
+    "word": "benefit",
+    "pos": "n.",
+    "meaning": "①益处, 好处; ②(pl.)津贴, 救济金; v. 有益于(from)",
+    "category": "ielts"
+  },
+  {
+    "word": "boost",
+    "pos": "v.",
+    "meaning": "n. 推动, 使增长",
+    "category": "ielts"
+  },
+  {
+    "word": "benevolent",
+    "pos": "adj.",
+    "meaning": "仁慈的, 慈善的",
+    "category": "ielts"
+  },
+  {
+    "word": "booth",
+    "pos": "n.",
+    "meaning": "小隔间 (货摊/岗亭)",
+    "category": "ielts"
+  },
+  {
+    "word": "bent",
+    "pos": "adj.",
+    "meaning": "①弯曲的; ②坚决的 (~ on); n. 倾向, 爱好",
+    "category": "ielts"
+  },
+  {
+    "word": "border",
+    "pos": "n.",
+    "meaning": "边界, 边境; v. 与...接壤, 接界",
+    "category": "ielts"
+  },
+  {
+    "word": "bestow",
+    "pos": "v.",
+    "meaning": "给予, 授予, 赠与 (~ on)",
+    "category": "ielts"
+  },
+  {
+    "word": "bore",
+    "pos": "v.",
+    "meaning": "①钻孔, 挖凿; ②使厌烦; n. ①孔; ②讨厌的人/事",
+    "category": "ielts"
+  },
+  {
+    "word": "bet",
+    "pos": "n.",
+    "meaning": "赌注, 打赌; v. ①打赌; ②确信, 敢肯定",
+    "category": "ielts"
+  },
+  {
+    "word": "boring",
+    "pos": "adj.",
+    "meaning": "无聊的, 乏味的",
+    "category": "ielts"
+  },
+  {
+    "word": "betray",
+    "pos": "v.",
+    "meaning": "①背叛, 出卖; ②暴露, 泄露",
+    "category": "ielts"
+  },
+  {
+    "word": "bother",
+    "pos": "v.",
+    "meaning": "打扰, 麻烦; n. 麻烦, 困难",
+    "category": "ielts"
+  },
+  {
+    "word": "beverage",
+    "pos": "n.",
+    "meaning": "饮料 (正式)",
+    "category": "ielts"
+  },
+  {
+    "word": "bounce",
+    "pos": "v.",
+    "meaning": "弹起, 弹跳; n. 弹跳, 反弹",
+    "category": "ielts"
+  },
+  {
+    "word": "bewilder",
+    "pos": "v.",
+    "meaning": "使迷惑, 使不知所措",
+    "category": "ielts"
+  },
+  {
+    "word": "bound",
+    "pos": "n.",
+    "meaning": "界限, 范围; v. 跳跃; adj. ①一定的 (~ to); ②受约束的",
+    "category": "ielts"
+  },
+  {
+    "word": "bias",
+    "pos": "n.",
+    "meaning": "偏见, 偏心; v. 使有偏见, 偏心",
+    "category": "ielts"
+  },
+  {
+    "word": "boundary",
+    "pos": "n.",
+    "meaning": "边界, 界限, 分界线",
+    "category": "ielts"
+  },
+  {
+    "word": "bid",
+    "pos": "n.",
+    "meaning": "①出价, 投标; ②努力, 企图; v. 出价, 试图争取",
+    "category": "ielts"
+  },
+  {
+    "word": "bourgeois",
+    "pos": "adj.",
+    "meaning": "中产阶级的, 资产阶级的",
+    "category": "ielts"
+  },
+  {
+    "word": "bill",
+    "pos": "n.",
+    "meaning": "①账单; ②钞票; ③招贴; ④法案, 议案; v. 开账单",
+    "category": "ielts"
+  },
+  {
+    "word": "bow",
+    "pos": "n.",
+    "meaning": "弓(形), 蝴蝶结, 船头; v. 鞠躬, 点头",
+    "category": "ielts"
+  },
+  {
+    "word": "bind",
+    "pos": "v.",
+    "meaning": "①捆, 绑 (~ up); ②约束, 限制; adj. 一定会 (bound to)",
+    "category": "ielts"
+  },
+  {
+    "word": "bowl",
+    "pos": "n.",
+    "meaning": "碗, 钵, 盆",
+    "category": "ielts"
+  },
+  {
+    "word": "biographer",
+    "pos": "n.",
+    "meaning": "传记作家",
+    "category": "ielts"
+  },
+  {
+    "word": "boycott",
+    "pos": "v.",
+    "meaning": "抵制购买, 拒绝参加; n. 抵制",
+    "category": "ielts"
+  },
+  {
+    "word": "biography",
+    "pos": "n.",
+    "meaning": "传记, 生平",
+    "category": "ielts"
+  },
+  {
+    "word": "brace",
+    "pos": "n.",
+    "meaning": "支架, 托架; v. 支撑, 加固",
+    "category": "ielts"
+  },
+  {
+    "word": "biologist",
+    "pos": "n.",
+    "meaning": "生物学家",
+    "category": "ielts"
+  },
+  {
+    "word": "brain",
+    "pos": "n.",
+    "meaning": "①大脑; ②(pl.) 智力, 智慧",
+    "category": "ielts"
+  },
+  {
+    "word": "bite",
+    "pos": "v.",
+    "meaning": "咬, 叮; n. ①咬伤, 叮伤; ②一口, 少量食物",
+    "category": "ielts"
+  },
+  {
+    "word": "brake",
+    "pos": "v.",
+    "meaning": "刹车, 减速; n. 刹车, 车闸",
+    "category": "ielts"
+  },
+  {
+    "word": "bitter",
+    "pos": "adj.",
+    "meaning": "①(味道)苦的; ②痛苦的, 怨恨的; ③严寒的, 刺骨",
+    "category": "ielts"
+  },
+  {
+    "word": "brand",
+    "pos": "n.",
+    "meaning": "商标, 品牌; v. 打烙印",
+    "category": "ielts"
+  },
+  {
+    "word": "bitterness",
+    "pos": "n.",
+    "meaning": "苦味, 怨恨",
+    "category": "ielts"
+  },
+  {
+    "word": "breach",
+    "pos": "n.",
+    "meaning": "①违背, 违反; ②缺口, 裂缝; v. 违反, 破坏",
+    "category": "ielts"
+  },
+  {
+    "word": "blacksmith",
+    "pos": "n.",
+    "meaning": "铁匠",
+    "category": "ielts"
+  },
+  {
+    "word": "breadth",
+    "pos": "n.",
+    "meaning": "①宽度, 幅度; ②(知识等)广度, 范围",
+    "category": "ielts"
+  },
+  {
+    "word": "blade",
+    "pos": "n.",
+    "meaning": "①刀片, 刀刃; ②(草的)叶片, 桨叶",
+    "category": "ielts"
+  },
+  {
+    "word": "break",
+    "pos": "v.",
+    "meaning": "①打破; ②中断; ③违犯; n. ①破裂; ②暂停; ③休假",
+    "category": "ielts"
+  },
+  {
+    "word": "blame",
+    "pos": "v.",
+    "meaning": "责备, 归咎于; n. 责备, 过错责任",
+    "category": "ielts"
+  },
+  {
+    "word": "breakdown",
+    "pos": "n.",
+    "meaning": "①故障, 崩溃; ②细目, 分解",
+    "category": "ielts"
+  },
+  {
+    "word": "blank",
+    "pos": "adj.",
+    "meaning": "①空白的, 空的; ②面无表情, 茫然的; n. 空格",
+    "category": "ielts"
+  },
+  {
+    "word": "breakthrough",
+    "pos": "n.",
+    "meaning": "突破, 重大进展 (~ in)",
+    "category": "ielts"
+  },
+  {
+    "word": "blanket",
+    "pos": "n.",
+    "meaning": "毯子, 覆盖物; v. 覆盖",
+    "category": "ielts"
+  },
+  {
+    "word": "breath",
+    "pos": "n.",
+    "meaning": "呼吸, 气息",
+    "category": "ielts"
+  },
+  {
+    "word": "blast",
+    "pos": "n.",
+    "meaning": "一阵风, 爆炸冲击波; v. 爆炸, 爆破",
+    "category": "ielts"
+  },
+  {
+    "word": "breathe",
+    "pos": "v.",
+    "meaning": "呼吸, 吸入, 呼出",
+    "category": "ielts"
+  },
+  {
+    "word": "blaze",
+    "pos": "n.",
+    "meaning": "火焰, 烈火; v. 燃烧",
+    "category": "ielts"
+  },
+  {
+    "word": "breed",
+    "pos": "v.",
+    "meaning": "①繁殖; ②饲养, 培育; ③酿成, 引起; n. 品种, 种类",
+    "category": "ielts"
+  },
+  {
+    "word": "bleach",
+    "pos": "v.",
+    "meaning": "漂白, 使变白; n. 漂白剂",
+    "category": "ielts"
+  },
+  {
+    "word": "breeze",
+    "pos": "n.",
+    "meaning": "①微风; ②容易的事; v. 轻盈而行",
+    "category": "ielts"
+  },
+  {
+    "word": "bleed",
+    "pos": "v.",
+    "meaning": "①出血, 流血; ②渗出, 溢出",
+    "category": "ielts"
+  },
+  {
+    "word": "bribe",
+    "pos": "v.",
+    "meaning": "行贿, 收买; n. 贿赂(物)",
+    "category": "ielts"
+  },
+  {
+    "word": "blend",
+    "pos": "v.",
+    "meaning": "混合, 调和; n. 融合, 混合物",
+    "category": "ielts"
+  },
+  {
+    "word": "bridle",
+    "pos": "n.",
+    "meaning": "缰绳, 马勒; v. 抑制(尤指口无遮拦)",
+    "category": "ielts"
+  },
+  {
+    "word": "bless",
+    "pos": "v.",
+    "meaning": "祝福, 保佑",
+    "category": "ielts"
+  },
+  {
+    "word": "brief",
+    "pos": "adj.",
+    "meaning": "①(文章)简短的; ②短暂的; n. 简报, 摘要; v. 简介",
+    "category": "ielts"
+  },
+  {
+    "word": "blessing",
+    "pos": "n.",
+    "meaning": "祝福",
+    "category": "ielts"
+  },
+  {
+    "word": "brighten",
+    "pos": "v.",
+    "meaning": "①发光, 发亮; ②使快活, 有希望",
+    "category": "ielts"
+  },
+  {
+    "word": "blink",
+    "pos": "v.",
+    "meaning": "①眨眼睛; ②(灯光等)闪烁",
+    "category": "ielts"
+  },
+  {
+    "word": "brilliance",
+    "pos": "n.",
+    "meaning": "①光辉, 光彩; ②聪颖, 才华",
+    "category": "ielts"
+  },
+  {
+    "word": "block",
+    "pos": "n.",
+    "meaning": "①(木材等)大块; ②街区, 楼群; ③障碍物; v. 阻塞",
+    "category": "ielts"
+  },
+  {
+    "word": "brilliant",
+    "pos": "adj.",
+    "meaning": "①光辉的, 灿烂的; ②才华横溢的, 杰出的",
+    "category": "ielts"
+  },
+  {
+    "word": "bloom",
+    "pos": "n.",
+    "meaning": "(泛指)花朵, 开花期; v. ①开花; ②(经济)繁荣, 兴旺",
+    "category": "ielts"
+  },
+  {
+    "word": "brim",
+    "pos": "n.",
+    "meaning": "(杯碗等)边, 边缘; v. 充盈, 满溢",
+    "category": "ielts"
+  },
+  {
+    "word": "blossom",
+    "pos": "n.",
+    "meaning": "(果树的)花, 开花期; v. ①开花; ②发展, 成长",
+    "category": "ielts"
+  },
+  {
+    "word": "brink",
+    "pos": "n.",
+    "meaning": "①(峭壁/河岸)边沿, 边缘; ②(死亡/战争)边缘, 关头",
+    "category": "ielts"
+  },
+  {
+    "word": "blot",
+    "pos": "n.",
+    "meaning": "污渍, 污点",
+    "category": "ielts"
+  },
+  {
+    "word": "brisk",
+    "pos": "adj.",
+    "meaning": "①轻快的, 活泼的; ②(天气/生意)清新的, 兴隆的",
+    "category": "ielts"
+  },
+  {
+    "word": "blunder",
+    "pos": "n.",
+    "meaning": "重大错误, 失误; v. 犯大错, 失策",
+    "category": "ielts"
+  },
+  {
+    "word": "brittle",
+    "pos": "adj.",
+    "meaning": "易碎的, 脆弱的",
+    "category": "ielts"
+  },
+  {
+    "word": "blunt",
+    "pos": "adj.",
+    "meaning": "①钝的, 不锋利; ②直率的, 生硬的; v. 变钝",
+    "category": "ielts"
+  },
+  {
+    "word": "broadcast",
+    "pos": "n.",
+    "meaning": "(广播/电视) 节目; v. 广播, 传播",
+    "category": "ielts"
+  },
+  {
+    "word": "blush",
+    "pos": "v.",
+    "meaning": "脸红, 害臊; n. 脸红",
+    "category": "ielts"
+  },
+  {
+    "word": "broaden",
+    "pos": "v.",
+    "meaning": "拓宽, 扩大(眼界/知识)",
+    "category": "ielts"
+  },
+  {
+    "word": "brochure",
+    "pos": "n.",
+    "meaning": "小册子, 说明书",
+    "category": "ielts"
+  },
+  {
+    "word": "cancel",
+    "pos": "v.",
+    "meaning": "①取消, 中止(活动/计划); ②撤销, 作废(合同)",
+    "category": "ielts"
+  },
+  {
+    "word": "bronze",
+    "pos": "n.",
+    "meaning": "①青铜, 青铜制品; ②古铜色",
+    "category": "ielts"
+  },
+  {
+    "word": "cancellation",
+    "pos": "n.",
+    "meaning": "①(计划等)取消, 中止; ②(协议等)废除, 作废",
+    "category": "ielts"
+  },
+  {
+    "word": "brood",
+    "pos": "n.",
+    "meaning": "一窝幼鸟; v. ①孵蛋; ②沉思, 郁闷 (~ over)",
+    "category": "ielts"
+  },
+  {
+    "word": "candid",
+    "pos": "adj.",
+    "meaning": "①坦诚的, 直率的; ②抓拍的, 偷拍的(照片)",
+    "category": "ielts"
+  },
+  {
+    "word": "brook",
+    "pos": "n.",
+    "meaning": "小溪, 小河",
+    "category": "ielts"
+  },
+  {
+    "word": "candidate",
+    "pos": "n.",
+    "meaning": "①候选人, 求职者; ②考生, 受试者",
+    "category": "ielts"
+  },
+  {
+    "word": "brown",
+    "pos": "adj.",
+    "meaning": "褐色的, 棕色的; n. 褐色, 棕色",
+    "category": "ielts"
+  },
+  {
+    "word": "cane",
+    "pos": "n.",
+    "meaning": "①(竹/甘蔗)茎; ②手杖, 竹竿",
+    "category": "ielts"
+  },
+  {
+    "word": "bruise",
+    "pos": "n.",
+    "meaning": "青肿, 淤伤; v. 瘀伤, 打青",
+    "category": "ielts"
+  },
+  {
+    "word": "cannon",
+    "pos": "n.",
+    "meaning": "大炮",
+    "category": "ielts"
+  },
+  {
+    "word": "brutal",
+    "pos": "adj.",
+    "meaning": "残忍的, 野蛮的",
+    "category": "ielts"
+  },
+  {
+    "word": "canon",
+    "pos": "n.",
+    "meaning": "①准则, 标准; ②经典体系, 权威文献",
+    "category": "ielts"
+  },
+  {
+    "word": "brute",
+    "pos": "n.",
+    "meaning": "残酷的人, 野兽",
+    "category": "ielts"
+  },
+  {
+    "word": "canteen",
+    "pos": "n.",
+    "meaning": "(大学/公司)食堂, 餐厅",
+    "category": "ielts"
+  },
+  {
+    "word": "bubble",
+    "pos": "n.",
+    "meaning": "泡, 气泡; v. 冒泡, 沸腾",
+    "category": "ielts"
+  },
+  {
+    "word": "canvas",
+    "pos": "n.",
+    "meaning": "①帆布; ②画布, 油画",
+    "category": "ielts"
+  },
+  {
+    "word": "bucket",
+    "pos": "n.",
+    "meaning": "桶, 吊桶, 饭盒 (lunch ~)",
+    "category": "ielts"
+  },
+  {
+    "word": "canvass",
+    "pos": "v.",
+    "meaning": "游说, 拉选票",
+    "category": "ielts"
+  },
+  {
+    "word": "bud",
+    "pos": "n.",
+    "meaning": "嫩芽, 花苞; v. 发芽",
+    "category": "ielts"
+  },
+  {
+    "word": "capability",
+    "pos": "n.",
+    "meaning": "能力, 性能, 潜能",
+    "category": "ielts"
+  },
+  {
+    "word": "budget",
+    "pos": "n.",
+    "meaning": "预算; v. 编预算; adj. 廉价的",
+    "category": "ielts"
+  },
+  {
+    "word": "capable",
+    "pos": "adj.",
+    "meaning": "有能力的, 胜任的, 能够的 (~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "buffet",
+    "pos": "n.",
+    "meaning": "自助餐; v. 打击, 搏斗",
+    "category": "ielts"
+  },
+  {
+    "word": "capacity",
+    "pos": "n.",
+    "meaning": "①容量, 容积; ②能力, 功能, 潜能; ③产能, 负荷",
+    "category": "ielts"
+  },
+  {
+    "word": "bug",
+    "pos": "n.",
+    "meaning": "①臭虫, 虫子; ②[计] 漏洞; ③窃听器; v. 烦扰",
+    "category": "ielts"
+  },
+  {
+    "word": "cape",
+    "pos": "n.",
+    "meaning": "①披肩, 斗篷; ②岬角, 海角",
+    "category": "ielts"
+  },
+  {
+    "word": "bulb",
+    "pos": "n.",
+    "meaning": "①电灯泡; ②(植物的)球茎, 球状物",
+    "category": "ielts"
+  },
+  {
+    "word": "capital",
+    "pos": "n.",
+    "meaning": "①首都, 省会; ②资本, 资金; ③大写字母",
+    "category": "ielts"
+  },
+  {
+    "word": "bulk",
+    "pos": "n.",
+    "meaning": "①大体积, 大量, 大批 (in ~); ②大部分, 主体 (the ~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "caption",
+    "pos": "n.",
+    "meaning": "图片说明, 字幕, 标题",
+    "category": "ielts"
+  },
+  {
+    "word": "bulky",
+    "pos": "adj.",
+    "meaning": "庞大的, 笨重的",
+    "category": "ielts"
+  },
+  {
+    "word": "captive",
+    "pos": "n.",
+    "meaning": "俘虏, 囚徒; adj. 被俘的, 被监禁的",
+    "category": "ielts"
+  },
+  {
+    "word": "bull",
+    "pos": "n.",
+    "meaning": "①公牛; ②(股票)牛市, 行情上涨",
+    "category": "ielts"
+  },
+  {
+    "word": "capture",
+    "pos": "v.",
+    "meaning": "①俘获, 捕获; ②赢得, 获得; ③捕捉(画面); n. 捕获",
+    "category": "ielts"
+  },
+  {
+    "word": "bulletin",
+    "pos": "n.",
+    "meaning": "①公告, 公报; ②(广电) 新闻简报",
+    "category": "ielts"
+  },
+  {
+    "word": "bullion",
+    "pos": "n.",
+    "meaning": "金条, 银块",
+    "category": "ielts"
+  },
+  {
+    "word": "cardinal",
+    "pos": "adj.",
+    "meaning": "主要的, 基本的; n. 红衣主教",
+    "category": "ielts"
+  },
+  {
+    "word": "bump",
+    "pos": "v.",
+    "meaning": "碰撞, 冲撞 (~ against/into); n. ①碰撞; ②肿块, 凸块",
+    "category": "ielts"
+  },
+  {
+    "word": "career",
+    "pos": "n.",
+    "meaning": "职业, 生涯",
+    "category": "ielts"
+  },
+  {
+    "word": "bunch",
+    "pos": "n.",
+    "meaning": "①一束, 一串(钥匙/葡萄); ②一群, 一堆(人/物)",
+    "category": "ielts"
+  },
+  {
+    "word": "careless",
+    "pos": "adj.",
+    "meaning": "粗心的, 漫不经心",
+    "category": "ielts"
+  },
+  {
+    "word": "bundle",
+    "pos": "n.",
+    "meaning": "捆, 包, 束; v.打包, 捆绑销售",
+    "category": "ielts"
+  },
+  {
+    "word": "cargo",
+    "pos": "n.",
+    "meaning": "(船/车/飞机) 货物",
+    "category": "ielts"
+  },
+  {
+    "word": "burdensome",
+    "pos": "adj.",
+    "meaning": "繁重的, 麻烦的",
+    "category": "ielts"
+  },
+  {
+    "word": "carol",
+    "pos": "n.",
+    "meaning": "颂歌, 圣诞歌",
+    "category": "ielts"
+  },
+  {
+    "word": "bureaucracy",
+    "pos": "n.",
+    "meaning": "官僚机构, 官僚作风",
+    "category": "ielts"
+  },
+  {
+    "word": "carpenter",
+    "pos": "n.",
+    "meaning": "木工, 木匠",
+    "category": "ielts"
+  },
+  {
+    "word": "burial",
+    "pos": "n.",
+    "meaning": "埋葬, 葬礼",
+    "category": "ielts"
+  },
+  {
+    "word": "carrier",
+    "pos": "n.",
+    "meaning": "①运载工具, 航空母舰; ②媒介; ③通信/航空公司",
+    "category": "ielts"
+  },
+  {
+    "word": "bush",
+    "pos": "n.",
+    "meaning": "灌木, 灌木丛",
+    "category": "ielts"
+  },
+  {
+    "word": "carrot",
+    "pos": "n.",
+    "meaning": "①胡萝卜; ②诱饵, 甜头",
+    "category": "ielts"
+  },
+  {
+    "word": "business",
+    "pos": "n.",
+    "meaning": "①商业, 生意; ②事务, 职责; ③企业, 公司",
+    "category": "ielts"
+  },
+  {
+    "word": "carry",
+    "pos": "v.",
+    "meaning": "①携带, 运送; ②承担(费用), 支撑; ③具有, 带有",
+    "category": "ielts"
+  },
+  {
+    "word": "butcher",
+    "pos": "n.",
+    "meaning": "屠夫; v. 宰杀",
+    "category": "ielts"
+  },
+  {
+    "word": "cart",
+    "pos": "n.",
+    "meaning": "(如购物)手推车, 马车",
+    "category": "ielts"
+  },
+  {
+    "word": "butter",
+    "pos": "n.",
+    "meaning": "黄油, 奶油; v. 抹黄油",
+    "category": "ielts"
+  },
+  {
+    "word": "carton",
+    "pos": "n.",
+    "meaning": "硬纸盒, 纸板箱",
+    "category": "ielts"
+  },
+  {
+    "word": "butterfly",
+    "pos": "n.",
+    "meaning": "①蝴蝶; ②蝶泳",
+    "category": "ielts"
+  },
+  {
+    "word": "cartoon",
+    "pos": "n.",
+    "meaning": "漫画, 卡通",
+    "category": "ielts"
+  },
+  {
+    "word": "buzz",
+    "pos": "v.",
+    "meaning": "嗡嗡叫; n. 嗡嗡嘈杂, 忙碌, 喧嚣",
+    "category": "ielts"
+  },
+  {
+    "word": "carve",
+    "pos": "v.",
+    "meaning": "①雕刻; ②分割, 瓜分",
+    "category": "ielts"
+  },
+  {
+    "word": "by-product",
+    "pos": "n.",
+    "meaning": "副产品, 副作用",
+    "category": "ielts"
+  },
+  {
+    "word": "cash",
+    "pos": "n.",
+    "meaning": "现金, 现款; v. 变现, 兑现",
+    "category": "ielts"
+  },
+  {
+    "word": "bygone",
+    "pos": "adj.",
+    "meaning": "过去的, 昔日的",
+    "category": "ielts"
+  },
+  {
+    "word": "cashier",
+    "pos": "n.",
+    "meaning": "出纳员, 收银员",
+    "category": "ielts"
+  },
+  {
+    "word": "bypass",
+    "pos": "n.",
+    "meaning": "①旁道, 绕行道; ②心脏搭桥; v. 绕过, 避开",
+    "category": "ielts"
+  },
+  {
+    "word": "cast",
+    "pos": "v.",
+    "meaning": "①投, 扔, 抛弃; ②投射(影/疑); n. ①演员表; ②模子",
+    "category": "ielts"
+  },
+  {
+    "word": "cab",
+    "pos": "n.",
+    "meaning": "出租车",
+    "category": "ielts"
+  },
+  {
+    "word": "casual",
+    "pos": "adj.",
+    "meaning": "①随意的, 休闲的, 非正式的; ②临时的, 偶然的",
+    "category": "ielts"
+  },
+  {
+    "word": "cabin",
+    "pos": "n.",
+    "meaning": "①小木屋; ②隔间 (船舱/机舱)",
+    "category": "ielts"
+  },
+  {
+    "word": "casualty",
+    "pos": "n.",
+    "meaning": "伤亡者, 受害者",
+    "category": "ielts"
+  },
+  {
+    "word": "cabinet",
+    "pos": "n.",
+    "meaning": "①橱柜, 陈列柜; ②(政府)内阁",
+    "category": "ielts"
+  },
+  {
+    "word": "catalyst",
+    "pos": "n.",
+    "meaning": "[化] 催化剂, 刺激因素",
+    "category": "ielts"
+  },
+  {
+    "word": "cable",
+    "pos": "n.",
+    "meaning": "①缆绳, 钢索; ②通信电缆",
+    "category": "ielts"
+  },
+  {
+    "word": "catastrophe",
+    "pos": "n.",
+    "meaning": "大灾难, 不幸事件",
+    "category": "ielts"
+  },
+  {
+    "word": "cafe",
+    "pos": "n.",
+    "meaning": "咖啡馆, 小餐馆",
+    "category": "ielts"
+  },
+  {
+    "word": "catch",
+    "pos": "v.",
+    "meaning": "①抓住, 捕获; ②赶上(up); ③感染; ④引起注意; ⑤理解",
+    "category": "ielts"
+  },
+  {
+    "word": "cafeteria",
+    "pos": "n.",
+    "meaning": "自助餐厅, 食堂",
+    "category": "ielts"
+  },
+  {
+    "word": "category",
+    "pos": "n.",
+    "meaning": "类别, 种类",
+    "category": "ielts"
+  },
+  {
+    "word": "calculate",
+    "pos": "v.",
+    "meaning": "①计算, 核算; ②估计, 推测, 谋划",
+    "category": "ielts"
+  },
+  {
+    "word": "cater",
+    "pos": "v.",
+    "meaning": "①迎合, 满足 (~ to); ②提供饮食, 承办酒席",
+    "category": "ielts"
+  },
+  {
+    "word": "calculation",
+    "pos": "n.",
+    "meaning": "①计算, 运算结果; ②深思熟虑, 盘算",
+    "category": "ielts"
+  },
+  {
+    "word": "cathedral",
+    "pos": "n.",
+    "meaning": "大教堂",
+    "category": "ielts"
+  },
+  {
+    "word": "calendar",
+    "pos": "n.",
+    "meaning": "①日历, 历书; ②日程表",
+    "category": "ielts"
+  },
+  {
+    "word": "catholic",
+    "pos": "adj.",
+    "meaning": "①天主教的; ②包罗万象的, 广泛的",
+    "category": "ielts"
+  },
+  {
+    "word": "calm",
+    "pos": "adj.",
+    "meaning": "①平静的; ②镇静的, 冷静的; v. 使平静; n. 平静",
+    "category": "ielts"
+  },
+  {
+    "word": "cause",
+    "pos": "n.",
+    "meaning": "①原因, 起因; ②事业, 奋斗目标; v. 引起, 导致",
+    "category": "ielts"
+  },
+  {
+    "word": "calorie",
+    "pos": "n.",
+    "meaning": "卡路里, 热量",
+    "category": "ielts"
+  },
+  {
+    "word": "caution",
+    "pos": "n.",
+    "meaning": "①小心, 谨慎; ②警告, 告诫; v. 警告, 告诫(against)",
+    "category": "ielts"
+  },
+  {
+    "word": "campaign",
+    "pos": "n.",
+    "meaning": "①战役; ②社会运动, 竞选活动; v. 开展活动",
+    "category": "ielts"
+  },
+  {
+    "word": "cautious",
+    "pos": "adj.",
+    "meaning": "谨慎的, 十分小心的 (~ of/about)",
+    "category": "ielts"
+  },
+  {
+    "word": "campus",
+    "pos": "n.",
+    "meaning": "校园, 校区",
+    "category": "ielts"
+  },
+  {
+    "word": "cavalry",
+    "pos": "n.",
+    "meaning": "(旧时的)骑兵, 装甲兵",
+    "category": "ielts"
+  },
+  {
+    "word": "canal",
+    "pos": "n.",
+    "meaning": "①运河, 沟渠; ②身体管道 (食管/耳道)",
+    "category": "ielts"
+  },
+  {
+    "word": "cavern",
+    "pos": "n.",
+    "meaning": "大洞穴, 大山洞",
+    "category": "ielts"
+  },
+  {
+    "word": "canary",
+    "pos": "n.",
+    "meaning": "金丝雀",
+    "category": "ielts"
+  },
+  {
+    "word": "cavity",
+    "pos": "n.",
+    "meaning": "(牙齿等的)洞, 窟窿",
+    "category": "ielts"
+  },
+  {
+    "word": "cease",
+    "pos": "v.",
+    "meaning": "停止, 终止, 结束",
+    "category": "ielts"
+  },
+  {
+    "word": "circulation",
+    "pos": "n.",
+    "meaning": "①(血液)循环, 流转, 流通; ②(报刊)发行量",
+    "category": "ielts"
+  },
+  {
+    "word": "celebrate",
+    "pos": "v.",
+    "meaning": "①庆祝, 庆贺; ②赞扬, 歌颂",
+    "category": "ielts"
+  },
+  {
+    "word": "circumference",
+    "pos": "n.",
+    "meaning": "圆周, 周长",
+    "category": "ielts"
+  },
+  {
+    "word": "cell",
+    "pos": "n.",
+    "meaning": "①细胞; ②电池, 手机 (~ phone); ③小房间",
+    "category": "ielts"
+  },
+  {
+    "word": "circumstance",
+    "pos": "n.",
+    "meaning": "①情况, 环境; ②(pl.) 境况, 经济状况",
+    "category": "ielts"
+  },
+  {
+    "word": "cellar",
+    "pos": "n.",
+    "meaning": "地下室, 地窖, 酒窖",
+    "category": "ielts"
+  },
+  {
+    "word": "circus",
+    "pos": "n.",
+    "meaning": "马戏团",
+    "category": "ielts"
+  },
+  {
+    "word": "cement",
+    "pos": "n.",
+    "meaning": "水泥, 胶粘剂; v. 粘合, 巩固",
+    "category": "ielts"
+  },
+  {
+    "word": "cite",
+    "pos": "v.",
+    "meaning": "引用, 举例 (~ as)",
+    "category": "ielts"
+  },
+  {
+    "word": "cemetery",
+    "pos": "n.",
+    "meaning": "墓地, 公墓",
+    "category": "ielts"
+  },
+  {
+    "word": "citizenship",
+    "pos": "n.",
+    "meaning": "公民身份, 公民权",
+    "category": "ielts"
+  },
+  {
+    "word": "censor",
+    "pos": "v.",
+    "meaning": "审查, 检查; n. (电影等的)审查官, 检查员",
+    "category": "ielts"
+  },
+  {
+    "word": "civil",
+    "pos": "adj.",
+    "meaning": "①公民的, 民用的, 民事的; ②文明的, 有礼貌的",
+    "category": "ielts"
+  },
+  {
+    "word": "centigrade",
+    "pos": "adj.",
+    "meaning": "摄氏的, 百分度的; n. 摄氏度",
+    "category": "ielts"
+  },
+  {
+    "word": "civilization",
+    "pos": "n.",
+    "meaning": "文明",
+    "category": "ielts"
+  },
+  {
+    "word": "cereal",
+    "pos": "n.",
+    "meaning": "谷物, 麦片, 谷类食品",
+    "category": "ielts"
+  },
+  {
+    "word": "claim",
+    "pos": "v.",
+    "meaning": "n. ①声称, 断言; ②(权利)要求, 索取, 索赔",
+    "category": "ielts"
+  },
+  {
+    "word": "ceremonial",
+    "pos": "adj.",
+    "meaning": "仪式的, 礼仪的; n. 仪式, 礼节",
+    "category": "ielts"
+  },
+  {
+    "word": "clamp",
+    "pos": "n.",
+    "meaning": "夹钳, 夹子; v. ①夹住, 固定; ②严厉打击(~ down)",
+    "category": "ielts"
+  },
+  {
+    "word": "ceremony",
+    "pos": "n.",
+    "meaning": "①典礼, 仪式; ②客套, 礼节",
+    "category": "ielts"
+  },
+  {
+    "word": "clap",
+    "pos": "v.",
+    "meaning": "鼓掌, 拍手; n. 鼓掌, 掌声",
+    "category": "ielts"
+  },
+  {
+    "word": "certainty",
+    "pos": "n.",
+    "meaning": "①确定性, 肯定; ②确实的事, 必然的事",
+    "category": "ielts"
+  },
+  {
+    "word": "clarification",
+    "pos": "n.",
+    "meaning": "澄清, 说明",
+    "category": "ielts"
+  },
+  {
+    "word": "certificate",
+    "pos": "n.",
+    "meaning": "证书, 执照, 文凭",
+    "category": "ielts"
+  },
+  {
+    "word": "clarify",
+    "pos": "v.",
+    "meaning": "澄清, 阐明",
+    "category": "ielts"
+  },
+  {
+    "word": "certify",
+    "pos": "v.",
+    "meaning": "①(尤指书面)证明, 证实; ②颁发合格证书",
+    "category": "ielts"
+  },
+  {
+    "word": "clash",
+    "pos": "v.",
+    "meaning": "n. ①撞击, 冲突, 打斗; ②(观点)不合, 争执",
+    "category": "ielts"
+  },
+  {
+    "word": "challenge",
+    "pos": "n.",
+    "meaning": "①挑战, 艰巨任务; ②质疑, 异议; v. ①挑战; ②质疑",
+    "category": "ielts"
+  },
+  {
+    "word": "clasp",
+    "pos": "n.",
+    "meaning": "(包/皮带)钩扣, 别针; v. 紧握, 拥抱",
+    "category": "ielts"
+  },
+  {
+    "word": "chamber",
+    "pos": "n.",
+    "meaning": "①会议厅; ②房间, 卧室; ③议会, 议院; ④(体内)腔",
+    "category": "ielts"
+  },
+  {
+    "word": "classic",
+    "pos": "adj.",
+    "meaning": "①经典的, 典型的; ②杰出的, 一流的; n. (pl.)名著",
+    "category": "ielts"
+  },
+  {
+    "word": "champion",
+    "pos": "n.",
+    "meaning": "①冠军, 优胜者; ②支持者, 拥护者; v. 支持, 拥护",
+    "category": "ielts"
+  },
+  {
+    "word": "classical",
+    "pos": "adj.",
+    "meaning": "古典的, 经典的, 传统的",
+    "category": "ielts"
+  },
+  {
+    "word": "championship",
+    "pos": "n.",
+    "meaning": "①锦标赛, 冠军赛; ②冠军头衔",
+    "category": "ielts"
+  },
+  {
+    "word": "classification",
+    "pos": "n.",
+    "meaning": "分类, 分级",
+    "category": "ielts"
+  },
+  {
+    "word": "channel",
+    "pos": "n.",
+    "meaning": "①海峡, 航道, 沟渠; ②途径, 渠道; ③频道",
+    "category": "ielts"
+  },
+  {
+    "word": "classify",
+    "pos": "v.",
+    "meaning": "分类, 分级; adj. 机密的, 保密的 (classified)",
+    "category": "ielts"
+  },
+  {
+    "word": "chaos",
+    "pos": "n.",
+    "meaning": "混乱, 无秩序",
+    "category": "ielts"
+  },
+  {
+    "word": "clause",
+    "pos": "n.",
+    "meaning": "①(法律等的)条款; ②[语] 从句, 分句",
+    "category": "ielts"
+  },
+  {
+    "word": "chap",
+    "pos": "n.",
+    "meaning": "家伙, 小伙计",
+    "category": "ielts"
+  },
+  {
+    "word": "clay",
+    "pos": "n.",
+    "meaning": "黏土, 陶土, 泥土",
+    "category": "ielts"
+  },
+  {
+    "word": "chapter",
+    "pos": "n.",
+    "meaning": "(书的)章, 篇, 回",
+    "category": "ielts"
+  },
+  {
+    "word": "clear",
+    "pos": "adj.",
+    "meaning": "①清楚的, 明亮; ②(思维)清晰的, 明白; v. 清除, 通过",
+    "category": "ielts"
+  },
+  {
+    "word": "character",
+    "pos": "n.",
+    "meaning": "①性格, 品质, 特性; ②人物, 角色; ③字符, 汉字",
+    "category": "ielts"
+  },
+  {
+    "word": "clearance",
+    "pos": "n.",
+    "meaning": "①清除, 清理; ②净空, 间距; ③批准, 许可",
+    "category": "ielts"
+  },
+  {
+    "word": "characteristic",
+    "pos": "adj.",
+    "meaning": "特有的, 独特的; n. (pl.) 特征, 特点",
+    "category": "ielts"
+  },
+  {
+    "word": "clench",
+    "pos": "v.",
+    "meaning": "握紧(拳头), 咬紧(牙关)",
+    "category": "ielts"
+  },
+  {
+    "word": "characterize",
+    "pos": "v.",
+    "meaning": "①有...特点, 是…的特征; ②描绘, 刻画",
+    "category": "ielts"
+  },
+  {
+    "word": "client",
+    "pos": "n.",
+    "meaning": "①当事人, 委托人; ②(商店) 顾客",
+    "category": "ielts"
+  },
+  {
+    "word": "charcoal",
+    "pos": "n.",
+    "meaning": "木炭",
+    "category": "ielts"
+  },
+  {
+    "word": "clientele",
+    "pos": "n.",
+    "meaning": "(总称)顾客, 主顾, 客户",
+    "category": "ielts"
+  },
+  {
+    "word": "charge",
+    "pos": "v.",
+    "meaning": "①收费; ②指控; ③充电; n. ①费用; ②指控; ③负责",
+    "category": "ielts"
+  },
+  {
+    "word": "climate",
+    "pos": "n.",
+    "meaning": "①天气, 气候; ②社会风气, 思潮",
+    "category": "ielts"
+  },
+  {
+    "word": "charity",
+    "pos": "n.",
+    "meaning": "①慈善, 施舍, 赈济; ②慈善机构",
+    "category": "ielts"
+  },
+  {
+    "word": "climax",
+    "pos": "n.",
+    "meaning": "(事情/剧情)高潮, 顶点",
+    "category": "ielts"
+  },
+  {
+    "word": "charm",
+    "pos": "n.",
+    "meaning": "魅力, 吸引力; v. 迷惑, 吸引",
+    "category": "ielts"
+  },
+  {
+    "word": "cling",
+    "pos": "v.",
+    "meaning": "①粘住, 附着; ②坚持, 墨守 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "chart",
+    "pos": "n.",
+    "meaning": "①图表, 航海图; ②排行榜 (the charts); v. 制图",
+    "category": "ielts"
+  },
+  {
+    "word": "clinic",
+    "pos": "n.",
+    "meaning": "诊所, 门诊部",
+    "category": "ielts"
+  },
+  {
+    "word": "charter",
+    "pos": "n.",
+    "meaning": "①宪章, 章程; ②许可证; v. 包租(车船等)",
+    "category": "ielts"
+  },
+  {
+    "word": "clip",
+    "pos": "n.",
+    "meaning": "①夹子, 回形针; ②片段, 剪辑; v. ①夹住; ②剪, 修剪",
+    "category": "ielts"
+  },
+  {
+    "word": "chase",
+    "pos": "v.",
+    "meaning": "①追赶, 追捕; ②追求, 争取(机会等)",
+    "category": "ielts"
+  },
+  {
+    "word": "clockwise",
+    "pos": "adv.",
+    "meaning": "顺时针方向; adj. 顺时针方向的",
+    "category": "ielts"
+  },
+  {
+    "word": "chat",
+    "pos": "v.",
+    "meaning": "闲聊, 聊天; n. 闲聊",
+    "category": "ielts"
+  },
+  {
+    "word": "closet",
+    "pos": "n.",
+    "meaning": "壁橱, 贮藏室; adj. 隐蔽的, 不公开的",
+    "category": "ielts"
+  },
+  {
+    "word": "check",
+    "pos": "v.",
+    "meaning": "①检查, 查看; ②抑制, 阻止; n. ①检查, 查看; ②支票",
+    "category": "ielts"
+  },
+  {
+    "word": "clue",
+    "pos": "n.",
+    "meaning": "①线索, 迹象; ②提示, 暗示",
+    "category": "ielts"
+  },
+  {
+    "word": "cheer",
+    "pos": "v.",
+    "meaning": "①喝彩, 欢呼; ②鼓舞, 使振奋; n. 喝彩声",
+    "category": "ielts"
+  },
+  {
+    "word": "clumsy",
+    "pos": "adj.",
+    "meaning": "①(动作)笨拙的, 不灵活的; ②(做工)粗陋的, 拙劣的",
+    "category": "ielts"
+  },
+  {
+    "word": "cheque",
+    "pos": "n.",
+    "meaning": "支票 (美: check)",
+    "category": "ielts"
+  },
+  {
+    "word": "cluster",
+    "pos": "n.",
+    "meaning": "一簇/群(花/人); v. 群集, 丛生",
+    "category": "ielts"
+  },
+  {
+    "word": "cherish",
+    "pos": "v.",
+    "meaning": "①珍爱, 珍惜, 爱护; ②抱有(希望、回忆等)",
+    "category": "ielts"
+  },
+  {
+    "word": "clutch",
+    "pos": "v.",
+    "meaning": "抓住, 紧握; n. 离合器(抓合装置)",
+    "category": "ielts"
+  },
+  {
+    "word": "chew",
+    "pos": "v.",
+    "meaning": "①咀嚼; ②深思, 反复思考 (~ over)",
+    "category": "ielts"
+  },
+  {
+    "word": "coach",
+    "pos": "n.",
+    "meaning": "①教练, 辅导老师; ②长途汽车, 大巴; v. 训练, 指导",
+    "category": "ielts"
+  },
+  {
+    "word": "chief",
+    "pos": "adj.",
+    "meaning": "首要的, 主要的; n. 首领, 负责人",
+    "category": "ielts"
+  },
+  {
+    "word": "coarse",
+    "pos": "adj.",
+    "meaning": "①(质地)粗糙的; ②(言行)粗俗的, 下流的",
+    "category": "ielts"
+  },
+  {
+    "word": "chill",
+    "pos": "n.",
+    "meaning": "寒冷; v. 使变冷",
+    "category": "ielts"
+  },
+  {
+    "word": "code",
+    "pos": "n.",
+    "meaning": "①代码, 密码; ②法典, 准则; v. 编码",
+    "category": "ielts"
+  },
+  {
+    "word": "chilly",
+    "pos": "adj.",
+    "meaning": "①寒冷的, 阴冷的; ②(人)冷淡的, 不友好的",
+    "category": "ielts"
+  },
+  {
+    "word": "codify",
+    "pos": "v.",
+    "meaning": "编纂, 编成法典",
+    "category": "ielts"
+  },
+  {
+    "word": "chin",
+    "pos": "n.",
+    "meaning": "颏, 下巴",
+    "category": "ielts"
+  },
+  {
+    "word": "coherence",
+    "pos": "n.",
+    "meaning": "连贯性, 条理性, 凝聚性",
+    "category": "ielts"
+  },
+  {
+    "word": "chip",
+    "pos": "n.",
+    "meaning": "碎片, 薯片, 芯片; v. 削下, 削弱 (~ away at)",
+    "category": "ielts"
+  },
+  {
+    "word": "coherent",
+    "pos": "adj.",
+    "meaning": "条理清楚的, 连贯的",
+    "category": "ielts"
+  },
+  {
+    "word": "choke",
+    "pos": "v.",
+    "meaning": "①噎住, 窒息; ②堵塞, 塞满",
+    "category": "ielts"
+  },
+  {
+    "word": "cohesion",
+    "pos": "n.",
+    "meaning": "内聚力, 凝聚",
+    "category": "ielts"
+  },
+  {
+    "word": "chop",
+    "pos": "v.",
+    "meaning": "①砍, 劈, 剁碎; ②削减, 降低; n. 排骨, 肉排",
+    "category": "ielts"
+  },
+  {
+    "word": "cohesive",
+    "pos": "adj.",
+    "meaning": "粘合的, 有凝聚力的",
+    "category": "ielts"
+  },
+  {
+    "word": "chorus",
+    "pos": "n.",
+    "meaning": "合唱队; v. 合唱, 齐声说",
+    "category": "ielts"
+  },
+  {
+    "word": "coil",
+    "pos": "n.",
+    "meaning": "线圈, (一)卷; v. 卷, 盘绕",
+    "category": "ielts"
+  },
+  {
+    "word": "circle",
+    "pos": "n.",
+    "meaning": "①圆, 圆周; ②社交圈, 界; v. 环绕, 盘旋",
+    "category": "ielts"
+  },
+  {
+    "word": "coin",
+    "pos": "n.",
+    "meaning": "硬币; v. 铸造, 创造(新词)",
+    "category": "ielts"
+  },
+  {
+    "word": "circuit",
+    "pos": "n.",
+    "meaning": "①电路, 回路; ②环行, 巡回",
+    "category": "ielts"
+  },
+  {
+    "word": "coinage",
+    "pos": "n.",
+    "meaning": "金属货币, 货币制度",
+    "category": "ielts"
+  },
+  {
+    "word": "circular",
+    "pos": "adj.",
+    "meaning": "①圆形的, 环形的; ②循环的, 环流的",
+    "category": "ielts"
+  },
+  {
+    "word": "coincide",
+    "pos": "v.",
+    "meaning": "①巧合, 同时发生; ②一致, 相符",
+    "category": "ielts"
+  },
+  {
+    "word": "circulate",
+    "pos": "v.",
+    "meaning": "①(血液等)循环, 流转; ②(信息等)流传, 传播",
+    "category": "ielts"
+  },
+  {
+    "word": "coincidence",
+    "pos": "n.",
+    "meaning": "①巧合, 巧事; ②一致, 符合",
+    "category": "ielts"
+  },
+  {
+    "word": "coincident",
+    "pos": "adj.",
+    "meaning": "同时发生的, 巧合的",
+    "category": "ielts"
+  },
+  {
+    "word": "competitiveness",
+    "pos": "n.",
+    "meaning": "竞争能力, 竞技水平",
+    "category": "ielts"
+  },
+  {
+    "word": "collaborate",
+    "pos": "v.",
+    "meaning": "①合作, 协作 (~ with); ②通敌, 勾结",
+    "category": "ielts"
+  },
+  {
+    "word": "competitor",
+    "pos": "n.",
+    "meaning": "竞争者, 参赛者, 对手",
+    "category": "ielts"
+  },
+  {
+    "word": "collaboration",
+    "pos": "n.",
+    "meaning": "①合作, 协作 (~ with); ②勾结, 通敌",
+    "category": "ielts"
+  },
+  {
+    "word": "compile",
+    "pos": "v.",
+    "meaning": "编辑, 汇编",
+    "category": "ielts"
+  },
+  {
+    "word": "collapse",
+    "pos": "v.",
+    "meaning": "①倒塌, 坍塌; ②虚脱, 晕倒; ③(体系)崩溃, 瓦解",
+    "category": "ielts"
+  },
+  {
+    "word": "complain",
+    "pos": "v.",
+    "meaning": "抱怨, 发牢骚, 诉说 (~ about)",
+    "category": "ielts"
+  },
+  {
+    "word": "colleague",
+    "pos": "n.",
+    "meaning": "同事, 同僚",
+    "category": "ielts"
+  },
+  {
+    "word": "complaint",
+    "pos": "n.",
+    "meaning": "①抱怨, 发牢骚; ②投诉, 申诉",
+    "category": "ielts"
+  },
+  {
+    "word": "collective",
+    "pos": "adj.",
+    "meaning": "集体的, 共同的; n. 集体, 共同体",
+    "category": "ielts"
+  },
+  {
+    "word": "complement",
+    "pos": "n.",
+    "meaning": "补充, 补足物; v. 补充, 与...互补",
+    "category": "ielts"
+  },
+  {
+    "word": "collide",
+    "pos": "v.",
+    "meaning": "①(车/船)碰撞, 互撞 (~ with); ②(意见)冲突, 抵触",
+    "category": "ielts"
+  },
+  {
+    "word": "complex",
+    "pos": "adj.",
+    "meaning": "复杂的, 错综的; n. 建筑群, 综合体",
+    "category": "ielts"
+  },
+  {
+    "word": "collision",
+    "pos": "n.",
+    "meaning": "①(车船等)碰撞; ②(意见等)冲突, 抵触",
+    "category": "ielts"
+  },
+  {
+    "word": "complexity",
+    "pos": "n.",
+    "meaning": "复杂性, 错综复杂的事物",
+    "category": "ielts"
+  },
+  {
+    "word": "colonel",
+    "pos": "n.",
+    "meaning": "陆军上校",
+    "category": "ielts"
+  },
+  {
+    "word": "compliance",
+    "pos": "n.",
+    "meaning": "遵守, 服从",
+    "category": "ielts"
+  },
+  {
+    "word": "colonial",
+    "pos": "adj.",
+    "meaning": "殖民地的, 殖民的",
+    "category": "ielts"
+  },
+  {
+    "word": "complicated",
+    "pos": "adj.",
+    "meaning": "复杂的, 难懂的",
+    "category": "ielts"
+  },
+  {
+    "word": "colony",
+    "pos": "n.",
+    "meaning": "①殖民地; ②群体, 群落, 聚居地",
+    "category": "ielts"
+  },
+  {
+    "word": "compliment",
+    "pos": "n.",
+    "meaning": "①称赞, 恭维; ②(pl.) 问候, 祝贺; v. 称赞, 恭维",
+    "category": "ielts"
+  },
+  {
+    "word": "column",
+    "pos": "n.",
+    "meaning": "①圆柱, 柱形物; ②列, 纵队; ③(书报)专栏",
+    "category": "ielts"
+  },
+  {
+    "word": "complimentary",
+    "pos": "adj.",
+    "meaning": "①称赞的, 恭维的; ②赠送的, 免费的",
+    "category": "ielts"
+  },
+  {
+    "word": "combat",
+    "pos": "v.",
+    "meaning": "与…斗争, 打击; n. ①武装冲突; ②斗争, 对抗",
+    "category": "ielts"
+  },
+  {
+    "word": "comply",
+    "pos": "v.",
+    "meaning": "遵守, 依从 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "combination",
+    "pos": "n.",
+    "meaning": "结合, 联合体",
+    "category": "ielts"
+  },
+  {
+    "word": "component",
+    "pos": "n.",
+    "meaning": "组成部分, 成分, 部件; adj. 组成的, 构成的",
+    "category": "ielts"
+  },
+  {
+    "word": "combine",
+    "pos": "v.",
+    "meaning": "结合, 联合 (~ with); n. 联合企业",
+    "category": "ielts"
+  },
+  {
+    "word": "compose",
+    "pos": "v.",
+    "meaning": "①创作, 写作; ②组成, 构成 (~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "comedy",
+    "pos": "n.",
+    "meaning": "①喜剧; ②滑稽可笑的事",
+    "category": "ielts"
+  },
+  {
+    "word": "composite",
+    "pos": "adj.",
+    "meaning": "合成的, 复合的; n. 合成物, 复合材料",
+    "category": "ielts"
+  },
+  {
+    "word": "comic",
+    "pos": "adj.",
+    "meaning": "滑稽的, 喜剧的; n. 喜剧演员",
+    "category": "ielts"
+  },
+  {
+    "word": "composition",
+    "pos": "n.",
+    "meaning": "①作文, 作品; ②成分, 结构",
+    "category": "ielts"
+  },
+  {
+    "word": "commander",
+    "pos": "n.",
+    "meaning": "指挥官, 长官",
+    "category": "ielts"
+  },
+  {
+    "word": "compound",
+    "pos": "n.",
+    "meaning": "化合物, 复合物; v. 混合",
+    "category": "ielts"
+  },
+  {
+    "word": "commandment",
+    "pos": "n.",
+    "meaning": "戒律, 法令",
+    "category": "ielts"
+  },
+  {
+    "word": "comprehend",
+    "pos": "v.",
+    "meaning": "理解, 领会",
+    "category": "ielts"
+  },
+  {
+    "word": "commemorate",
+    "pos": "v.",
+    "meaning": "纪念, 庆祝",
+    "category": "ielts"
+  },
+  {
+    "word": "comprehension",
+    "pos": "n.",
+    "meaning": "理解力, 领悟",
+    "category": "ielts"
+  },
+  {
+    "word": "commence",
+    "pos": "v.",
+    "meaning": "开始, 着手",
+    "category": "ielts"
+  },
+  {
+    "word": "comprehensive",
+    "pos": "adj.",
+    "meaning": "综合的, 全面的",
+    "category": "ielts"
+  },
+  {
+    "word": "commend",
+    "pos": "v.",
+    "meaning": "①推荐; ②表扬, 称赞; adj. 值得赞扬的(~able)",
+    "category": "ielts"
+  },
+  {
+    "word": "compress",
+    "pos": "v.",
+    "meaning": "①压缩, 压紧; ②(文章等)缩短, 浓缩",
+    "category": "ielts"
+  },
+  {
+    "word": "comment",
+    "pos": "n.",
+    "meaning": "评论, 意见, 注释; v. 评论 (~ on)",
+    "category": "ielts"
+  },
+  {
+    "word": "compression",
+    "pos": "n.",
+    "meaning": "压缩, 压紧",
+    "category": "ielts"
+  },
+  {
+    "word": "commerce",
+    "pos": "n.",
+    "meaning": "商业, 贸易",
+    "category": "ielts"
+  },
+  {
+    "word": "comprise",
+    "pos": "v.",
+    "meaning": "①包含, 包括; ②构成, 由...组成 (~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "commercial",
+    "pos": "adj.",
+    "meaning": "营利性的, 商业化的; n. (pl.) 广告",
+    "category": "ielts"
+  },
+  {
+    "word": "compromise",
+    "pos": "v.",
+    "meaning": "①妥协, 和解; ②损害, 降低(标准); n. 妥协",
+    "category": "ielts"
+  },
+  {
+    "word": "commission",
+    "pos": "n.",
+    "meaning": "①委员会, 委托书; ②佣金, 回扣; v. 委托, 委任",
+    "category": "ielts"
+  },
+  {
+    "word": "compulsory",
+    "pos": "adj.",
+    "meaning": "强制性的, 义务的, (课程)必修的",
+    "category": "ielts"
+  },
+  {
+    "word": "commit",
+    "pos": "v.",
+    "meaning": "①犯罪, 犯错; ②承诺, 致力于 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "computation",
+    "pos": "n.",
+    "meaning": "计算, 计算过程",
+    "category": "ielts"
+  },
+  {
+    "word": "commitment",
+    "pos": "n.",
+    "meaning": "①承诺, 许诺; ②献身, 投入",
+    "category": "ielts"
+  },
+  {
+    "word": "compute",
+    "pos": "v.",
+    "meaning": "计算, 估算 (用机器)",
+    "category": "ielts"
+  },
+  {
+    "word": "committee",
+    "pos": "n.",
+    "meaning": "委员会",
+    "category": "ielts"
+  },
+  {
+    "word": "conceal",
+    "pos": "v.",
+    "meaning": "隐藏, 隐瞒",
+    "category": "ielts"
+  },
+  {
+    "word": "commodity",
+    "pos": "n.",
+    "meaning": "商品, 日用品",
+    "category": "ielts"
+  },
+  {
+    "word": "concede",
+    "pos": "v.",
+    "meaning": "①(尤指勉强地) 承认; ②让步, 认输",
+    "category": "ielts"
+  },
+  {
+    "word": "commonplace",
+    "pos": "adj.",
+    "meaning": "平凡的, 普通的, 平庸的; n. 平常的事",
+    "category": "ielts"
+  },
+  {
+    "word": "conceit",
+    "pos": "n.",
+    "meaning": "自负, 骄傲自大",
+    "category": "ielts"
+  },
+  {
+    "word": "commonsense",
+    "pos": "n.",
+    "meaning": "常识, 共识",
+    "category": "ielts"
+  },
+  {
+    "word": "conceited",
+    "pos": "adj.",
+    "meaning": "自负的, 傲慢的",
+    "category": "ielts"
+  },
+  {
+    "word": "communicate",
+    "pos": "v.",
+    "meaning": "①交流, 沟通 (~ with); ②传递(信息等), 传染",
+    "category": "ielts"
+  },
+  {
+    "word": "conceive",
+    "pos": "v.",
+    "meaning": "①设想, 构思, 想象; ②怀孕",
+    "category": "ielts"
+  },
+  {
+    "word": "communication",
+    "pos": "n.",
+    "meaning": "①交流, 交际; ②(pl.) 通讯; ③(pl.)交通",
+    "category": "ielts"
+  },
+  {
+    "word": "concentrate",
+    "pos": "v.",
+    "meaning": "①集中(注意力), 专心 (~ on); ②聚集, 集结",
+    "category": "ielts"
+  },
+  {
+    "word": "community",
+    "pos": "n.",
+    "meaning": "①社区, 社会; ②团体, 群体, 界",
+    "category": "ielts"
+  },
+  {
+    "word": "concept",
+    "pos": "n.",
+    "meaning": "概念, 观念",
+    "category": "ielts"
+  },
+  {
+    "word": "compact",
+    "pos": "adj.",
+    "meaning": "①紧凑的, 简洁; ②结实的; v. 压紧, 压缩; n. 契约",
+    "category": "ielts"
+  },
+  {
+    "word": "conception",
+    "pos": "n.",
+    "meaning": "①概念, 构想; ②受孕, 怀孕",
+    "category": "ielts"
+  },
+  {
+    "word": "companion",
+    "pos": "n.",
+    "meaning": "同伴, 伴侣",
+    "category": "ielts"
+  },
+  {
+    "word": "concern",
+    "pos": "v.",
+    "meaning": "①涉及, 关系到; ②关心, 担忧; n. ①担忧; ②关注点",
+    "category": "ielts"
+  },
+  {
+    "word": "company",
+    "pos": "n.",
+    "meaning": "①公司, 商号; ②陪伴, 做伴",
+    "category": "ielts"
+  },
+  {
+    "word": "concert",
+    "pos": "n.",
+    "meaning": "音乐会, 演奏会",
+    "category": "ielts"
+  },
+  {
+    "word": "comparable",
+    "pos": "adj.",
+    "meaning": "可比较的, 类似的 (~ to/with)",
+    "category": "ielts"
+  },
+  {
+    "word": "concerted",
+    "pos": "adj.",
+    "meaning": "同心协力的, 商议好的",
+    "category": "ielts"
+  },
+  {
+    "word": "comparative",
+    "pos": "adj.",
+    "meaning": "比较的, 相对的",
+    "category": "ielts"
+  },
+  {
+    "word": "concession",
+    "pos": "n.",
+    "meaning": "让步, 妥协",
+    "category": "ielts"
+  },
+  {
+    "word": "compare",
+    "pos": "v.",
+    "meaning": "①比较, 对照 (~ to/with); ②把...比作, 比喻 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "concise",
+    "pos": "adj.",
+    "meaning": "简明的, 简洁的",
+    "category": "ielts"
+  },
+  {
+    "word": "compass",
+    "pos": "n.",
+    "meaning": "①指南针, 罗盘; ②(四方)范围, 界限; ③(pl)圆规",
+    "category": "ielts"
+  },
+  {
+    "word": "conclude",
+    "pos": "v.",
+    "meaning": "①下结论, 推断; ②结束, 终止",
+    "category": "ielts"
+  },
+  {
+    "word": "compatible",
+    "pos": "adj.",
+    "meaning": "①(人际) 和睦相处的; ②(设备) 兼容的",
+    "category": "ielts"
+  },
+  {
+    "word": "conclusive",
+    "pos": "adj.",
+    "meaning": "结论性的, 决定性的, 确凿的",
+    "category": "ielts"
+  },
+  {
+    "word": "compel",
+    "pos": "v.",
+    "meaning": "强迫, 迫使",
+    "category": "ielts"
+  },
+  {
+    "word": "concrete",
+    "pos": "adj.",
+    "meaning": "具体的, 实际的; n. 混凝土",
+    "category": "ielts"
+  },
+  {
+    "word": "compensate",
+    "pos": "v.",
+    "meaning": "补偿, 赔偿, 酬报 (~ for)",
+    "category": "ielts"
+  },
+  {
+    "word": "concurrent",
+    "pos": "adj.",
+    "meaning": "同时发生的, 并存的",
+    "category": "ielts"
+  },
+  {
+    "word": "compensation",
+    "pos": "n.",
+    "meaning": "补偿, 赔偿金, 薪酬",
+    "category": "ielts"
+  },
+  {
+    "word": "condemn",
+    "pos": "v.",
+    "meaning": "①谴责, 指责; ②判处, 定罪",
+    "category": "ielts"
+  },
+  {
+    "word": "compete",
+    "pos": "v.",
+    "meaning": "比赛, 竞争, 对抗 (~ with/against)",
+    "category": "ielts"
+  },
+  {
+    "word": "condemnation",
+    "pos": "n.",
+    "meaning": "谴责, 指责",
+    "category": "ielts"
+  },
+  {
+    "word": "competent",
+    "pos": "adj.",
+    "meaning": "有能力的, 胜任的, 合格的 (~ in)",
+    "category": "ielts"
+  },
+  {
+    "word": "condensation",
+    "pos": "n.",
+    "meaning": "①冷凝, 凝结; ②简缩, 精简版",
+    "category": "ielts"
+  },
+  {
+    "word": "competition",
+    "pos": "n.",
+    "meaning": "比赛, 竞争",
+    "category": "ielts"
+  },
+  {
+    "word": "condense",
+    "pos": "v.",
+    "meaning": "①(气体)冷凝, 凝结; ②(文章等)压缩, 精简",
+    "category": "ielts"
+  },
+  {
+    "word": "competitive",
+    "pos": "adj.",
+    "meaning": "①竞争的, 好胜的; ②(价格/产品)有竞争力的",
+    "category": "ielts"
+  },
+  {
+    "word": "condenser",
+    "pos": "n.",
+    "meaning": "冷凝器",
+    "category": "ielts"
+  },
+  {
+    "word": "condition",
+    "pos": "n.",
+    "meaning": "①状况, 状态; ②前提, 条件; v. 决定, 影响",
+    "category": "ielts"
+  },
+  {
+    "word": "consolidate",
+    "pos": "v.",
+    "meaning": "①加强, 巩固; ②统一, 合并",
+    "category": "ielts"
+  },
+  {
+    "word": "conduct",
+    "pos": "n.",
+    "meaning": "行为, 举止; v. ①实施, 开展; ②带领, 指挥; ③导电",
+    "category": "ielts"
+  },
+  {
+    "word": "consonant",
+    "pos": "adj.",
+    "meaning": "一致的, 和谐的",
+    "category": "ielts"
+  },
+  {
+    "word": "conductor",
+    "pos": "n.",
+    "meaning": "①(乐队)指挥; ②售票员, 列车员; ③(电/热)导体",
+    "category": "ielts"
+  },
+  {
+    "word": "conspicuous",
+    "pos": "adj.",
+    "meaning": "明显的, 引人注目的",
+    "category": "ielts"
+  },
+  {
+    "word": "cone",
+    "pos": "n.",
+    "meaning": "圆锥体, 圆锥形",
+    "category": "ielts"
+  },
+  {
+    "word": "conspiracy",
+    "pos": "n.",
+    "meaning": "密谋, 阴谋",
+    "category": "ielts"
+  },
+  {
+    "word": "confer",
+    "pos": "v.",
+    "meaning": "①商谈, 商议; ②授予, 颁给 (奖项/学位)",
+    "category": "ielts"
+  },
+  {
+    "word": "constant",
+    "pos": "adj.",
+    "meaning": "①恒定的, 不变的; ②不断的, 经常的; n. [数] 常数",
+    "category": "ielts"
+  },
+  {
+    "word": "conference",
+    "pos": "n.",
+    "meaning": "会议, 研讨会",
+    "category": "ielts"
+  },
+  {
+    "word": "constantly",
+    "pos": "adv.",
+    "meaning": "总是, 重复不断地",
+    "category": "ielts"
+  },
+  {
+    "word": "confess",
+    "pos": "v.",
+    "meaning": "承认, 坦白, 忏悔",
+    "category": "ielts"
+  },
+  {
+    "word": "constituent",
+    "pos": "n.",
+    "meaning": "①成分, 要素; ②选民",
+    "category": "ielts"
+  },
+  {
+    "word": "confession",
+    "pos": "n.",
+    "meaning": "承认, 坦白, 供词",
+    "category": "ielts"
+  },
+  {
+    "word": "constitute",
+    "pos": "v.",
+    "meaning": "①构成, 组成; ②建立, 设立(机构等)",
+    "category": "ielts"
+  },
+  {
+    "word": "confide",
+    "pos": "v.",
+    "meaning": "吐露, 倾诉 (秘密/心事)",
+    "category": "ielts"
+  },
+  {
+    "word": "constitution",
+    "pos": "n.",
+    "meaning": "①宪法, 章程; ②构造, 结构",
+    "category": "ielts"
+  },
+  {
+    "word": "confidence",
+    "pos": "n.",
+    "meaning": "①自信, 信心; ②信任, 信赖 (对他人)",
+    "category": "ielts"
+  },
+  {
+    "word": "constraint",
+    "pos": "n.",
+    "meaning": "约束力, 限制, 制约因素",
+    "category": "ielts"
+  },
+  {
+    "word": "confident",
+    "pos": "adj.",
+    "meaning": "自信的, 有把握的 (~ of/in)",
+    "category": "ielts"
+  },
+  {
+    "word": "construct",
+    "pos": "v.",
+    "meaning": "①建造, 建造; ②构想, 建构(理论等)",
+    "category": "ielts"
+  },
+  {
+    "word": "confidential",
+    "pos": "adj.",
+    "meaning": "机密的, 保密的",
+    "category": "ielts"
+  },
+  {
+    "word": "construction",
+    "pos": "n.",
+    "meaning": "①建造, 建造, 建筑物; ②结构, 构造",
+    "category": "ielts"
+  },
+  {
+    "word": "confine",
+    "pos": "v.",
+    "meaning": "①限制, 局限; ②禁闭, 监禁",
+    "category": "ielts"
+  },
+  {
+    "word": "consult",
+    "pos": "v.",
+    "meaning": "①咨询, 商议(~ with); ②查阅, 参考(书籍等)",
+    "category": "ielts"
+  },
+  {
+    "word": "confinement",
+    "pos": "n.",
+    "meaning": "监禁, 关押, 限制",
+    "category": "ielts"
+  },
+  {
+    "word": "consultant",
+    "pos": "n.",
+    "meaning": "①顾问, 咨询者; ②专科医生, 专家",
+    "category": "ielts"
+  },
+  {
+    "word": "confirm",
+    "pos": "v.",
+    "meaning": "①确认, 证实; ②(正式) 批准",
+    "category": "ielts"
+  },
+  {
+    "word": "consume",
+    "pos": "v.",
+    "meaning": "①消耗, 消费; ②吃, 喝",
+    "category": "ielts"
+  },
+  {
+    "word": "confirmation",
+    "pos": "n.",
+    "meaning": "证实, 确认(书)",
+    "category": "ielts"
+  },
+  {
+    "word": "consumer",
+    "pos": "n.",
+    "meaning": "消费者, 用户",
+    "category": "ielts"
+  },
+  {
+    "word": "conflict",
+    "pos": "n.",
+    "meaning": "①(观点)冲突, 抵触; ②军事冲突, 战斗; v. 冲突, 抵触",
+    "category": "ielts"
+  },
+  {
+    "word": "consumption",
+    "pos": "n.",
+    "meaning": "消费, 消耗量",
+    "category": "ielts"
+  },
+  {
+    "word": "conform",
+    "pos": "v.",
+    "meaning": "①遵守, 顺从 (~ to); ②相一致, 相符合",
+    "category": "ielts"
+  },
+  {
+    "word": "contact",
+    "pos": "v.",
+    "meaning": "接触, 联系; n. ①接触, 联系(~ with); ②联系人",
+    "category": "ielts"
+  },
+  {
+    "word": "conformity",
+    "pos": "n.",
+    "meaning": "①遵守, 顺从; ②一致, 符合",
+    "category": "ielts"
+  },
+  {
+    "word": "contain",
+    "pos": "v.",
+    "meaning": "①包含, 容纳; ②抑制, 控制(感情/火势)",
+    "category": "ielts"
+  },
+  {
+    "word": "confront",
+    "pos": "v.",
+    "meaning": "①(困难/危险) 面对, 遭遇(~ with); ②对抗, 对峙",
+    "category": "ielts"
+  },
+  {
+    "word": "container",
+    "pos": "n.",
+    "meaning": "①容器; ②集装箱, 货柜",
+    "category": "ielts"
+  },
+  {
+    "word": "confrontation",
+    "pos": "n.",
+    "meaning": "对抗, 冲突",
+    "category": "ielts"
+  },
+  {
+    "word": "contemplate",
+    "pos": "v.",
+    "meaning": "①沉思, 冥想, 仔细考虑; ②凝视, 注视",
+    "category": "ielts"
+  },
+  {
+    "word": "confuse",
+    "pos": "v.",
+    "meaning": "①使困惑, 使迷惑; ②使混乱, 混淆, 误认 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "contemplation",
+    "pos": "n.",
+    "meaning": "①凝视, 注视; ②沉思, 冥想",
+    "category": "ielts"
+  },
+  {
+    "word": "confusion",
+    "pos": "n.",
+    "meaning": "①困惑, 迷惑; ②(事情)混乱, 混淆",
+    "category": "ielts"
+  },
+  {
+    "word": "contemporary",
+    "pos": "adj.",
+    "meaning": "当代的, 同时代的; n. 同时代人",
+    "category": "ielts"
+  },
+  {
+    "word": "congestion",
+    "pos": "n.",
+    "meaning": "拥挤, 堵塞",
+    "category": "ielts"
+  },
+  {
+    "word": "contempt",
+    "pos": "n.",
+    "meaning": "轻视, 蔑视, 藐视 (~ for)",
+    "category": "ielts"
+  },
+  {
+    "word": "congratulation",
+    "pos": "n.",
+    "meaning": "(pl.) 祝贺, 贺词",
+    "category": "ielts"
+  },
+  {
+    "word": "contemptuous",
+    "pos": "adj.",
+    "meaning": "轻蔑的, 鄙视的(态度) (~ of)",
+    "category": "ielts"
+  },
+  {
+    "word": "congress",
+    "pos": "n.",
+    "meaning": "①(美) 国会, 议会; ②集会, 代表大会",
+    "category": "ielts"
+  },
+  {
+    "word": "content",
+    "pos": "n.",
+    "meaning": "内容, 含量, 目录; adj. 满足的 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "congressman",
+    "pos": "n.",
+    "meaning": "(美) 国会议员",
+    "category": "ielts"
+  },
+  {
+    "word": "contest",
+    "pos": "v.",
+    "meaning": "①比赛, 竞争; ②争辩, 质疑; n. 比赛, 竞赛",
+    "category": "ielts"
+  },
+  {
+    "word": "conjunction",
+    "pos": "n.",
+    "meaning": "①结合, 联合; ②[语] 连词",
+    "category": "ielts"
+  },
+  {
+    "word": "context",
+    "pos": "n.",
+    "meaning": "①上下文, 语境; ②(事件)背景, 环境",
+    "category": "ielts"
+  },
+  {
+    "word": "connect",
+    "pos": "v.",
+    "meaning": "①连接, 联结; ②联系, 有关联 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "continent",
+    "pos": "n.",
+    "meaning": "大陆, 大洲",
+    "category": "ielts"
+  },
+  {
+    "word": "connection",
+    "pos": "n.",
+    "meaning": "①连接, 联结; ②联系, 人脉关系",
+    "category": "ielts"
+  },
+  {
+    "word": "continental",
+    "pos": "adj.",
+    "meaning": "大陆的, 大洲的; n. (欧洲)大陆人",
+    "category": "ielts"
+  },
+  {
+    "word": "conquer",
+    "pos": "v.",
+    "meaning": "①(武力)征服, 占领; ②克服, 战胜(困难)",
+    "category": "ielts"
+  },
+  {
+    "word": "contingency",
+    "pos": "n.",
+    "meaning": "偶然性, 可能发生的事, 偶发事件",
+    "category": "ielts"
+  },
+  {
+    "word": "conquest",
+    "pos": "n.",
+    "meaning": "①征服, 战利品; ②战胜, 攻克 (困难)",
+    "category": "ielts"
+  },
+  {
+    "word": "contract",
+    "pos": "n.",
+    "meaning": "契约, 合同; v. ①收缩, 缩小; ②感染(疾病)",
+    "category": "ielts"
+  },
+  {
+    "word": "conscience",
+    "pos": "n.",
+    "meaning": "良心, 良知",
+    "category": "ielts"
+  },
+  {
+    "word": "contradict",
+    "pos": "v.",
+    "meaning": "①反驳, 否认; ②与...矛盾, 抵触",
+    "category": "ielts"
+  },
+  {
+    "word": "conscientious",
+    "pos": "adj.",
+    "meaning": "认真的, 一丝不苟的",
+    "category": "ielts"
+  },
+  {
+    "word": "contradiction",
+    "pos": "n.",
+    "meaning": "矛盾, 不一致",
+    "category": "ielts"
+  },
+  {
+    "word": "conscious",
+    "pos": "adj.",
+    "meaning": "①意识到的, 察觉的 (~ of); ②有意识的, 清醒的",
+    "category": "ielts"
+  },
+  {
+    "word": "contrary",
+    "pos": "adj.",
+    "meaning": "相反的, 对立的 (~ to); n. 反面, 相反的事实",
+    "category": "ielts"
+  },
+  {
+    "word": "consciousness",
+    "pos": "n.",
+    "meaning": "意识, 知觉",
+    "category": "ielts"
+  },
+  {
+    "word": "contrast",
+    "pos": "n.",
+    "meaning": "反差, 差异; v. 对比, 对照",
+    "category": "ielts"
+  },
+  {
+    "word": "consecutive",
+    "pos": "adj.",
+    "meaning": "连续的, 连贯的",
+    "category": "ielts"
+  },
+  {
+    "word": "contribute",
+    "pos": "v.",
+    "meaning": "①贡献, 捐献; ②投稿; ③有助于, 导致 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "consent",
+    "pos": "v.",
+    "meaning": "同意, 准许; n. 赞同",
+    "category": "ielts"
+  },
+  {
+    "word": "contribution",
+    "pos": "n.",
+    "meaning": "①贡献, 促进 (~ to); ②捐款, 捐资; ③投稿",
+    "category": "ielts"
+  },
+  {
+    "word": "consequence",
+    "pos": "n.",
+    "meaning": "结果, 后果, 影响",
+    "category": "ielts"
+  },
+  {
+    "word": "controversial",
+    "pos": "adj.",
+    "meaning": "有争议的, 引起争论的",
+    "category": "ielts"
+  },
+  {
+    "word": "consequently",
+    "pos": "adv.",
+    "meaning": "因此, 所以",
+    "category": "ielts"
+  },
+  {
+    "word": "controversy",
+    "pos": "n.",
+    "meaning": "争论, 辩论",
+    "category": "ielts"
+  },
+  {
+    "word": "conservation",
+    "pos": "n.",
+    "meaning": "①(生态/文物)保护, 保存; ②(资源/能源)节约",
+    "category": "ielts"
+  },
+  {
+    "word": "convenience",
+    "pos": "n.",
+    "meaning": "①方便, 便利; ②(pl.) 便利设施",
+    "category": "ielts"
+  },
+  {
+    "word": "conservative",
+    "pos": "adj.",
+    "meaning": "保守的, 守旧的; n. 保守派, 守旧者",
+    "category": "ielts"
+  },
+  {
+    "word": "convenient",
+    "pos": "adj.",
+    "meaning": "方便的, 便利的",
+    "category": "ielts"
+  },
+  {
+    "word": "considerable",
+    "pos": "adj.",
+    "meaning": "相当大的, 可观的, 重要的",
+    "category": "ielts"
+  },
+  {
+    "word": "convention",
+    "pos": "n.",
+    "meaning": "①习俗, 惯例; ②大会, 会议; ③公约, 协定",
+    "category": "ielts"
+  },
+  {
+    "word": "considerate",
+    "pos": "adj.",
+    "meaning": "体贴的, 考虑周到的",
+    "category": "ielts"
+  },
+  {
+    "word": "conventional",
+    "pos": "adj.",
+    "meaning": "传统的, 常规的",
+    "category": "ielts"
+  },
+  {
+    "word": "consideration",
+    "pos": "n.",
+    "meaning": "①考虑, 斟酌; ②体贴, 关心",
+    "category": "ielts"
+  },
+  {
+    "word": "conversant",
+    "pos": "adj.",
+    "meaning": "精通的, 熟悉的 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "consign",
+    "pos": "v.",
+    "meaning": "交付, 托运, 寄存",
+    "category": "ielts"
+  },
+  {
+    "word": "conversation",
+    "pos": "n.",
+    "meaning": "(非正式) 会话, 交谈",
+    "category": "ielts"
+  },
+  {
+    "word": "consist",
+    "pos": "v.",
+    "meaning": "①由...组成, 构成 (~ of); ②在于, 存在于 (~ in)",
+    "category": "ielts"
+  },
+  {
+    "word": "converse",
+    "pos": "v.",
+    "meaning": "交谈, 谈话; adj. 相反的, 颠倒的; n. 相反事物, 反面",
+    "category": "ielts"
+  },
+  {
+    "word": "consistency",
+    "pos": "n.",
+    "meaning": "一致性, 连贯性",
+    "category": "ielts"
+  },
+  {
+    "word": "conversely",
+    "pos": "adv.",
+    "meaning": "相反地, 反之",
+    "category": "ielts"
+  },
+  {
+    "word": "consistent",
+    "pos": "adj.",
+    "meaning": "①一贯的, 稳定的; ②一致的, 相符的 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "conversion",
+    "pos": "n.",
+    "meaning": "转换, 变换",
+    "category": "ielts"
+  },
+  {
+    "word": "console",
+    "pos": "v.",
+    "meaning": "安慰, 抚慰; n. 仪表板, 控制台",
+    "category": "ielts"
+  },
+  {
+    "word": "convert",
+    "pos": "v.",
+    "meaning": "①转变, 转换(to/into); ②改变(信仰); n. 改变信仰者",
+    "category": "ielts"
+  },
+  {
+    "word": "convey",
+    "pos": "v.",
+    "meaning": "①运输, 运送; ②传递, 表达(思想/信息)",
+    "category": "ielts"
+  },
+  {
+    "word": "crate",
+    "pos": "n.",
+    "meaning": "大木箱, 板条箱",
+    "category": "ielts"
+  },
+  {
+    "word": "conveyance",
+    "pos": "n.",
+    "meaning": "运送, 运输, 运输工具",
+    "category": "ielts"
+  },
+  {
+    "word": "crave",
+    "pos": "v.",
+    "meaning": "渴望, 热望 (~ for)",
+    "category": "ielts"
+  },
+  {
+    "word": "convict",
+    "pos": "v.",
+    "meaning": "证明...有罪, 宣判有罪; n. 囚犯, 罪犯",
+    "category": "ielts"
+  },
+  {
+    "word": "crawl",
+    "pos": "v.",
+    "meaning": "爬行, 匍匐行进",
+    "category": "ielts"
+  },
+  {
+    "word": "conviction",
+    "pos": "n.",
+    "meaning": "①定罪, 判罪; ②坚定的信念, 确信",
+    "category": "ielts"
+  },
+  {
+    "word": "crazy",
+    "pos": "adj.",
+    "meaning": "①疯狂的, 不理智的; ②痴迷的, 着迷的 (~ about)",
+    "category": "ielts"
+  },
+  {
+    "word": "convince",
+    "pos": "v.",
+    "meaning": "使确信, 信服(~ of); adj. 令人信服的 (convincing)",
+    "category": "ielts"
+  },
+  {
+    "word": "create",
+    "pos": "v.",
+    "meaning": "①创造, 创作; ②造成, 引起",
+    "category": "ielts"
+  },
+  {
+    "word": "convinced",
+    "pos": "adj.",
+    "meaning": "确信的, 深信不疑的",
+    "category": "ielts"
+  },
+  {
+    "word": "creation",
+    "pos": "n.",
+    "meaning": "①创造, 创立; ②(pl.) 作品, 产物",
+    "category": "ielts"
+  },
+  {
+    "word": "cooperate",
+    "pos": "v.",
+    "meaning": "合作, 协作 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "credit",
+    "pos": "n.",
+    "meaning": "①信用, 信誉; ②信贷, 赊购; ③学分; v. 信任, 归功于",
+    "category": "ielts"
+  },
+  {
+    "word": "cooperation",
+    "pos": "n.",
+    "meaning": "合作, 协作 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "creek",
+    "pos": "n.",
+    "meaning": "小溪, 小湾",
+    "category": "ielts"
+  },
+  {
+    "word": "cooperative",
+    "pos": "adj.",
+    "meaning": "合作的, 配合的; n. 合作社, 合作机构",
+    "category": "ielts"
+  },
+  {
+    "word": "creep",
+    "pos": "v.",
+    "meaning": "①(悄悄地) 爬行; ②(植物/感觉) 蔓延",
+    "category": "ielts"
+  },
+  {
+    "word": "coordinate",
+    "pos": "v.",
+    "meaning": "协调, 调和; n. [数] 坐标",
+    "category": "ielts"
+  },
+  {
+    "word": "crew",
+    "pos": "n.",
+    "meaning": "全体船员, 机组人员, 剧组",
+    "category": "ielts"
+  },
+  {
+    "word": "coordination",
+    "pos": "n.",
+    "meaning": "协调, 配合",
+    "category": "ielts"
+  },
+  {
+    "word": "cricket",
+    "pos": "n.",
+    "meaning": "①板球; ②蟋蟀",
+    "category": "ielts"
+  },
+  {
+    "word": "cordial",
+    "pos": "adj.",
+    "meaning": "热诚的, 亲切的",
+    "category": "ielts"
+  },
+  {
+    "word": "criminal",
+    "pos": "adj.",
+    "meaning": "犯罪的, 刑事的; n. 罪犯",
+    "category": "ielts"
+  },
+  {
+    "word": "core",
+    "pos": "n.",
+    "meaning": "①果心, 核; ②核心, 要点",
+    "category": "ielts"
+  },
+  {
+    "word": "crimson",
+    "pos": "adj.",
+    "meaning": "深红色的, 暗红色的",
+    "category": "ielts"
+  },
+  {
+    "word": "cork",
+    "pos": "n.",
+    "meaning": "(尤指酒瓶的)软木, 软木塞",
+    "category": "ielts"
+  },
+  {
+    "word": "cripple",
+    "pos": "n.",
+    "meaning": "跛子, 残废人; v. 使残废, 严重削弱",
+    "category": "ielts"
+  },
+  {
+    "word": "corn",
+    "pos": "n.",
+    "meaning": "玉米, 谷物",
+    "category": "ielts"
+  },
+  {
+    "word": "crisis",
+    "pos": "n.",
+    "meaning": "危机, 紧要关头",
+    "category": "ielts"
+  },
+  {
+    "word": "corner",
+    "pos": "n.",
+    "meaning": "①角落, 拐角; ②边远地区; v. 逼入角落(绝境)",
+    "category": "ielts"
+  },
+  {
+    "word": "crisp",
+    "pos": "adj.",
+    "meaning": "①脆的, 酥脆的; ②(天气)清爽的; ③简要的, 干脆的。",
+    "category": "ielts"
+  },
+  {
+    "word": "corporate",
+    "pos": "adj.",
+    "meaning": "①公司的, 法人的; ②共同的, 团体的",
+    "category": "ielts"
+  },
+  {
+    "word": "critical",
+    "pos": "adj.",
+    "meaning": "①批评的, 挑剔的; ②关键的, 危急的",
+    "category": "ielts"
+  },
+  {
+    "word": "corporation",
+    "pos": "n.",
+    "meaning": "公司, 大企业",
+    "category": "ielts"
+  },
+  {
+    "word": "crook",
+    "pos": "v.",
+    "meaning": "弯曲, 使弯曲",
+    "category": "ielts"
+  },
+  {
+    "word": "correlate",
+    "pos": "v.",
+    "meaning": "使相关, 相互关联 (~ with); n. 呈相关性, 相关物",
+    "category": "ielts"
+  },
+  {
+    "word": "crooked",
+    "pos": "adj.",
+    "meaning": "①(形状)不直的, 弯曲的; ②(人)不诚实的, 欺诈的",
+    "category": "ielts"
+  },
+  {
+    "word": "correlation",
+    "pos": "n.",
+    "meaning": "相关性, 关联 (~ between)",
+    "category": "ielts"
+  },
+  {
+    "word": "crop",
+    "pos": "n.",
+    "meaning": "①庄稼, 作物; ②收成, 产量; ③一批, 一群; v. 收割, 剪短",
+    "category": "ielts"
+  },
+  {
+    "word": "correspond",
+    "pos": "v.",
+    "meaning": "①相符, 一致, 对应(~ with/to); ②通信 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "crossing",
+    "pos": "n.",
+    "meaning": "交叉点, 十字路口",
+    "category": "ielts"
+  },
+  {
+    "word": "correspondence",
+    "pos": "n.",
+    "meaning": "①通信, 信件; ②一致, 相符",
+    "category": "ielts"
+  },
+  {
+    "word": "crouch",
+    "pos": "v.",
+    "meaning": "蹲下, 弯腰",
+    "category": "ielts"
+  },
+  {
+    "word": "correspondent",
+    "pos": "n.",
+    "meaning": "通讯员, 记者",
+    "category": "ielts"
+  },
+  {
+    "word": "crown",
+    "pos": "n.",
+    "meaning": "王冠, 皇冠, 王权; v. 加冕",
+    "category": "ielts"
+  },
+  {
+    "word": "corresponding",
+    "pos": "adj.",
+    "meaning": "符合的, 相应的, 对应的",
+    "category": "ielts"
+  },
+  {
+    "word": "crude",
+    "pos": "adj.",
+    "meaning": "①天然的, 未加工的; ②粗陋的; ③粗俗的; n. 原油",
+    "category": "ielts"
+  },
+  {
+    "word": "corrode",
+    "pos": "v.",
+    "meaning": "腐蚀, 侵蚀",
+    "category": "ielts"
+  },
+  {
+    "word": "cruise",
+    "pos": "v.",
+    "meaning": "巡游, 巡航; n. 航游, 巡航",
+    "category": "ielts"
+  },
+  {
+    "word": "corrosion",
+    "pos": "n.",
+    "meaning": "腐蚀, 侵蚀",
+    "category": "ielts"
+  },
+  {
+    "word": "crumb",
+    "pos": "n.",
+    "meaning": "面包屑, (食物)碎屑",
+    "category": "ielts"
+  },
+  {
+    "word": "corrupt",
+    "pos": "adj.",
+    "meaning": "腐败的, 堕落的; v. 使腐化, 使堕落",
+    "category": "ielts"
+  },
+  {
+    "word": "crumble",
+    "pos": "v.",
+    "meaning": "①(使)破碎, 成碎屑; ②崩溃, 瓦解",
+    "category": "ielts"
+  },
+  {
+    "word": "corruption",
+    "pos": "n.",
+    "meaning": "腐败, 堕落",
+    "category": "ielts"
+  },
+  {
+    "word": "crush",
+    "pos": "v.",
+    "meaning": "①压碎, 粉碎; ②镇压, 摧毁; adj. 惨重的 (crushing)",
+    "category": "ielts"
+  },
+  {
+    "word": "cosmic",
+    "pos": "adj.",
+    "meaning": "①宇宙的; ②巨大的, 重要的",
+    "category": "ielts"
+  },
+  {
+    "word": "crust",
+    "pos": "n.",
+    "meaning": "①面包皮, 酥皮; ②硬外层, 地壳",
+    "category": "ielts"
+  },
+  {
+    "word": "cosmopolitan",
+    "pos": "adj.",
+    "meaning": "世界性的, 见多识广的; n. 世界主义者",
+    "category": "ielts"
+  },
+  {
+    "word": "crystal",
+    "pos": "n.",
+    "meaning": "水晶, 水晶品; adj. 水晶般的, 透明的",
+    "category": "ielts"
+  },
+  {
+    "word": "cosmos",
+    "pos": "n.",
+    "meaning": "宇宙",
+    "category": "ielts"
+  },
+  {
+    "word": "cube",
+    "pos": "n.",
+    "meaning": "①立方体, 方块; ②[数] 立方, 三次幂",
+    "category": "ielts"
+  },
+  {
+    "word": "couch",
+    "pos": "n.",
+    "meaning": "沙发, 长榻; 懒鬼 (couch potato)",
+    "category": "ielts"
+  },
+  {
+    "word": "cubic",
+    "pos": "adj.",
+    "meaning": "立方的, 立方形的",
+    "category": "ielts"
+  },
+  {
+    "word": "counsel",
+    "pos": "n.",
+    "meaning": "①建议, 忠告; ②法律顾问, 律师; v. 建议, 劝告",
+    "category": "ielts"
+  },
+  {
+    "word": "cubism",
+    "pos": "n.",
+    "meaning": "(艺术)立体主义, 立体派",
+    "category": "ielts"
+  },
+  {
+    "word": "countenance",
+    "pos": "n.",
+    "meaning": "面容, 表情; v. 支持, 赞同",
+    "category": "ielts"
+  },
+  {
+    "word": "cucumber",
+    "pos": "n.",
+    "meaning": "黄瓜",
+    "category": "ielts"
+  },
+  {
+    "word": "counter",
+    "pos": "n.",
+    "meaning": "柜台; adj. 相反的; adv. 相反; v. 反击, 反驳, 抵消",
+    "category": "ielts"
+  },
+  {
+    "word": "cultivate",
+    "pos": "v.",
+    "meaning": "①种植, 栽培; ②培养, 教化 (能力/情操)",
+    "category": "ielts"
+  },
+  {
+    "word": "countermand",
+    "pos": "v.",
+    "meaning": "取消, 撤销(订单/命令)",
+    "category": "ielts"
+  },
+  {
+    "word": "cultivation",
+    "pos": "n.",
+    "meaning": "①耕种, 栽培; ②培养, 教化",
+    "category": "ielts"
+  },
+  {
+    "word": "counterpart",
+    "pos": "n.",
+    "meaning": "对应的人或物",
+    "category": "ielts"
+  },
+  {
+    "word": "culture",
+    "pos": "n.",
+    "meaning": "①文化, 文明; ②耕种, 培养",
+    "category": "ielts"
+  },
+  {
+    "word": "countless",
+    "pos": "adj.",
+    "meaning": "无数的, 数不尽的",
+    "category": "ielts"
+  },
+  {
+    "word": "cunning",
+    "pos": "adj.",
+    "meaning": "①狡猾的, 狡诈的; ②巧妙的, 精巧的",
+    "category": "ielts"
+  },
+  {
+    "word": "couple",
+    "pos": "n.",
+    "meaning": "①一对, 一双; ②夫妇; v. 连接, 结合",
+    "category": "ielts"
+  },
+  {
+    "word": "cupboard",
+    "pos": "n.",
+    "meaning": "碗柜, 橱柜",
+    "category": "ielts"
+  },
+  {
+    "word": "court",
+    "pos": "n.",
+    "meaning": "①法院; ②球场; ③庭院, 宫廷",
+    "category": "ielts"
+  },
+  {
+    "word": "curb",
+    "pos": "n.",
+    "meaning": "路缘, 马勒; v. 限制, 抑制",
+    "category": "ielts"
+  },
+  {
+    "word": "courteous",
+    "pos": "adj.",
+    "meaning": "有礼貌的, 谦恭的, 客气的",
+    "category": "ielts"
+  },
+  {
+    "word": "cure",
+    "pos": "v.",
+    "meaning": "治疗, 治愈; n. 疗法, 对策",
+    "category": "ielts"
+  },
+  {
+    "word": "courtesy",
+    "pos": "n.",
+    "meaning": "礼貌, 谦恭, 彬彬有礼",
+    "category": "ielts"
+  },
+  {
+    "word": "curiosity",
+    "pos": "n.",
+    "meaning": "①好奇心; ②奇物, 古玩",
+    "category": "ielts"
+  },
+  {
+    "word": "curious",
+    "pos": "adj.",
+    "meaning": "①好奇的, 求知的 (~ about); ②稀奇的, 不寻常的",
+    "category": "ielts"
+  },
+  {
+    "word": "curl",
+    "pos": "v.",
+    "meaning": "卷曲, 盘绕; n. 卷发, 卷曲物",
+    "category": "ielts"
+  },
+  {
+    "word": "coverage",
+    "pos": "n.",
+    "meaning": "①(信号)覆盖范围; ②新闻报道; ③保险范围",
+    "category": "ielts"
+  },
+  {
+    "word": "currency",
+    "pos": "n.",
+    "meaning": "①货币, 通货; ②通用, 流行 (gain ~)",
+    "category": "ielts"
+  },
+  {
+    "word": "coward",
+    "pos": "n.",
+    "meaning": "胆小鬼, 懦夫",
+    "category": "ielts"
+  },
+  {
+    "word": "current",
+    "pos": "adj.",
+    "meaning": "①当前的, 现行的; ②通用的, 流行的; n. (水/电)流",
+    "category": "ielts"
+  },
+  {
+    "word": "crab",
+    "pos": "n.",
+    "meaning": "螃蟹, 蟹肉",
+    "category": "ielts"
+  },
+  {
+    "word": "curse",
+    "pos": "n.",
+    "meaning": "咒语, 祸根; v. 诅咒, 咒骂",
+    "category": "ielts"
+  },
+  {
+    "word": "crack",
+    "pos": "n.",
+    "meaning": "裂缝, 爆裂声; v. ①破裂, 打破; ②攻克, 破解",
+    "category": "ielts"
+  },
+  {
+    "word": "curtail",
+    "pos": "v.",
+    "meaning": "缩减, 削减",
+    "category": "ielts"
+  },
+  {
+    "word": "cradle",
+    "pos": "n.",
+    "meaning": "①摇篮; ②发源地",
+    "category": "ielts"
+  },
+  {
+    "word": "curve",
+    "pos": "n.",
+    "meaning": "曲线, 弯曲处; v. 弄弯, 弯曲",
+    "category": "ielts"
+  },
+  {
+    "word": "craft",
+    "pos": "n.",
+    "meaning": "①手艺, 工艺; ②船, 飞行器; v. 精心制作",
+    "category": "ielts"
+  },
+  {
+    "word": "crash",
+    "pos": "v.",
+    "meaning": "n. ①碰撞, 坠毁; ②崩溃, (价格)暴跌",
+    "category": "ielts"
+  },
+  {
+    "word": "cushion",
+    "pos": "n.",
+    "meaning": "垫子, 坐垫; v. 缓冲",
+    "category": "ielts"
+  },
+  {
+    "word": "custody",
+    "pos": "n.",
+    "meaning": "①监管, 监护权; ②拘留, 监禁",
+    "category": "ielts"
+  },
+  {
+    "word": "defect",
+    "pos": "n.",
+    "meaning": "缺点, 缺陷",
+    "category": "ielts"
+  },
+  {
+    "word": "custom",
+    "pos": "n.",
+    "meaning": "①风俗, 惯例; ②(个人)习惯, 习性; ③(pl.) 海关",
+    "category": "ielts"
+  },
+  {
+    "word": "defective",
+    "pos": "adj.",
+    "meaning": "有缺陷的, 不完美的",
+    "category": "ielts"
+  },
+  {
+    "word": "customary",
+    "pos": "adj.",
+    "meaning": "习俗的, 惯例的",
+    "category": "ielts"
+  },
+  {
+    "word": "defence",
+    "pos": "n.",
+    "meaning": "①防御, 防卫; ②答辩, 辩护 (= defense)",
+    "category": "ielts"
+  },
+  {
+    "word": "customer",
+    "pos": "n.",
+    "meaning": "顾客, 客户, 主顾",
+    "category": "ielts"
+  },
+  {
+    "word": "defend",
+    "pos": "v.",
+    "meaning": "①防御, 保卫; ②辩护, 辩解",
+    "category": "ielts"
+  },
+  {
+    "word": "customs",
+    "pos": "n.",
+    "meaning": "①海关; ②关税, 进口税",
+    "category": "ielts"
+  },
+  {
+    "word": "defer",
+    "pos": "v.",
+    "meaning": "①推迟, 延期; ②遵从, 听从 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "cycle",
+    "pos": "n.",
+    "meaning": "①自行车, 摩托车; ②循环, 周期; v. 循环",
+    "category": "ielts"
+  },
+  {
+    "word": "defiance",
+    "pos": "n.",
+    "meaning": "违抗, 蔑视, 挑战",
+    "category": "ielts"
+  },
+  {
+    "word": "dagger",
+    "pos": "n.",
+    "meaning": "匕首, 短剑",
+    "category": "ielts"
+  },
+  {
+    "word": "deficiency",
+    "pos": "n.",
+    "meaning": "①缺乏, 不足; ②缺陷, 不足之处",
+    "category": "ielts"
+  },
+  {
+    "word": "dainty",
+    "pos": "adj.",
+    "meaning": "①(外观)小巧的, 精致的; ②(举止)文雅的",
+    "category": "ielts"
+  },
+  {
+    "word": "deficient",
+    "pos": "adj.",
+    "meaning": "①缺乏的, 不足的; ②有缺陷的",
+    "category": "ielts"
+  },
+  {
+    "word": "dairy",
+    "pos": "n.",
+    "meaning": "乳制品, 乳品场/店; adj. 牛奶的, 乳品的",
+    "category": "ielts"
+  },
+  {
+    "word": "deficit",
+    "pos": "n.",
+    "meaning": "①赤字, 亏损, 逆差; ②不足, 缺乏, 缺陷",
+    "category": "ielts"
+  },
+  {
+    "word": "dam",
+    "pos": "n.",
+    "meaning": "水坝, 水堤; v. 筑坝",
+    "category": "ielts"
+  },
+  {
+    "word": "define",
+    "pos": "v.",
+    "meaning": "①下定义, 解释(词语); ②界定, 描述, 阐明",
+    "category": "ielts"
+  },
+  {
+    "word": "damp",
+    "pos": "n.",
+    "meaning": "潮湿; adj. 潮湿的; v. 使潮湿",
+    "category": "ielts"
+  },
+  {
+    "word": "definite",
+    "pos": "adj.",
+    "meaning": "①明确的, 清楚的; ②确定的, 肯定的",
+    "category": "ielts"
+  },
+  {
+    "word": "dangerous",
+    "pos": "adj.",
+    "meaning": "危险的, 不安全的",
+    "category": "ielts"
+  },
+  {
+    "word": "definition",
+    "pos": "n.",
+    "meaning": "①定义, 解释; ②(影像)清晰度",
+    "category": "ielts"
+  },
+  {
+    "word": "daring",
+    "pos": "adj.",
+    "meaning": "大胆的, 勇敢的; n. 大胆, 蛮勇",
+    "category": "ielts"
+  },
+  {
+    "word": "definitive",
+    "pos": "adj.",
+    "meaning": "明确的, 决定性的",
+    "category": "ielts"
+  },
+  {
+    "word": "dart",
+    "pos": "v.",
+    "meaning": "飞奔, 猛冲; n.飞镖",
+    "category": "ielts"
+  },
+  {
+    "word": "deflate",
+    "pos": "v.",
+    "meaning": "①(轮胎/气球)放气; ②紧缩(通货)",
+    "category": "ielts"
+  },
+  {
+    "word": "dash",
+    "pos": "v.",
+    "meaning": "①猛冲, 突进; ②使破灭; n. ①猛冲, 突进; ②破折号",
+    "category": "ielts"
+  },
+  {
+    "word": "deflect",
+    "pos": "v.",
+    "meaning": "偏离, (使)转向",
+    "category": "ielts"
+  },
+  {
+    "word": "data",
+    "pos": "n.",
+    "meaning": "数据, 资料",
+    "category": "ielts"
+  },
+  {
+    "word": "deform",
+    "pos": "v.",
+    "meaning": "使变形, 损毁…的外形",
+    "category": "ielts"
+  },
+  {
+    "word": "date",
+    "pos": "n.",
+    "meaning": "①日期; ②约会; v. ①注明日期; ②与...约会",
+    "category": "ielts"
+  },
+  {
+    "word": "deformation",
+    "pos": "n.",
+    "meaning": "变形, 畸形",
+    "category": "ielts"
+  },
+  {
+    "word": "dawn",
+    "pos": "n.",
+    "meaning": "①黎明, 拂晓 (at ~); ②开端, 开始(~ of); v. 开端, 开始",
+    "category": "ielts"
+  },
+  {
+    "word": "defray",
+    "pos": "v.",
+    "meaning": "支付, 付给",
+    "category": "ielts"
+  },
+  {
+    "word": "dazzle",
+    "pos": "v.",
+    "meaning": "①使目眩, 眼花; ②使惊叹, 倾倒; n. 耀眼眩目",
+    "category": "ielts"
+  },
+  {
+    "word": "defy",
+    "pos": "v.",
+    "meaning": "违抗, 藐视",
+    "category": "ielts"
+  },
+  {
+    "word": "dazzling",
+    "pos": "adj.",
+    "meaning": "(光)炫目的, 耀眼的",
+    "category": "ielts"
+  },
+  {
+    "word": "degradation",
+    "pos": "n.",
+    "meaning": "①退化, 恶化 (环境); ②堕落, 败坏(社会)",
+    "category": "ielts"
+  },
+  {
+    "word": "deadly",
+    "pos": "adj.",
+    "meaning": "①致命的; ②极度的, 非常的; adv. 极度",
+    "category": "ielts"
+  },
+  {
+    "word": "degrade",
+    "pos": "v.",
+    "meaning": "①降低(质量), 使退化; ②贬低, 侮辱",
+    "category": "ielts"
+  },
+  {
+    "word": "deaf",
+    "pos": "adj.",
+    "meaning": "①聋的; ②装聋的, 不愿听的",
+    "category": "ielts"
+  },
+  {
+    "word": "delay",
+    "pos": "v.",
+    "meaning": "n. 延迟, 耽搁",
+    "category": "ielts"
+  },
+  {
+    "word": "deal",
+    "pos": "n.",
+    "meaning": "①交易, 买卖; ②大量 (a great ~); v. 处理, 应付 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "delegate",
+    "pos": "n.",
+    "meaning": "代表; v. 授权, 委派...为代表",
+    "category": "ielts"
+  },
+  {
+    "word": "dean",
+    "pos": "n.",
+    "meaning": "教务长, 系主任, 院长",
+    "category": "ielts"
+  },
+  {
+    "word": "delete",
+    "pos": "v.",
+    "meaning": "删除, 擦掉",
+    "category": "ielts"
+  },
+  {
+    "word": "debate",
+    "pos": "v.",
+    "meaning": "n. (正式的) 辩论, 争论",
+    "category": "ielts"
+  },
+  {
+    "word": "deliberate",
+    "pos": "adj.",
+    "meaning": "①深思熟虑的; ②故意的; v. 慎重考虑",
+    "category": "ielts"
+  },
+  {
+    "word": "debt",
+    "pos": "n.",
+    "meaning": "债务, 欠款",
+    "category": "ielts"
+  },
+  {
+    "word": "deliberately",
+    "pos": "adv.",
+    "meaning": "①故意地, 蓄意地; ②审慎地, 从容地",
+    "category": "ielts"
+  },
+  {
+    "word": "decade",
+    "pos": "n.",
+    "meaning": "十年, 十年期",
+    "category": "ielts"
+  },
+  {
+    "word": "delicate",
+    "pos": "adj.",
+    "meaning": "①精致的; ②脆弱的, 易碎的; ③微妙的, 棘手的",
+    "category": "ielts"
+  },
+  {
+    "word": "decay",
+    "pos": "v.",
+    "meaning": "n. ①(食物等)腐烂, 腐朽; ②(社会等)衰退, 衰败",
+    "category": "ielts"
+  },
+  {
+    "word": "delicious",
+    "pos": "adj.",
+    "meaning": "美味的, 可口的",
+    "category": "ielts"
+  },
+  {
+    "word": "deceit",
+    "pos": "n.",
+    "meaning": "欺骗, 欺诈行为",
+    "category": "ielts"
+  },
+  {
+    "word": "delinquency",
+    "pos": "n.",
+    "meaning": "过失, 失职, (尤指少年)违法行为",
+    "category": "ielts"
+  },
+  {
+    "word": "deceive",
+    "pos": "v.",
+    "meaning": "欺骗, 蒙骗",
+    "category": "ielts"
+  },
+  {
+    "word": "delinquent",
+    "pos": "adj.",
+    "meaning": "①(青少年)违法的; ②(债务等)拖欠的",
+    "category": "ielts"
+  },
+  {
+    "word": "decent",
+    "pos": "adj.",
+    "meaning": "①(举止)得体的, 正派的; ②(质量)尚可的, 不错的",
+    "category": "ielts"
+  },
+  {
+    "word": "deliver",
+    "pos": "v.",
+    "meaning": "①交付, 递送(邮包); ②发表, 宣布; ③分娩, 接生",
+    "category": "ielts"
+  },
+  {
+    "word": "deception",
+    "pos": "n.",
+    "meaning": "欺骗, 诡计",
+    "category": "ielts"
+  },
+  {
+    "word": "delusion",
+    "pos": "n.",
+    "meaning": "错觉, 幻想",
+    "category": "ielts"
+  },
+  {
+    "word": "decimal",
+    "pos": "adj.",
+    "meaning": "十进制的, 小数的; n. 小数",
+    "category": "ielts"
+  },
+  {
+    "word": "democracy",
+    "pos": "n.",
+    "meaning": "民主, 民主制",
+    "category": "ielts"
+  },
+  {
+    "word": "deck",
+    "pos": "n.",
+    "meaning": "甲板, 层面, 一副(牌)",
+    "category": "ielts"
+  },
+  {
+    "word": "demolish",
+    "pos": "v.",
+    "meaning": "拆除, 毁坏",
+    "category": "ielts"
+  },
+  {
+    "word": "declaration",
+    "pos": "n.",
+    "meaning": "①(官方) 宣言, 公告; ②申报, 报关单",
+    "category": "ielts"
+  },
+  {
+    "word": "demolition",
+    "pos": "n.",
+    "meaning": "(建筑物)拆除, 摧毁",
+    "category": "ielts"
+  },
+  {
+    "word": "declare",
+    "pos": "v.",
+    "meaning": "(官方)宣布, 宣告; ②申报, 声明",
+    "category": "ielts"
+  },
+  {
+    "word": "demonstrate",
+    "pos": "v.",
+    "meaning": "①示范, 演示; ②证明, 论证; ③游行示威",
+    "category": "ielts"
+  },
+  {
+    "word": "decline",
+    "pos": "v.",
+    "meaning": "①下降, 衰退, 减少; ②谢绝, 婉拒; n. 下降, 衰退",
+    "category": "ielts"
+  },
+  {
+    "word": "demonstration",
+    "pos": "n.",
+    "meaning": "①示范, 演示; ②证明, 论证; ③游行示威",
+    "category": "ielts"
+  },
+  {
+    "word": "decompose",
+    "pos": "v.",
+    "meaning": "分解, 腐烂",
+    "category": "ielts"
+  },
+  {
+    "word": "denial",
+    "pos": "n.",
+    "meaning": "①否认, 否定; ②拒绝",
+    "category": "ielts"
+  },
+  {
+    "word": "decorate",
+    "pos": "v.",
+    "meaning": "装饰, 装璜 (~ with)",
+    "category": "ielts"
+  },
+  {
+    "word": "denomination",
+    "pos": "n.",
+    "meaning": "①宗派, 教派; ②(钱的)面额, 面值",
+    "category": "ielts"
+  },
+  {
+    "word": "decoration",
+    "pos": "n.",
+    "meaning": "装饰, 装潢, 装饰品",
+    "category": "ielts"
+  },
+  {
+    "word": "denote",
+    "pos": "v.",
+    "meaning": "表示, 意指",
+    "category": "ielts"
+  },
+  {
+    "word": "decorative",
+    "pos": "adj.",
+    "meaning": "装饰性的",
+    "category": "ielts"
+  },
+  {
+    "word": "denounce",
+    "pos": "v.",
+    "meaning": "谴责, 痛斥",
+    "category": "ielts"
+  },
+  {
+    "word": "decrease",
+    "pos": "v.",
+    "meaning": "n. 减少, 减小, 降低",
+    "category": "ielts"
+  },
+  {
+    "word": "dense",
+    "pos": "adj.",
+    "meaning": "浓密的, 稠密的",
+    "category": "ielts"
+  },
+  {
+    "word": "decree",
+    "pos": "n.",
+    "meaning": "法令, 政令; v. 颁布法令",
+    "category": "ielts"
+  },
+  {
+    "word": "density",
+    "pos": "n.",
+    "meaning": "浓度, 密度",
+    "category": "ielts"
+  },
+  {
+    "word": "dedicate",
+    "pos": "v.",
+    "meaning": "致力于, 献身于 (~ to)",
+    "category": "ielts"
+  },
+  {
+    "word": "dent",
+    "pos": "n.",
+    "meaning": "凹痕, 凹坑",
+    "category": "ielts"
+  },
+  {
+    "word": "deduce",
+    "pos": "v.",
+    "meaning": "推断, 演绎, 推论 (~ from)",
+    "category": "ielts"
+  },
+  {
+    "word": "dentist",
+    "pos": "n.",
+    "meaning": "牙科医生",
+    "category": "ielts"
+  },
+  {
+    "word": "deduct",
+    "pos": "v.",
+    "meaning": "扣除, 减去, 减免",
+    "category": "ielts"
+  },
+  {
+    "word": "deny",
+    "pos": "v.",
+    "meaning": "①否认, 否定; ②拒绝",
+    "category": "ielts"
+  },
+  {
+    "word": "deed",
+    "pos": "n.",
+    "meaning": "①行为, 事迹; ②(尤指房产)契据, 证书",
+    "category": "ielts"
+  },
+  {
+    "word": "depart",
+    "pos": "v.",
+    "meaning": "①离开, 出发 (~ for); ②离职, 背离, 偏离 (~ from)",
+    "category": "ielts"
+  },
+  {
+    "word": "deem",
+    "pos": "v.",
+    "meaning": "认为, 视为, 相信",
+    "category": "ielts"
+  },
+  {
+    "word": "departure",
+    "pos": "n.",
+    "meaning": "①离开, 出发; ②背离, 变更",
+    "category": "ielts"
+  },
+  {
+    "word": "default",
+    "pos": "n.",
+    "meaning": "①违约, 拖欠; ②[计] 预设, 默认值; v. 违约",
+    "category": "ielts"
+  },
+  {
+    "word": "dependable",
+    "pos": "adj.",
+    "meaning": "可靠的, 可信赖的",
+    "category": "ielts"
+  },
+  {
+    "word": "defeat",
+    "pos": "v.",
+    "meaning": "①击败, 战胜; ②使落空, 挫败(计划等); n. 失败",
+    "category": "ielts"
+  },
+  {
+    "word": "dependence",
+    "pos": "n.",
+    "meaning": "依靠, 依赖 (~ on)",
+    "category": "ielts"
+  }
+]

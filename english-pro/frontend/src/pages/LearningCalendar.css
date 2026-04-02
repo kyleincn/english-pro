@@ -1,0 +1,868 @@
+/* 学习日历页面样式 */
+.learning-calendar-page {
+  min-height: 100vh;
+  background: var(--secondary-color);
+}
+
+/* 导航栏 */
+.navbar {
+  background: var(--white);
+  padding: 16px 24px;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-back {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--secondary-color);
+  text-decoration: none;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.nav-back:hover {
+  background: var(--primary-light);
+  color: var(--primary-color);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  font-size: 24px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.nav-right {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--secondary-color);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.nav-btn:hover {
+  background: var(--primary-light);
+  color: var(--primary-color);
+}
+
+/* 主内容区 */
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+/* 月度统计摘要 */
+.monthly-summary {
+  margin-bottom: 24px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.summary-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: var(--transition);
+}
+
+.summary-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.summary-card.highlight {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: var(--white);
+}
+
+.summary-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  background: rgba(245, 34, 45, 0.1);
+}
+
+.summary-icon.blue {
+  background: var(--primary-light);
+}
+
+.summary-icon.green {
+  background: rgba(82, 196, 26, 0.1);
+}
+
+.summary-icon.gold {
+  background: var(--gold-light);
+}
+
+.summary-value {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+.summary-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.summary-card.highlight .summary-label {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* 日历主体 */
+.calendar-section {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.month-nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--secondary-color);
+  border: none;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.month-nav-btn:hover {
+  background: var(--primary-light);
+  color: var(--primary-color);
+}
+
+.month-display {
+  text-align: center;
+}
+
+.month-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.month-streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--error-color);
+  font-weight: 500;
+  background: rgba(245, 34, 45, 0.08);
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+/* 星期标题行 */
+.weekday-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 8px;
+}
+
+.weekday-cell {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding: 8px 0;
+}
+
+.weekday-cell.weekend {
+  color: var(--error-color);
+  opacity: 0.7;
+}
+
+/* 日期网格 */
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.day-cell {
+  position: relative;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition);
+  gap: 4px;
+  min-height: 64px;
+}
+
+.day-cell:not(.empty):not(.future):hover {
+  background: var(--secondary-color);
+  transform: scale(1.05);
+}
+
+.day-cell:not(.empty):not(.future):active {
+  transform: scale(0.95);
+}
+
+.day-cell.empty,
+.day-cell.future {
+  cursor: default;
+  opacity: 0.3;
+}
+
+.day-number {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.day-indicator {
+  height: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.studied-dot {
+  background: var(--success-color);
+  box-shadow: 0 0 0 3px rgba(82, 196, 26, 0.15);
+}
+
+.today-dot {
+  background: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.15);
+  animation: todayPulse 2s ease-in-out infinite;
+}
+
+@keyframes todayPulse {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.15); }
+  50% { box-shadow: 0 0 0 6px rgba(74, 144, 226, 0.08); }
+}
+
+.day-count {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* 今天高亮 */
+.day-cell.today {
+  background: var(--primary-light);
+  border: 2px solid var(--primary-color);
+}
+
+.day-cell.today .day-number {
+  color: var(--primary-color);
+}
+
+.day-cell.today .day-count {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* 未学习的日期 */
+.day-cell:not(.studied):not(.today):not(.empty):not(.future) {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+/* 图例 */
+.calendar-legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.legend-dot.studied {
+  background: var(--success-color);
+}
+
+.legend-dot.today {
+  background: var(--primary-color);
+}
+
+.legend-dot.miss {
+  background: var(--border-color);
+}
+
+.legend-dot.future {
+  background: #d1d5db;
+  opacity: 0.5;
+}
+
+/* 连续打卡进度 */
+.streak-section {
+  margin-bottom: 40px;
+}
+
+.streak-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+
+.streak-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.streak-title-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.streak-fire {
+  font-size: 32px;
+  animation: fireWiggle 1.5s ease-in-out infinite;
+}
+
+@keyframes fireWiggle {
+  0%, 100% { transform: rotate(-3deg) scale(1); }
+  50% { transform: rotate(3deg) scale(1.1); }
+}
+
+.streak-title-area h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.streak-title-area p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.streak-progress-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-color);
+  white-space: nowrap;
+}
+
+.streak-progress-track {
+  position: relative;
+  height: 12px;
+  background: var(--border-color);
+  border-radius: 6px;
+  overflow: visible;
+  margin-bottom: 24px;
+}
+
+.streak-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-color) 0%, #764ba2 100%);
+  border-radius: 6px;
+  transition: width 1s ease;
+  position: relative;
+}
+
+.streak-milestone {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.milestone-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+/* 弹窗 */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.modal-dialog {
+  position: relative;
+  max-width: 520px;
+  width: 90%;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-content {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.modal-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.close-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: var(--secondary-color);
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.close-btn:hover {
+  background: var(--error-color);
+}
+
+.close-btn .material-icons {
+  color: var(--text-secondary);
+  font-size: 18px;
+}
+
+.close-btn:hover .material-icons {
+  color: var(--white);
+}
+
+.modal-body {
+  padding: 24px;
+}
+
+/* 详情统计 */
+.detail-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.detail-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  background: var(--secondary-color);
+  border-radius: var(--radius-sm);
+}
+
+.detail-stat-item .material-icons {
+  font-size: 22px;
+  color: var(--primary-color);
+}
+
+.detail-stat-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.detail-stat-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* 学习活动 */
+.detail-activities {
+  margin-bottom: 20px;
+}
+
+.detail-activities h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--secondary-color);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.activity-item:hover {
+  background: #eaeff5;
+}
+
+.activity-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.activity-info {
+  flex: 1;
+}
+
+.activity-name {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.activity-detail {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.activity-time {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* 重点单词 */
+.detail-words h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.word-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.word-chip {
+  padding: 6px 14px;
+  background: var(--secondary-color);
+  border-radius: 16px;
+  font-size: 13px;
+  color: var(--text-primary);
+  font-weight: 500;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.word-chip:hover {
+  background: var(--primary-light);
+  color: var(--primary-color);
+}
+
+/* 弹窗底部 */
+.modal-footer {
+  padding: 16px 24px 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.modal-btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+}
+
+.modal-btn.primary {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
+.modal-btn.primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.modal-btn.secondary {
+  background: var(--secondary-color);
+  color: var(--text-secondary);
+}
+
+.modal-btn.secondary:hover {
+  background: #eaeff5;
+}
+
+/* Toast 提示 */
+.toast {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  padding: 12px 28px;
+  background: rgba(44, 62, 80, 0.9);
+  color: var(--white);
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  z-index: 2000;
+  opacity: 0;
+  transition: all 0.4s ease;
+  pointer-events: none;
+  backdrop-filter: blur(10px);
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* 响应式设计 */
+@media (max-width: 1024px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+
+  .nav-btn .btn-text {
+    display: none;
+  }
+
+  .main-content {
+    padding: 20px 16px;
+  }
+
+  .calendar-section {
+    padding: 20px 16px;
+  }
+
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .summary-card {
+    padding: 16px;
+  }
+
+  .summary-value {
+    font-size: 24px;
+  }
+
+  .month-title {
+    font-size: 18px;
+  }
+
+  .day-cell {
+    min-height: 52px;
+  }
+
+  .day-number {
+    font-size: 13px;
+  }
+
+  .day-count {
+    font-size: 9px;
+  }
+
+  .calendar-legend {
+    gap: 12px;
+  }
+
+  .legend-text {
+    font-size: 11px;
+  }
+
+  .detail-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .streak-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .calendar-section {
+    padding: 16px 12px;
+  }
+
+  .days-grid {
+    gap: 3px;
+  }
+
+  .day-cell {
+    min-height: 44px;
+    border-radius: 6px;
+  }
+
+  .day-number {
+    font-size: 12px;
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+  }
+
+  .day-count {
+    font-size: 8px;
+  }
+
+  .weekday-cell {
+    font-size: 11px;
+  }
+
+  .streak-fire {
+    font-size: 24px;
+  }
+
+  .streak-title-area h2 {
+    font-size: 16px;
+  }
+
+  .modal-dialog {
+    width: 95%;
+  }
+}
